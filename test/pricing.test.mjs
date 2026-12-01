@@ -412,14 +412,14 @@ test('18.55组装净重保留四轮，纯金属不虚构木材', () => {
 const BLOCKING_KEYS = ['code', 'draftAllowed', 'message', 'severity'];
 const CATEGORIES = new Set(['weight', 'dimensions', 'packaging', 'input']);
 
-test('3.0.0 版本与常量保持旧口径', () => {
-  assert.equal(VERSION, '3.0.1');
+test('3.1.0 版本与整箱常量口径', () => {
+  assert.equal(VERSION, '3.1.0');
   assert.equal(PROCESSING_RATE_PER_KG, 3);
   assert.deepEqual({...DEFAULT_RATES}, {metal: 5, wood: 5, coating: 2.5, carton: 4.2, tax: 0.1, netMargin: 0.085, managementToProfit: 0.9});
   assert.deepEqual(FIXED_PACKAGING.map(x => [x.name, x.quantity, x.unitPrice]), [['条形码/贴标', 1, 1.5], ['说明书', 1, 2.5], ['护角', 8, .2], ['装柜人工', 1, 1.5], ['包装人工', 1, 5]]);
   assert(DEFAULT_RATES && Object.isFrozen(DEFAULT_RATES));
   assert.match(quoteDate(), /^\d{4}-\d{2}-\d{2}$/);
-  assert.equal(calculate(base()).version, '3.0.1');
+  assert.equal(calculate(base()).version, '3.1.0');
 });
 
 test('ready 与 blockingIssues 完全对齐，warning 不进 blockingIssues', () => {

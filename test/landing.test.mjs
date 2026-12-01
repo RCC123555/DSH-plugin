@@ -96,11 +96,14 @@ test('首页结构：三表顺序、默认选中、四列、公式链与横向�
       res.checks.weights.metal + (res.checks.weights.wood ?? 0),
       '材料数量应取 BOM 的金属+木重量',
     );
-    assert.ok(
-      Object.keys(info.formats).some((addr) => /^B[4-9]\d?$/.test(addr) && info.formats[addr].includes('"kg"')),
-      `数量列应带单位显示：${JSON.stringify(info.formats)}`,
-    );
+    const qtyFormats = Object.entries(info.formats).filter(([addr]) => /^B([5-9]|\d\d)$/.test(addr));
+    assert.ok(qtyFormats.length >= 8, `数量列应有明细格式：${JSON.stringify(info.formats)}`);
+    for (const [addr, fmt] of qtyFormats) {
+      assert.ok(!/[\u4e00-\u9fa5a-zA-Z"]/.test(fmt), `${addr} 数量格式必须是纯数字：${fmt}`);
+    }
     assert.equal(info.formats.D2, '0.00');
+    assert.equal(res.checks.landing.packQuantity, 1);
+    assertClose(res.checks.landing.perPiece, res.checks.landing.total, '单件装折合单件价');
 
     // 首页合计必须与 BOM 含税报价逐分一致
     assert.equal(res.checks.landing.matchesBom, true);
@@ -194,7 +197,7 @@ test('多规格螺丝/螺母/垫片 + 门锁：紧固件按套合价、门锁一
   }
 });
 
-test('多件装纸箱：纸箱费按每件拆分并随 BOM 一致', async () => {
+test('多件装纸箱：一箱 1 只、固定费用 9N+3.10、整箱价随 BOM 一致', async () => {
   const ctx = workspace('carton-split');
   try {
     const single = sampleInput();
@@ -210,9 +213,13 @@ test('多件装纸箱：纸箱费按每件拆分并随 BOM 一致', async () => 
 
     const cartonOne = amountOf(one.checks.landing.rows, '纸箱');
     const cartonFour = amountOf(four.checks.landing.rows, '纸箱');
-    assert.ok(Math.abs(cartonOne - cartonFour * 4) < 1e-9, `每件纸箱费 ${cartonFour}×4 ≠ ${cartonOne}`);
+    assert.ok(Math.abs(cartonOne - cartonFour) < 1e-9, `同一箱规一整箱只计 1 只：${cartonFour} ≠ ${cartonOne}`);
     const qtyFour = rowByLabel(four.checks.landing.rows, '纸箱')[0].quantity;
-    assert.ok(Math.abs(qtyFour - 0.25) < 1e-9, `每件箱数应为 0.25，实际 ${qtyFour}`);
+    assert.equal(qtyFour, 1, `整箱纸箱数量应为 1 只，实际 ${qtyFour}`);
+    assert.equal(four.checks.landing.packQuantity, 4);
+    assertClose(four.checks.landing.perPiece, four.checks.landing.total / 4, '整箱价÷N');
+    const manual = amountOf(four.checks.landing.rows, '包装人工');
+    assert.ok(Math.abs(manual - 20) < 1e-9, `包装人工 5×4=20，实际 ${manual}`);
     assert.equal(four.checks.landing.matchesBom, true);
     assert.equal(one.checks.landing.matchesBom, true);
   } finally {

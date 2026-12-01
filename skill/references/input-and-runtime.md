@@ -50,7 +50,8 @@
 | `weightEstimates.accessoriesKg/accessoriesBasis` | 必需组装配件合计 kg 及依据。 |
 | `weightEstimates.extrasKg/extrasBasis` | 非组装附带件合计 kg 及依据。 |
 | `weightEstimates.packagingKg/packagingBasis` | 全部包材合计 kg 及依据，仅毛重时必需。 |
-| `order.quantity/unitsPerCarton` | 采购产品数/每箱件数，默认 500/1，正整数。 |
+| `order.quantity/unitsPerCarton` | 采购产品数/每箱件数，默认 500/1，正整数；整箱报价时材料/配件/加工按每箱件数 N 放大。 |
+| `order.basis` | `piece`（默认）或 `carton`：`carton` 表示底稿用量已按整箱录入，材料/配件不再乘 N。 |
 | `processing.hasBoardProcessing` | 兼容旧输入的可选字段，不再决定人工费；开料、弯形、焊接、打磨合计成本统一按本体金属 kg×3 元/kg。 |
 | `processing.needsCoating` | 本体是否喷涂，显式布尔。 |
 | `packaging.cartonType` | `对口箱`（默认）或 `全搭侧封箱`；也接受 `butt`/`full`。对应纸箱展开面积公式见价格依据；未知值报 `invalid_carton_type`。 |

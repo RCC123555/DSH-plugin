@@ -27,16 +27,20 @@ function fakeCalc(sku, name, net, overrides = {}) {
       fixedPackaging: 12.1,
     },
     directCost,
-    totals: {profit: 15.852, management: 14.2668, beforeTax: 169.54, tax: 16.954, afterTax: 186.494},
+    totals: {profit: 15.852, management: 14.2668, beforeTax: 169.54, tax: 16.954, afterTax: 186.494, perCarton: 186.494, perPiece: 186.494},
     ...overrides,
   }
 }
 
 test('汇总表列定义完整且宽度一一对应', () => {
-  assert.equal(SUMMARY_HEADERS.length, 23)
+  assert.equal(SUMMARY_HEADERS.length, 25)
   assert.equal(SUMMARY_WIDTHS.length, SUMMARY_HEADERS.length)
   assert.equal(SUMMARY_HEADERS[1], 'SKU')
-  assert.equal(SUMMARY_HEADERS[21], '含税报价Q')
+  assert.equal(SUMMARY_HEADERS[5], '装箱件数')
+  assert.equal(SUMMARY_HEADERS[17], '整箱成本C')
+  assert.equal(SUMMARY_HEADERS[22], '含税整箱价Q')
+  assert.equal(SUMMARY_HEADERS[23], '折合单件价')
+  assert.equal(SUMMARY_HEADERS[24], '备注/风险')
   assert.ok(SUMMARY_WIDTHS.every((width) => typeof width === 'number' && width > 0))
 })
 
@@ -51,15 +55,19 @@ test('summaryRows 逐款取数、合计行只累加金额列', () => {
   assert.equal(rows[0][1], 'B0GWLX4NC7')
   assert.equal(rows[0][3], '63×63×163')
   assert.equal(rows[0][4], '90×50×16.5')
-  assert.equal(rows[0][22], '待核')
-  assert.equal(rows[1][22], '')
+  assert.equal(rows[0][5], 1)
+  assert.equal(rows[0][22], 186.494)
+  assert.equal(rows[0][23], 186.494)
+  assert.equal(rows[0][24], '待核')
+  assert.equal(rows[1][24], '')
   const sum = rows[2]
   assert.equal(sum[2], '合计（2款，按500件/单）')
-  assert.equal(sum[16], 200) // 每件成本 C 两件合计
-  assert.equal(sum[21], 372.988) // 含税报价 Q 两件合计
+  assert.equal(sum[17], 200) // 整箱成本 C 两件合计
+  assert.equal(sum[22], 372.988) // 含税整箱价 Q 两件合计
+  assert.equal(sum[23], null) // 折合单件价不跨款合计
   assert.equal(sum[0], null)
   assert.equal(sum[1], null)
-  assert.equal(sum[5], null) // 重量列不合计
+  assert.equal(sum[6], null) // 重量列不合计
 })
 
 test('buildSummary 标题带批次名/日期/规则版本', () => {
@@ -71,7 +79,7 @@ test('buildSummary 标题带批次名/日期/规则版本', () => {
   assert.equal(summary.rows.length, 2)
   assert.deepEqual(summary.headers, [...SUMMARY_HEADERS])
   assert.ok(summary.notes.length >= 5)
-  assert.equal(summary.widths.length, 23)
+  assert.equal(summary.widths.length, 25)
 })
 
 test('hwq_quote_batch 已注册且参数契约正确', () => {
@@ -90,6 +98,6 @@ test('hwq_quote_batch 已注册且参数契约正确', () => {
   assert.deepEqual(batch.parameters.required, ['items'])
   assert.equal(batch.parameters.properties.items.type, 'array')
   assert.deepEqual(batch.parameters.properties.items.items.properties.allowDraft.type, 'boolean')
-  assert.match(batch.description, /每款一张分表/)
+  assert.match(batch.description, /各款从左到右并排/)
   assert.match(batch.description, /00_汇总/)
 })

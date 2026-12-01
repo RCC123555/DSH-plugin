@@ -705,6 +705,11 @@ def write_bottom(ws, plan):
     version = plan['meta']['pluginVersion']
     issues = calc.get('issues') or []
     weights = calc.get('weights') or {}
+    order = calc.get('order') or {}
+    pack_qty = order.get('unitsPerCarton') or 1
+    quantity_basis = order.get('basis') or 'piece'
+    # 底稿的「每件用量」永远是单件口径：整箱报价时 BOM 的数量列已放大 N 倍，不能再引用它。
+    multiplier = 1 if quantity_basis == 'carton' else pack_qty
 
     ws.sheet_view.showGridLines = False
     for col, width in BOTTOM_WIDTHS.items():
@@ -919,8 +924,8 @@ def write_bottom(ws, plan):
     style_range(ws, 'H%d' % area_row, font=FONT, alignment=Alignment(horizontal='center', vertical='center'))
     numfmt(ws, 'H%d' % area_row, '0.0000')
     merge(ws, 'A%d:F%d' % (carton_cost_row, carton_cost_row))
-    text(ws, 'A%d' % carton_cost_row, '每件产品纸箱费用＝展开面积×平方单价÷每箱产品数')
-    formula(ws, 'H%d' % carton_cost_row, '=H%d*B8/B13' % area_row)
+    text(ws, 'A%d' % carton_cost_row, '整箱纸箱费用＝展开面积×平方单价（一箱 1 只外箱，不再按件分摊）')
+    formula(ws, 'H%d' % carton_cost_row, '=H%d*B8' % area_row)
     style_range(ws, 'A%d:F%d' % (carton_cost_row, carton_cost_row), font=FONT,
                 alignment=Alignment(vertical='center'))
     style_range(ws, 'H%d' % carton_cost_row, font=FONT,
@@ -993,7 +998,10 @@ def write_bottom(ws, plan):
         weight_rows.append({'row': row, 'item': item})
         text(ws, 'A%d' % row, item.get('name'))
         text(ws, 'B%d' % row, item.get('spec') or '')
-        formula(ws, 'C%d' % row, "='%s'!D%d" % (FRONT, 14 + index))
+        if multiplier != 1 and isinstance(item.get('quantity'), (int, float)):
+            number(ws, 'C%d' % row, item.get('quantity'))
+        else:
+            formula(ws, 'C%d' % row, "='%s'!D%d" % (FRONT, 14 + index))
         weight_per_unit = item.get('weightKgPerUnit')
         if isinstance(weight_per_unit, (int, float)):
             number(ws, 'D%d' % row, weight_per_unit)
@@ -1044,7 +1052,10 @@ def write_bottom(ws, plan):
         text(ws, 'B%d' % row, item.get('spec') or '')
         pricing = item.get('pricing', 'piece')
         if kind == 'accessory':
-            formula(ws, 'C%d' % row, "='%s'!D%d" % (FRONT, 14 + index))
+            if multiplier != 1 and isinstance(item.get('quantity'), (int, float)):
+                number(ws, 'C%d' % row, item.get('quantity'))
+            else:
+                formula(ws, 'C%d' % row, "='%s'!D%d" % (FRONT, 14 + index))
         else:
             prow = protection_rows[index]
             usage = {'volume': 'C{p}*D{p}*E{p}*F{p}/1000000',
@@ -1313,6 +1324,11 @@ def write_front(ws, plan, sources, protection_total, area_row):
     weights = calc.get('weights') or {}
     product = calc['product']
     accessories = calc.get('accessories') or []
+    # 3.6 整箱口径：一箱 N 件；用料已按整箱录入（basis=carton）时不再乘 N。
+    order = calc.get('order') or {}
+    pack_qty = order.get('unitsPerCarton') or 1
+    quantity_basis = order.get('basis') or 'piece'
+    multiplier = 1 if quantity_basis == 'carton' else pack_qty
 
     # 清空模板残留的 L1:Q7「板材计算表」辅助区：它不在报价打印区域内，
     # 但残留公式会引用空单元格产生 #VALUE!，导出后不应留在成品里。
@@ -1339,8 +1355,8 @@ def write_front(ws, plan, sources, protection_total, area_row):
     ws.row_dimensions[6].height = 42
     text(ws, 'G5', fmt_dimensions(product.get('cartonDimensions')))
     text(ws, 'G6', fmt_dimensions(product.get('dimensions')))
-    formula(ws, 'E8', "='%s'!B19" % BOTTOM)
-    formula(ws, 'E9', "='%s'!B18" % BOTTOM)
+    formula(ws, 'E8', '=%s!B19*%d' % ("'%s'" % BOTTOM, multiplier) if multiplier != 1 else "='%s'!B19" % BOTTOM)
+    formula(ws, 'E9', '=%s!B18*%d' % ("'%s'" % BOTTOM, multiplier) if multiplier != 1 else "='%s'!B18" % BOTTOM)
     formula(ws, 'G8', "='%s'!B5" % BOTTOM)
     formula(ws, 'G9', "='%s'!B6" % BOTTOM)
     formula(ws, 'H8', '=E8*G8')
@@ -1357,7 +1373,7 @@ def write_front(ws, plan, sources, protection_total, area_row):
         if item and source:
             text(ws, 'B%d' % row, item.get('name'))
             text(ws, 'C%d' % row, item.get('spec') or '')
-            number(ws, 'D%d' % row, item.get('quantity'))
+            number(ws, 'D%d' % row, (item.get('quantity') or 0) * multiplier)
             text(ws, 'F%d' % row, item.get('unit') or 'PCS')
             formula(ws, 'G%d' % row, "=IF(ISNUMBER('%s'!G%d),'%s'!G%d,\"\")" % (BOTTOM, source['row'], BOTTOM, source['row']))
             formula(ws, 'H%d' % row, '=IF(ISNUMBER(G%d),D%d*G%d,NA())' % (row, row, row))
@@ -1409,7 +1425,7 @@ def write_front(ws, plan, sources, protection_total, area_row):
     add_link(ws, 'I%d' % protection, location="'%s'!A28" % BOTTOM, display='包材用量底稿')
 
     carton = layout['carton']
-    formula(ws, 'D%d' % carton, "=1/'%s'!B13" % BOTTOM)
+    number(ws, 'D%d' % carton, 1)
     text(ws, 'F%d' % carton, '箱')
     formula(ws, 'G%d' % carton, "='%s'!H%d*'%s'!B8" % (BOTTOM, area_row, BOTTOM))
     formula(ws, 'H%d' % carton, '=D%d*G%d' % (carton, carton))
@@ -1417,6 +1433,13 @@ def write_front(ws, plan, sources, protection_total, area_row):
     text(ws, 'I%d' % carton, carton_label)
     add_link(ws, 'I%d' % carton, location="'%s'!A%d" % (BOTTOM, plan['layout'].get('cartonSection', 0) or 0),
              display=carton_label)
+
+    # 固定费用按整箱：说明书 / 验货装柜 / 包装人工 ×N；贴标、护角每箱一次（模板已写 1、8）。
+    manual_row = layout['packagingStart'] + 2
+    cabinet_row = layout['protection'] + 1
+    labor_row = carton + 1
+    for row in (manual_row, cabinet_row, labor_row):
+        number(ws, 'D%d' % row, multiplier)
 
     cost = layout['cost']
     management = layout['management']
@@ -1446,6 +1469,18 @@ def write_front(ws, plan, sources, protection_total, area_row):
     formula(ws, 'L%d' % after_tax, '=G%d/G%d' % (profit, after_tax))
     numfmt(ws, 'L%d' % after_tax, '0.0%')
     numfmt(ws, 'G%d:I%d' % (cost, after_tax), '0.00')
+    # 整箱口径提示（模板 L1:Q7 已清空，这里用 J/K 两列，不占打印区）
+    text(ws, 'J1', '每箱件数')
+    number(ws, 'K1', pack_qty)
+    text(ws, 'J2', '含税整箱价')
+    formula(ws, 'K2', '=G%d' % after_tax)
+    text(ws, 'J3', '折合单件价')
+    formula(ws, 'K3', '=IFERROR(K2/K1,"待核价")')
+    numfmt(ws, 'K1', '0')
+    numfmt(ws, 'K2:K3', '0.00')
+    for ref in ('J1', 'J2', 'J3', 'K1', 'K2', 'K3'):
+        ws[ref].font = Font(name='Microsoft YaHei', size=9, color='FF6B7280')
+        ws[ref].alignment = Alignment(horizontal='left', vertical='center')
     ws.row_dimensions[before_tax].height = 24
     text(ws, 'B%d' % layout['footer'], inp.get('operator') or '自动核价')
     number(ws, 'E%d' % layout['footer'], excel_date(product['date']))
@@ -1518,6 +1553,8 @@ def write_landing(ws, plan):
     product = calc['product']
     accessories = list(calc.get('accessories') or [])
     protection = list(calc.get('protection') or [])
+    order = calc.get('order') or {}
+    pack_qty = order.get('unitsPerCarton') or 1
 
     def bom(ref):
         return "'%s'!%s" % (FRONT, ref)
@@ -1539,7 +1576,7 @@ def write_landing(ws, plan):
     def add(label, qty, unit, amount, tag=None):
         rows.append({'label': label, 'qty': qty, 'unit': unit, 'amount': amount, 'tag': tag})
 
-    # ---- 材料（铁+木）----
+    # ---- 材料（铁+木，整箱 N 件用量）----
     add('材料', '=SUM(%s)' % bom('E8:E9'), 'kg', '=%s' % bom('H12'), tag='material')
 
     # ---- 配件：紧固件合并行 + 模板同义行合并 ----
@@ -1596,8 +1633,8 @@ def write_landing(ws, plan):
         refs = [bom('H%d' % (14 + index)) for index in group['indices']]
         qty_refs = [bom('D%d' % (14 + index)) for index in group['indices']]
         if group['kind'] == 'fastener':
-            add(group['label'], 1, group['unit'], '=SUM(%s)' % ','.join(refs), tag='fastener')
-            fastener_row = len(rows) + 3
+            add(group['label'], pack_qty, '套', '=SUM(%s)' % ','.join(refs), tag='fastener')
+            fastener_row = 5 + len(rows) - 1
         elif len(refs) == 1:
             add(group['label'], '=%s' % qty_refs[0], group['unit'], '=%s' % refs[0], tag='accessory')
         else:
@@ -1611,10 +1648,10 @@ def write_landing(ws, plan):
         co = layout['coating']
         add('喷粉', '=%s' % bom('D%d' % co), 'kg', '=%s' % bom('H%d' % co), tag='coating')
 
-    # ---- 包装：纸箱拆到每件；四项固定费用每次都给 ----
-    add('纸箱', '=1/%s' % bot('B13'), '箱', '=%s' % bom('H%d' % carton_row), tag='carton')
+    # ---- 包装：纸箱 1 只整箱；固定费用按整箱（说明书/装柜/包装人工 ×N）----
+    add('纸箱', '=%s' % bom('D%d' % carton_row), '箱', '=%s' % bom('H%d' % carton_row), tag='carton')
     add('护角', '=%s' % bom('D%d' % corner_row), '个', '=%s' % bom('H%d' % corner_row), tag='corner')
-    add('说明书、贴标', 1, '套',
+    add('说明书、贴标', pack_qty, '套',
         '=%s+%s' % (bom('H%d' % bar_row), bom('H%d' % manual_row)), tag='manual')
     protection_start = bottom_layout.get('protectionStart')
     for index, item in enumerate(protection):
@@ -1629,7 +1666,7 @@ def write_landing(ws, plan):
     add('包装人工', '=%s' % bom('D%d' % labor_row), '件', '=%s' % bom('H%d' % labor_row), tag='labor')
     add('验货、装柜', '=%s' % bom('D%d' % cabinet_row), '件', '=%s' % bom('H%d' % cabinet_row), tag='inspection')
 
-    detail_start = 4
+    detail_start = 5
     cost_row = detail_start + len(rows)
     management_row = cost_row + 1
     profit_row = cost_row + 2
@@ -1655,7 +1692,7 @@ def write_landing(ws, plan):
     right = Alignment(horizontal='right', vertical='center')
     center = Alignment(horizontal='center', vertical='center', wrap_text=True)
 
-    # ---------- 顶部：货号 / 含税合计 ----------
+    # ---------- 顶部：货号 / 产品名称 / 装箱件数与整箱价 ----------
     ws['A1'].value = '货号'
     ws['A1'].font = font_label
     ws['A1'].alignment = left
@@ -1663,7 +1700,7 @@ def write_landing(ws, plan):
     ws['B1'].value = str(product.get('sku') or '')
     ws['B1'].font = font_sku
     ws['B1'].alignment = Alignment(horizontal='left', vertical='center', indent=1, shrink_to_fit=True)
-    ws['D1'].value = '含税合计（元/件）'
+    ws['D1'].value = '含税整箱价（元/箱）'
     ws['D1'].font = font_label
     ws['D1'].alignment = Alignment(horizontal='right', vertical='bottom', indent=1)
     ws.row_dimensions[1].height = 32
@@ -1681,13 +1718,29 @@ def write_landing(ws, plan):
     numfmt(ws, 'D2', '0.00')
     ws.row_dimensions[2].height = 38
 
+    ws['A3'].value = '装箱件数（件/箱）'
+    ws['A3'].font = font_label
+    ws['A3'].alignment = left
+    ws['B3'].value = pack_qty
+    ws['B3'].font = font_bold
+    ws['B3'].alignment = right
+    numfmt(ws, 'B3', '0')
+    ws['C3'].value = '折合单件价（元/件）'
+    ws['C3'].font = font_label
+    ws['C3'].alignment = Alignment(horizontal='right', vertical='center', indent=1)
+    ws['D3'].value = '=IFERROR(D%d/B3,0)' % total_row
+    ws['D3'].font = font_bold
+    ws['D3'].alignment = right
+    numfmt(ws, 'D3', '0.00')
+    ws.row_dimensions[3].height = 28
+
     for col, label in (('A', '成本明细'), ('B', '数量'), ('C', '单价'), ('D', '金额')):
-        ws['%s3' % col].value = label
-        ws['%s3' % col].font = font_header
-        ws['%s3' % col].fill = FILL_BAND
-        ws['%s3' % col].border = border
-        ws['%s3' % col].alignment = center
-    ws.row_dimensions[3].height = 30
+        ws['%s4' % col].value = label
+        ws['%s4' % col].font = font_header
+        ws['%s4' % col].fill = FILL_BAND
+        ws['%s4' % col].border = border
+        ws['%s4' % col].alignment = center
+    ws.row_dimensions[4].height = 30
 
     # ---------- 明细行 ----------
     for offset, row_def in enumerate(rows):
@@ -1696,7 +1749,7 @@ def write_landing(ws, plan):
         ws['B%d' % row].value = row_def['qty']
         ws['C%d' % row].value = '=IF(B%d>0,D%d/B%d,0)' % (row, row, row)
         ws['D%d' % row].value = row_def['amount']
-        numfmt(ws, 'B%d' % row, '0.###"%s"' % (row_def['unit'] or '个'))
+        numfmt(ws, 'B%d' % row, '0.###')
         numfmt(ws, 'C%d:D%d' % (row, row), '0.00')
         for col in 'ABCD':
             cell = ws['%s%d' % (col, row)]
@@ -1707,7 +1760,7 @@ def write_landing(ws, plan):
 
     # ---------- 成本合计 / 管理费 / 利润 / 税金 / 含税合计 ----------
     for row, label in ((cost_row, '成本合计'), (management_row, '管理费'),
-                       (profit_row, '利润'), (tax_row, '税金'), (total_row, '含税合计（元/件）')):
+                       (profit_row, '利润'), (tax_row, '税金'), (total_row, '含税合计（元/箱）')):
         # 税金行要保留 C 列税率，故只合并 A:B；其余行合并 A:C。
         merge(ws, 'A%d:B%d' % (row, row) if row == tax_row else 'A%d:C%d' % (row, row))
         ws['A%d' % row].value = label
@@ -1744,12 +1797,12 @@ def write_landing(ws, plan):
     footer_row = total_row + 2
     merge(ws, 'A%d:D%d' % (footer_row, footer_row))
     ws['A%d' % footer_row].value = ('价格依据、规格明细、档位与链接见「报价底稿」；'
-                                    '数量为每件产品用量，金额随底稿单价联动。')
+                                    '数量为整箱（%d 件）用量，金额随底稿单价联动。' % pack_qty)
     ws['A%d' % footer_row].font = font_label
     ws['A%d' % footer_row].alignment = Alignment(horizontal='left', vertical='center', wrap_text=True, indent=1)
     ws.row_dimensions[footer_row].height = 30
 
-    ws.freeze_panes = 'A4'
+    ws.freeze_panes = 'A5'
     ws.print_area = 'A1:D%d' % footer_row
     ws.sheet_properties.pageSetUpPr = PageSetupProperties(fitToPage=True)
     ws.page_setup.paperSize = 9
@@ -1762,7 +1815,8 @@ def write_landing(ws, plan):
     ws.page_margins.top = 0.5
     ws.page_margins.bottom = 0.5
 
-    return {'lastRow': footer_row, 'headerRow': 3, 'detailStart': detail_start,
+    return {'lastRow': footer_row, 'headerRow': 4, 'detailStart': detail_start,
+            'packQuantity': pack_qty,
             'costRow': cost_row, 'managementRow': management_row, 'profitRow': profit_row,
             'taxRow': tax_row, 'totalRow': total_row, 'totalCell': 'D%d' % total_row,
             'fixedFees': {'护角': 'D%d' % (detail_start + _find_row(rows, '护角')),
@@ -1960,9 +2014,13 @@ def evaluate_and_verify(path, plan):
     expect(landing['A1'].value == '货号', '对内报价单 A1 缺少「货号」')
     expect(landing['B1'].value == str(plan['calc']['product'].get('sku') or ''),
            '对内报价单 货号与产品不符')
-    expect(landing['A3'].value == '成本明细' and landing['B3'].value == '数量'
-           and landing['C3'].value == '单价' and landing['D3'].value == '金额',
+    expect(landing['A3'].value == '装箱件数（件/箱）', '对内报价单 A3 缺少「装箱件数」')
+    expect(landing['A4'].value == '成本明细' and landing['B4'].value == '数量'
+           and landing['C4'].value == '单价' and landing['D4'].value == '金额',
            '对内报价单 四列表头不是 成本明细/数量/单价/金额')
+    pack_qty = (plan['calc'].get('order') or {}).get('unitsPerCarton') or 1
+    expect(landing['B3'].value == pack_qty, '对内报价单 装箱件数应为 %r，实际 %r' % (pack_qty, landing['B3'].value))
+    expect('整箱' in str(landing['D1'].value or ''), '对内报价单 右上角未标注含税整箱价')
     expect(bool(total_row), '对内报价单 未记录含税合计行')
     if total_row:
         expect(landing['D2'].value == '=D%d' % total_row, '对内报价单 顶部含税合计未引用底部合计')
@@ -1975,16 +2033,18 @@ def evaluate_and_verify(path, plan):
     if ready:
         expect(isinstance(landing_total, float) and isinstance(after_tax_value, float)
                and abs(landing_total - after_tax_value) <= 1e-6,
-               '对内报价单 含税合计%r与报价BOM含税报价%r不一致' % (landing_total, after_tax_value))
+               '对内报价单 含税整箱价%r与报价BOM含税报价%r不一致' % (landing_total, after_tax_value))
     else:
         expect(landing_total == '待核价',
                '待核价草稿的含税合计应显示「待核价」，实际为 %r' % (landing_total,))
-    fixed_want = {'护角': 1.6, '说明书、贴标': 4.0, '包装人工': 5.0, '验货、装柜': 1.5}
+    # 固定费用按整箱：贴标 1.5/箱、护角 1.6/箱、说明书 2.5N、装柜 1.5N、包装人工 5N。
+    fixed_want = {'护角': 1.6, '说明书、贴标': 2.5 * pack_qty + 1.5,
+                  '包装人工': 5.0 * pack_qty, '验货、装柜': 1.5 * pack_qty}
     landing_labels = [row.get('label') for row in (landing_info.get('rows') or [])]
     for label, cell in (landing_info.get('fixedFees') or {}).items():
         got = values.get('%s!%s' % (LANDING, cell))
         expect(isinstance(got, float) and abs(got - fixed_want.get(label, 0)) <= 1e-9,
-               '对内报价单 固定费用「%s」应为 %.2f 元/件，实际 %r' % (label, fixed_want.get(label, 0), got))
+               '对内报价单 固定费用「%s」应为 %.2f 元/箱，实际 %r' % (label, fixed_want.get(label, 0), got))
         expect(landing_labels.count(label) == 1, '对内报价单 固定费用「%s」重复出现' % label)
     landing_setup = landing.page_setup
     expect(str(landing_setup.paperSize) == '9' and landing_setup.orientation == 'landscape',
@@ -2021,6 +2081,7 @@ def evaluate_and_verify(path, plan):
             'fixedFees': {label: values.get('%s!%s' % (LANDING, cell))
                           for label, cell in (landing_info.get('fixedFees') or {}).items()},
             'fastenerRow': landing_info.get('fastenerRow'),
+            'packQuantity': (plan.get('calc') or {}).get('order', {}).get('unitsPerCarton') or 1,
             'costRow': landing_info.get('costRow'),
             'costAmount': values.get('%s!D%s' % (LANDING, landing_info.get('costRow'))),
             'managementRow': landing_info.get('managementRow'),

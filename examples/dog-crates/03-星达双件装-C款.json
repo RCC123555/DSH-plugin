@@ -1,0 +1,107 @@
+{
+  "product": {
+    "name": "星达三部户外狗笼 C 款（双件装）",
+    "sku": "XD-DOG-C2",
+    "date": "2026-11-30",
+    "material": "metal",
+    "netWeightKg": 10,
+    "netWeightBasis": "assembled",
+    "dimensions": {
+      "length": 150,
+      "width": 62,
+      "height": 85,
+      "unit": "cm"
+    },
+    "cartonDimensions": {
+      "length": 155,
+      "width": 65,
+      "height": 88,
+      "unit": "cm"
+    },
+    "images": []
+  },
+  "order": {
+    "quantity": 500,
+    "unitsPerCarton": 2,
+    "basis": "piece"
+  },
+  "processing": {
+    "needsCoating": true
+  },
+  "woodPieces": [],
+  "accessories": [
+    {
+      "name": "内六角法兰面螺丝",
+      "spec": "M6×15MM",
+      "unit": "个",
+      "quantity": 16,
+      "templateKey": "m6-flange-screw",
+      "weightKgPerUnit": 0.004,
+      "weightSourceType": "estimate",
+      "weightBasis": "合成演示夹具4g/个，不是实测"
+    },
+    {
+      "name": "螺母",
+      "spec": "M6",
+      "unit": "个",
+      "quantity": 16,
+      "templateKey": "m6-nut",
+      "weightKgPerUnit": 0.002,
+      "weightSourceType": "estimate",
+      "weightBasis": "合成演示夹具2g/个，不是实测"
+    }
+  ],
+  "packaging": {
+    "requireTopBottomEps": false,
+    "topBottomClearanceCm": 3,
+    "protection": [
+      {
+        "name": "EPS上下整片（贴箱）",
+        "material": "EPS",
+        "spec": "15kg/m3、1.5cm厚",
+        "quantity": 2,
+        "pricing": "volume",
+        "densityKgM3": 15,
+        "templateKey": "eps-15-volume",
+        "notes": "按整箱尺寸自动裁切（长宽各减 3cm），425 元/m³ 参考价",
+        "fitToCarton": "topBottom"
+      },
+      {
+        "name": "EPS前后整片（贴箱）",
+        "material": "EPS",
+        "spec": "15kg/m3、1.5cm厚",
+        "quantity": 2,
+        "pricing": "volume",
+        "densityKgM3": 15,
+        "templateKey": "eps-15-volume",
+        "notes": "按整箱尺寸自动裁切（长高各减 3cm），425 元/m³ 参考价",
+        "fitToCarton": "frontBack"
+      },
+      {
+        "name": "中间隔层瓦楞垫片",
+        "material": "cardboard",
+        "spec": "三层瓦楞、按箱裁切",
+        "quantity": 2,
+        "pricing": "area",
+        "fitToCarton": "side",
+        "densityKgM3": 0,
+        "unitPrice": 2.4,
+        "priceKind": "regular",
+        "templateKey": null,
+        "notes": "隔层垫片按箱计，2 片/箱，2.40 元/片（合成演示价）",
+        "sourceType": "estimate",
+        "estimateApproved": true,
+        "weightKgPerUnit": 0.12,
+        "weightSourceType": "estimate",
+        "weightBasis": "三层瓦楞垫片约 0.12kg/片（合成演示）"
+      }
+    ],
+    "epsExceptionBasis": "双件装整箱 EPS 按箱规 fitToCarton 核算，上下各 2 片、前后各 1 片，覆盖按箱计。"
+  },
+  "assumptions": [
+    "2026-11-30 星达三部户外狗笼四款验收样例；尺寸与配件为合成演示输入。"
+  ],
+  "customer": {
+    "name": "星达三部"
+  }
+}

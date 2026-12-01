@@ -2,10 +2,10 @@
 """把多份「三表报价」工作簿合并成一个交付工作簿。
 
 合并规则（与历史交付一致）：
-- 每个产品一张工作表，工作表名形如 ``01_产品简称``；
-- 表内自上而下依次是「对内报价单」「报价BOM」「报价底稿」三块，块间空 3 行；
-  对内报价单从第 1 行起，报价BOM 首页脚之后第 4 行，报价底稿再往后第 4 行；
-- 三表的列宽取逐列最大值（保证各段内容都能读）；
+- 工作簿第一张固定为「对内报价单」，各款简易报价从左到右并排：A、F、K、P 起，
+  每款占 4 列、块间空 1 列；各款从同一行起，合计行按本批最长款对齐；
+- 每个产品一张工作表，工作表名形如 ``01_产品简称``，表内自上而下是「报价BOM」「报价底稿」；
+- 产品分表的列宽取两表逐列最大值（保证内容都能读）；
 - 公式、合并单元格、超链接、图片、行高、数字格式全部随内容搬运，
   公式里的跨表引用改写成本表引用（按块行偏移整体下移）。
 """
@@ -22,7 +22,7 @@ from pathlib import Path
 import openpyxl
 from openpyxl.drawing.image import Image as XLImage
 from openpyxl.styles import Alignment, Border, Font, PatternFill
-from openpyxl.utils import get_column_letter
+from openpyxl.utils import column_index_from_string, get_column_letter
 from openpyxl.worksheet.hyperlink import Hyperlink
 
 FRONT = '报价BOM'
@@ -156,6 +156,128 @@ def _copy_merges(src_ws, dst_ws, *, rows, row_offset):
                                end_row=min(merged.max_row, rows) + row_offset, end_column=merged.max_col)
 
 
+
+def _shift_ref_both(ref: str, *, map_row, col_delta: int) -> str:
+    out = []
+    for endpoint in ref.split(':'):
+        m = ENDPOINT.fullmatch(endpoint)
+        if not m:
+            return ref
+        col = get_column_letter(column_index_from_string(m.group('col')) + col_delta)
+        out.append('%s%s%s%d' % (m.group('cdollar'), col, m.group('rdollar'), map_row(int(m.group('row')))))
+    return ':'.join(out)
+
+
+def rewrite_landing_formula(formula: str, *, col_delta: int, map_row, sheet_targets: dict) -> str:
+    """改写并排首页里的公式。
+
+    col_delta     : 本款在首页里的列偏移（0/5/10/15…）。
+    map_row       : 首页内的行映射（明细行不动，汇总行整体下移 extra 行使合计对齐）。
+    sheet_targets : {源表名: (产品分表名, 行偏移)}，用于把本表引用改成对应产品分表。
+    """
+    if not isinstance(formula, str) or not formula.startswith('='):
+        return formula
+    pieces = STRING_LITERAL.split(formula)
+    for index in range(0, len(pieces), 2):
+        chunk = pieces[index]
+
+        def repl(match: re.Match) -> str:
+            sheet = match.group('sheet')
+            if sheet:
+                name = sheet.strip("'")
+                target = sheet_targets.get(name)
+                if not target:
+                    return match.group(0)
+                new_name, delta = target
+                return "'%s'!%s" % (new_name, _shift_ref(match.group('ref'), delta))
+            return _shift_ref_both(match.group('ref'), map_row=map_row, col_delta=col_delta)
+
+        pieces[index] = REF.sub(repl, chunk)
+    return ''.join(pieces)
+
+
+def _landing_rows(ws):
+    """返回 (成本合计行, 含税合计行, 最后有效行)。"""
+    cost_row = total_row = None
+    last_row = 1
+    for r in range(1, ws.max_row + 1):
+        label = str(ws.cell(r, 1).value or '')
+        if cost_row is None and label.startswith('成本合计'):
+            cost_row = r
+        if total_row is None and label.startswith('含税合计'):
+            total_row = r
+        if ws.cell(r, 1).value not in (None, ''):
+            last_row = r
+    return cost_row, total_row, last_row
+
+
+def build_landing_sheet(workbook, products):
+    """把各产品的「对内报价单」并排拼成工作簿第一张。"""
+    blocks = []
+    for product in products:
+        if not product.get('hasLanding'):
+            continue
+        src = openpyxl.load_workbook(product['path'])
+        ws = src[LANDING]
+        cost_row, total_row, last_row = _landing_rows(ws)
+        if not cost_row or not total_row:
+            continue
+        blocks.append(dict(product, ws=ws, costRow=cost_row, totalRow=total_row, lastRow=last_row))
+    if not blocks:
+        return None
+    global_total = max(b['totalRow'] for b in blocks)
+    sheet = workbook.create_sheet(index=0, title=LANDING)
+    sheet.sheet_view.showGridLines = False
+    last_col = LANDING_COLS
+    for i, block in enumerate(blocks):
+        ws = block['ws']
+        col_off = i * (LANDING_COLS + 1)
+        extra = global_total - block['totalRow']
+        cost_row = block['costRow']
+
+        def map_row(r, cost_row=cost_row, extra=extra):
+            return r + extra if r >= cost_row else r
+
+        targets = {FRONT: (block['title'], block['frontStart'] - 1),
+                   BOTTOM: (block['title'], block['bottomStart'] - 1)}
+        for r in range(1, block['lastRow'] + 1):
+            dst_row = map_row(r)
+            for c in range(1, LANDING_COLS + 1):
+                src_cell = ws.cell(r, c)
+                dst_cell = sheet.cell(dst_row, c + col_off)
+                if isinstance(src_cell.value, str) and src_cell.value.startswith('='):
+                    dst_cell.value = rewrite_landing_formula(src_cell.value, col_delta=col_off,
+                                                             map_row=map_row, sheet_targets=targets)
+                elif src_cell.value is not None:
+                    dst_cell.value = src_cell.value
+                _copy_style(src_cell, dst_cell)
+            height = ws.row_dimensions[r].height
+            if height:
+                sheet.row_dimensions[dst_row].height = height
+        for merged in ws.merged_cells.ranges:
+            if merged.min_col > LANDING_COLS:
+                continue
+            sheet.merge_cells(start_row=map_row(merged.min_row), start_column=merged.min_col + col_off,
+                              end_row=map_row(merged.max_row),
+                              end_column=min(merged.max_col, LANDING_COLS) + col_off)
+        for c in range(1, LANDING_COLS + 1):
+            width = ws.column_dimensions[get_column_letter(c)].width or DEFAULT_COL_WIDTH
+            sheet.column_dimensions[get_column_letter(c + col_off)].width = width
+        if i < len(blocks) - 1:
+            sheet.column_dimensions[get_column_letter(col_off + LANDING_COLS + 1)].width = 3
+        last_col = max(last_col, col_off + LANDING_COLS)
+    sheet.print_area = 'A1:%s%d' % (get_column_letter(last_col), global_total + 2)
+    sheet.sheet_properties.pageSetUpPr = copy.copy(blocks[0]['ws'].sheet_properties.pageSetUpPr)
+    sheet.page_setup.paperSize = 9
+    sheet.page_setup.orientation = 'landscape'
+    sheet.page_setup.fitToWidth = 1
+    sheet.page_setup.fitToHeight = 1
+    sheet.page_setup.horizontalCentered = True
+    return {'rows': global_total + 2, 'columns': last_col,
+            'blocks': [{'title': b['title'], 'startColumn': i * (LANDING_COLS + 1) + 1,
+                        'startLetter': get_column_letter(i * (LANDING_COLS + 1) + 1),
+                        'totalRow': global_total} for i, b in enumerate(blocks)]}
+
 def _max_widths(*sources) -> dict:
     widths = {}
     for ws in sources:
@@ -174,42 +296,31 @@ def _footer_row(ws) -> int:
 
 
 def build_product_sheet(target, source_path: Path, title: str):
+    """产品分表只放「报价BOM」+「报价底稿」两块；简易报价统一放到工作簿首张「对内报价单」。"""
     src = openpyxl.load_workbook(source_path)
     front, bottom = src[FRONT], src[BOTTOM]
     has_landing = LANDING in src.sheetnames
-    landing = src[LANDING] if has_landing else None
 
-    landing_rows = landing.max_row if landing is not None else 0
     front_last = _footer_row(front)
     bottom_last = bottom.max_row
 
-    landing_start = 1
-    front_start = (landing_rows + GAP) if has_landing else 1
+    front_start = 1
     bottom_start = front_start + front_last - 1 + GAP
     deltas = {FRONT: front_start - 1, BOTTOM: bottom_start - 1}
-    if has_landing:
-        deltas[LANDING] = landing_start - 1
 
     sheet = target.create_sheet(title=title)
     sheet.sheet_view.showGridLines = False
 
-    if landing is not None:
-        _copy_block(landing, sheet, rows=landing_rows, cols=LANDING_COLS, row_offset=0,
-                    block_delta=deltas[LANDING], deltas=deltas,
-                    images=list(getattr(landing, '_images', []) or []))
     _copy_block(front, sheet, rows=front_last, cols=FRONT_COLS, row_offset=deltas[FRONT],
                 block_delta=deltas[FRONT], deltas=deltas,
                 images=list(getattr(front, '_images', []) or []))
     _copy_block(bottom, sheet, rows=bottom_last, cols=FRONT_COLS, row_offset=deltas[BOTTOM],
                 block_delta=deltas[BOTTOM], deltas=deltas, images=[])
 
-    if landing is not None:
-        _copy_merges(landing, sheet, rows=landing_rows, row_offset=deltas[LANDING])
     _copy_merges(front, sheet, rows=front_last, row_offset=deltas[FRONT])
     _copy_merges(bottom, sheet, rows=bottom_last, row_offset=deltas[BOTTOM])
 
-    width_sources = [front, bottom] + ([landing] if landing is not None else [])
-    for key, width in _max_widths(*width_sources).items():
+    for key, width in _max_widths(front, bottom).items():
         sheet.column_dimensions[key].width = width
 
     last_row = deltas[BOTTOM] + bottom_last
@@ -218,8 +329,7 @@ def build_product_sheet(target, source_path: Path, title: str):
     sheet.page_setup.orientation = 'landscape'
     sheet.page_setup.fitToWidth = 1
     sheet.page_setup.fitToHeight = 0
-    return {'title': title,
-            'landingRows': landing_rows, 'landingStart': landing_start,
+    return {'title': title, 'hasLanding': has_landing,
             'frontRows': front_last, 'frontStart': front_start,
             'bottomRows': bottom_last, 'bottomStart': bottom_start,
             'lastRow': last_row}
@@ -292,12 +402,21 @@ def main(argv=None):
         write_summary(workbook, summary)
 
     sheets = []
+    products = []
     for index, source in enumerate(sources):
         if index < len(names) and names[index]:
             title = names[index]
         else:
             title = re.sub(r'[\\/:*?"<>|]+', '_', source.stem)[:31]
-        sheets.append(build_product_sheet(workbook, source, title))
+        info = build_product_sheet(workbook, source, title)
+        sheets.append(info)
+        products.append(dict(info, path=source))
+
+    landing = build_landing_sheet(workbook, products)
+    if landing is not None:
+        workbook.active = 0
+        for position, ws in enumerate(workbook.worksheets):
+            ws.sheet_view.tabSelected = position == 0
 
     if workbook.calculation is None:
         from openpyxl.workbook.properties import CalcProperties
@@ -308,7 +427,8 @@ def main(argv=None):
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     workbook.save(out)
-    print(json.dumps({'ok': True, 'output': str(out.resolve()), 'sheets': sheets}, ensure_ascii=False))
+    print(json.dumps({'ok': True, 'output': str(out.resolve()), 'sheets': sheets,
+                      'landing': landing}, ensure_ascii=False))
     return 0
 
 

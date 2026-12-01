@@ -1,12 +1,20 @@
-# 五金产品报价 · DSH 插件（hardware-quote 3.5.0）
+# 五金产品报价 · DSH 插件（hardware-quote 3.6.0）
 
-把 Codex 版 `hardware-quote` 2.4.1 重做成 DeepSeek Harness 插件：**1 个技能 + 8 个 `hwq_*` 工具**，保留原有全部报价规则，并重做 1688 自动登录/搜索/证据这条最薄弱的能力。3.3.0 起增加**跨机共享的物料价格记忆**与**后台查价 + 验证时弹窗**策略；3.4.0 修掉「记忆不生效、查询白花钱」；3.5.0 新增**对内报价单首页**（四列落地页，默认选中）。
+把 Codex 版 `hardware-quote` 2.4.1 重做成 DeepSeek Harness 插件：**1 个技能 + 8 个 `hwq_*` 工具**，保留原有全部报价规则，并重做 1688 自动登录/搜索/证据这条最薄弱的能力。3.3.0 起增加**跨机共享的物料价格记忆**与**后台查价 + 验证时弹窗**策略；3.4.0 修掉「记忆不生效、查询白花钱」；3.5.0 新增**对内报价单首页**（四列落地页，默认选中）；3.6.0 改为**整箱报价 + 并排首页**：一箱 N 件按整箱计价，合并工作簿首页由各款从左到右并排（A/F/K/P…），产品分表只留 BOM 与底稿。
 
 - 技能名：`hardware-quote`
 - 包名：`hardware-quote-dsh-plugin`（bundle 入口 `lib/index.mjs`，`inject: ["tools"]`）
 - 依赖：宿主 Node（v24+）、DSH 运行时自带 Python（openpyxl + Pillow）；**不需要** LibreOffice、不需要 MCP、不需要第三方 npm 包
 
-## 3.5.0 新增
+## 3.6.0 新增
+
+- **整箱报价（一箱 N 件）**：主料、配件、开料焊接打磨、喷粉全部按箱内件数 ×N（单价不变）；底稿「每件用量」仍是单件口径，已按整箱录入的用量用 `order.basis:"carton"` 声明、不再乘 N。纸箱一箱 1 只，按该款实际外箱尺寸算整箱价；保护包材按整箱尺寸重算（`fitToCarton` 按上下/前后/侧面取箱规各减 3cm）。
+- **固定费用按箱**：说明书 2.50×N、包装人工 5.00×N、验货装柜 1.50×N，贴标 1.50×1/箱、护角 8×0.20=1.60/箱 ⇒ 每箱 `9.00N+3.10`（单件 12.10、双件 21.10）；首页把「说明书、贴标」合并为一行 `2.50N+1.50`。
+- **并排首页**：合并工作簿第一张「对内报价单」由各款并排组成，每款 4 列、块间空 1 列（A/F/K/P…）；各款同一行起、明细区取本批最长款、合计行对齐（短的补空行）；新增款式向右排。块内 R1 货号+含税整箱价（元/箱）、R2 产品名称、R3 装箱件数+折合单件价（元/件）、R4 表头，明细 R5 起。产品分表只留 报价BOM+报价底稿，`00_汇总`/`00_口径说明` 随后。
+- **数量纯数字**：首页数量列格式改 `0.###`，不带「个/套/kg/箱」后缀，保留小数并可直接参与运算。
+- **三处同一口径**：首页、产品 BOM、`00_汇总` 的含税整箱价取同一计算结果，`buildQuote`/`buildBatch` 强校验到 1e-6；汇总新增「装箱件数」「含税整箱价 Q」「折合单件价」列。
+
+## 3.5.0 新增（历史；3.6.0 已改为整箱口径，见上）
 
 - **对内报价单首页**：单产品工作簿改为三张表，顺序固定「对内报价单」「报价BOM」「报价底稿」，打开即停在首页。首页只留「成本明细/数量/单价/金额」四列（原模板「系数」列改为「单价」），顶部放大 货号 与「含税合计（元/件）」，底部依次 管理费、利润、税金、含税合计。
 - **金额全部是公式**：首页每一行金额=`'报价BOM'`/`'报价底稿'` 单元格引用，单价=`金额÷数量`（不加 ROUND，只在显示上两位小数），所以改底稿单价会同步联动；首页合计与 BOM 含税报价逐分一致（`buildQuote` 会强校验，不一致直接失败）。
@@ -42,7 +50,7 @@
 
 ## 安装
 
-本机 desktop profile 以 `link:` 方式安装（`hardware-quote-dsh-plugin 3.5.0` → `link:D:/工作/Projects/DSH/hardware-quote`），改完源码重载插件即生效。重装/更新：
+本机 desktop profile 以 `link:` 方式安装（`hardware-quote-dsh-plugin 3.6.0` → `link:D:/工作/Projects/DSH/hardware-quote`），改完源码重载插件即生效。重装/更新：
 
 ```
 plugin_manager({action:"install_bundle", target:"D:/工作/Projects/DSH/hardware-quote"})
@@ -61,7 +69,7 @@ github:RCC123555/DSH-plugin#五金报价
 想锁版本、避免两台机器随上游漂移，就钉 tag（推荐，tag 名带插件前缀）：
 
 ```
-github:RCC123555/DSH-plugin#五金报价-v3.5.0
+github:RCC123555/DSH-plugin#五金报价-v3.6.0
 ```
 
 装好后在 profile 里登记为 `hardware-quote-dsh-plugin`，`cordis.patch.yml` 自动插入 id `hardware-quote`。
@@ -75,7 +83,7 @@ github:RCC123555/DSH-plugin#五金报价-v3.5.0
 一个仓库放多个插件：**每个插件一个分支，分支名 = 插件名**；不建子目录、不做 monorepo，每个分支的根目录就是那个插件的包根。
 
 - 本插件在分支 `五金报价`：`github:RCC123555/DSH-plugin#五金报价`（不写 `#分支` 就装仓库默认分支）
-- 中文分支名已实测可被 pnpm/git 正常解析（`pnpm add github:RCC123555/DSH-plugin#五金报价` → `hardware-quote-dsh-plugin 3.5.0`）；若某台机器或工具对非 ASCII ref 不友好，把分支改成英文名（如 `hardware-quote`）即可，仓库内文件不用动。
+- 中文分支名已实测可被 pnpm/git 正常解析（`pnpm add github:RCC123555/DSH-plugin#五金报价` → `hardware-quote-dsh-plugin 3.6.0`）；若某台机器或工具对非 ASCII ref 不友好，把分支改成英文名（如 `hardware-quote`）即可，仓库内文件不用动。
 - 新增插件（干净起点，不带别人的文件）：
 
 ```
@@ -84,7 +92,7 @@ git add -A && git commit -m "feat: 新插件名 初始提交"
 git push -u origin "新插件名"
 ```
 
-- tag 带插件前缀，避免跨分支撞名：`五金报价-v3.5.0`（当前版本）、`新插件名-v1.0.0`
+- tag 带插件前缀，避免跨分支撞名：`五金报价-v3.6.0`（当前版本）、`新插件名-v1.0.0`
 - 好处：每个分支都满足「仓库根即包根」，`github:` spec 不需要 `#path:/子目录`，桌面端插件管理器能直接装。
 
 ## 怎么用
@@ -102,8 +110,8 @@ git push -u origin "新插件名"
 | 工具 | 作用 |
 | --- | --- |
 | `hwq_calculate` | 纯计算：重量拆分、成本、加工/喷涂/包装、利润与税金，返回 `ready`/`draftOnly`/`blockingIssues` |
-| `hwq_quote` | 单产品：生成「对内报价单 + 报价BOM + 报价底稿」三工作表 Excel（首页四列落地页并默认选中、模板扩行、未税报价行、嵌入产品图、逐家 1688 证据、脚本复算区块） |
-| `hwq_quote_batch` | 多产品：一个工作簿、每款一张分表（`01_…`）+ `00_汇总` 跨款对比 + `00_口径说明`，公式改写为本表引用，附静态逐格校验 |
+| `hwq_quote` | 单产品：生成「对内报价单 + 报价BOM + 报价底稿」三工作表 Excel（首页四列落地页并默认选中、数量纯数字、按 N 件/箱整箱计价；模板扩行、未税报价行、嵌入产品图、逐家 1688 证据、脚本复算区块） |
+| `hwq_quote_batch` | 多产品：一个工作簿，首页「对内报价单」各款从左到右并排（A/F/K/P…）+ 每款一张分表（`01_…`，只含 BOM+底稿）+ `00_汇总` 跨款对比 + `00_口径说明`，公式改写为指向本款分表，附静态逐格校验 |
 | `hwq_1688_login` | `status`/`open`/`show`/`hide`/`flush`：查登录态、开登录页（用户扫码）、把窗口调到前台/收回后台、把登录态强制落盘到持久 Chrome profile |
 | `hwq_1688_search` | 关键词或以图搜款，返回真实候选（URL/标题/价格文本/单位/MOQ/供应商）与 `blocked`/截图 |
 | `hwq_1688_offer` | 打开详情页抽 SKU、阶梯价、起订量，标出选中规格 |
@@ -149,7 +157,7 @@ NODE="C:/Users/Lenovo/.dsh/dsh-runtimes/dsh-primary-runtime/dependencies/node/bi
 2. **打印页数未渲染验证**：BOM A4 纵向 `fitToWidth=1/fitToHeight=1`、底稿 A3 横向 `fitToWidth=1/fitToHeight=0` 已写入，但底稿 79 行预计不止 1 页——只保证三张工作表，首页/ BOM 各压一页，底稿不保证严格一页。
 3. **1688 页面结构易变**：解析层对 JS 壳/改版有回退，但搜索页单位与 MOQ 常缺失，必须进详情页确认；反爬/验证码交用户手动完成。
 4. **以图搜款**走平台上传面板，端到端稳定性弱于关键词搜索，建议关键物料仍用关键词复核。
-5. 单产品单箱模型（每箱件数用于摊纸箱费），未接旧包的 6 份补充模板。
+5. 整箱报价按「一箱 N 件」建模（纸箱一箱 1 只、材料/配件/加工 ×N）；未接旧包的 6 份补充模板。
 6. 插件内 Chrome 与宿主 ego 浏览器是两套独立实例；两者不要同时操作同一个 1688 账号的敏感操作。
 7. **价格记忆是“上次抓到的价格”**：180 天内直接复用可省时间，但市场调价、SKU 下架或页面改价不会立刻反映；关键单要求实时价时传 `useMemory:false`。记忆放在 public 仓库，只有 1688 公共页面价格与供应商/标题，不含账号、Cookie、截图和报价 Excel；介意公开可改用 `HWQ_MEMORY_DIR` 私有目录或另建私有仓库。
 8. **包装默认值是报价口径，不是实物测量**：EPS 前后片按 `(长−3)×(高−3)` 估算；若实物是分体垫块/护角，按实际尺寸录入并说明，工具只校验完整片覆盖，不判断结构合理性。
@@ -161,13 +169,13 @@ hardware-quote/
   lib/index.mjs        插件入口：注册 hardware-quote 技能 + 8 个工具
   lib/pricing.mjs      定价引擎（旧 calculate.mjs 全量移植 + blockingIssues 分类）
   lib/lookup.mjs       证据校验与均价（旧 1688-lookup.mjs 移植）
-  lib/quote.mjs        三表 Excel 导出编排（对内报价单 → template 扩行 → python → 读回复核）
+  lib/quote.mjs        三表 Excel 导出编排（对内报价单 → template 扩行 → python → 读回复核；整箱 N 件口径）
   lib/batch.mjs        多产品合并交付编排（逐款导出 → 汇总 → 合并 → 静态校验）
   lib/cdp.mjs          零依赖 CDP 客户端（持久 Chrome、导航、求值、截图、cookie 元数据）
   lib/ali1688.mjs      1688 业务层（登录态、搜索、以图搜款、详情、证据映射、挑战/弹窗闭环）
   lib/memory.mjs       价格记忆（GitHub price-memory 分支 / 目录后端、TTL、合并、降级）
   python/build_workbook.py  openpyxl 生成工作簿 + 读回求值校验
-  python/merge_quotes.py    多产品分表合并（公式改写为同表引用）
+  python/merge_quotes.py    多产品合并（并排首页 + 分表只留 BOM/底稿，公式改写为指向本款分表）
   python/verify_merge.py    合并件逐格静态校验
   skill/SKILL.md       技能正文（注册进 DSH skills 服务）
   skill/references/    报价规则/输入契约/1688 流程/定价依据/发布说明

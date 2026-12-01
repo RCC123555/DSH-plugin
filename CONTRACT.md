@@ -107,6 +107,24 @@ export function statusMemory / listMemory / forgetMemory / pruneMemory / clearMe
 ## 工具注册（Lead 在 `lib/index.mjs`）
 `hwq_calculate`、`hwq_quote`、`hwq_quote_batch`、`hwq_1688_login`、`hwq_1688_search`、`hwq_1688_offer`、`hwq_1688_average`、`hwq_price_memory`。参数用 JSON Schema；返回值同时给模型可读文本摘要 + 结构化数据。所有工具都必须：参数校验失败时返回可修正的错误；不静默编造数据。
 
+## 3.6.0 契约增量（整箱报价 + 并排首页）
+
+### `lib/pricing.mjs`（A）
+- `VERSION = '3.1.0'`；`FIXED_PACKAGING` 每项含 `perCarton`（贴标、护角按箱计；说明书、装柜人工、包装人工按件计），新增 `export function fixedPackagingFor(unitsPerCarton = 1)` → `{unitsPerCarton, items:[{..., cartonQuantity, amount}], total}`，`total = 9N + 3.10`。
+- `calculate(input)` 新增：`order.basis`（`piece` 默认 / `carton`，兼容 `quantityBasis`）、`order.cartonFactor`、`order.unitsPerCarton`；`costs` 全部为**整箱金额**（`carton` 不再除 N，`fixedPackaging` 取 `fixedPackagingFor(N).total`）；`totals` 增 `perCarton`/`perPiece`/`beforeTaxPerPiece`；`weights` 增 `grossCarton`/`netCarton`。
+- 保护包材 `packaging.protection[]` 支持 `perCarton:true` 与 `fitToCarton:"topBottom"|"frontBack"|"side"`：后者按外箱尺寸各减 `clearance`（默认 3cm）重算长宽、厚取原 `dimensions.height`（缺省 1.5cm）；`perCarton`/`fitToCarton` 条目不再乘 N，其余乘 N；EPS 覆盖检查按每箱片数统计。
+
+### `lib/quote.mjs`（B）+ `python/build_workbook.py`（B）
+- `write_front`：金属/木重量、配件数量、说明书/装柜/包装人工数量按 N；纸箱行数量固定 1、标签「整箱纸箱费用（元/箱）」；右上 J/K 提示区（每箱件数、含税整箱价、折合单件价）。
+- `write_landing`：R1 货号/含税整箱价（元/箱）、R2 产品名称/合计、R3 装箱件数（件/箱）/折合单件价（元/件）、R4 四列表头、明细 R5 起；数量格式 `0.###` 纯数字；合计标签「含税合计（元/箱）」；`freeze_panes='A5'`；返回含 `headerRow`/`detailStart`/`packQuantity`。
+- `write_bottom`：N>1 时「每件用量」C 列写单件数值；纸箱费用行 `=展开面积×B8`（一箱 1 只）。
+- `checks.landing` 增 `packQuantity`/`perPiece`；`metadata` 增 `perCarton`/`perPiece`；JS 强校验首页合计 = `totals.afterTax`（1e-6）。
+
+### `lib/batch.mjs`（Lead）+ `python/merge_quotes.py` + `python/verify_merge.py`（Lead）
+- 合并结构：第一张 `对内报价单`（各款并排，`build_landing_sheet`，块偏移 `i*(LANDING_COLS+1)`，合计行统一 `global_total`，`rewrite_landing_formula` 改写为「本款分表 + 行偏移」），随后 `00_汇总`/`00_口径说明`/`NN_产品`；产品分表只含 报价BOM+报价底稿（`build_product_sheet` 返回 `{frontRows, frontStart, bottomRows, bottomStart, lastRow}`）。
+- `verify_merge.py` pairs 6 元素 `[sheet, source, front_rows, bottom_rows, front_start, bottom_start]`，并校验首页 `landing.blocks`（值 + 改写后公式）。
+- `SUMMARY_HEADERS` 25 列，索引 5=装箱件数、17=整箱成本C、22=含税整箱价Q、23=折合单件价、24=备注/风险；合计只累加第 10–22 列。
+
 ## 通用工程约束
 - ESM，`import` 只用 `node:*` 内置模块；不要 import 任何 npm 包；不要读 asar。
 - 面向 Windows 路径（含中文与大写盘符）；不得假设 POSIX。

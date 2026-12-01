@@ -1,3 +1,25 @@
+# 3.6.0
+
+## 整箱报价（一箱 N 件）
+
+- **计价口径**：`calculate()` 的 `costs` 改为整箱金额——主料/配件/加工/喷涂按 `order.unitsPerCarton`（N）放大，`costs.carton` 取整箱价（不再 `/unitsPerCarton`），`fixedPackaging = fixedPackagingFor(N).total`（`9N+3.10`）；新增 `order.basis`（`piece` 默认 / `carton` 声明底稿用量已按整箱录入，`cartonFactor=1`）与 `order.cartonFactor`；`totals` 增加 `perCarton`（=afterTax）、`perPiece`（=afterTax/N）、`beforeTaxPerPiece`；`weights` 增加 `grossCarton`/`netCarton`。
+- **固定费用**：`FIXED_PACKAGING` 每项加 `perCarton` 标记（贴标、护角按箱，说明书/装柜/包装人工按件），新增导出 `fixedPackagingFor(unitsPerCarton)`；N=2 合计 21.10。
+- **保护包材按箱重算**：`packaging.protection[]` 支持 `fitToCarton: "topBottom"|"frontBack"|"side"`，按外箱长宽高各减 `clearance`（默认 3cm）重算片材长宽、厚取原值；`perCarton:true` 或 `fitToCarton` 的条目不再乘 N，其余按 N；EPS 覆盖检查直接按每箱片数统计。
+- **底稿用量口径**：`write_bottom` 的「每件用量」C 列在 N>1 时写死单件数值，避免再引用已 ×N 的 BOM 数量列；纸箱费用行改为 `=展开面积×平方单价`（一箱 1 只）。
+- **BOM 页**：金属/木重量、配件数量、说明书/装柜/包装人工数量按 N 写；纸箱行 D=1、标签「整箱纸箱费用（元/箱）」；右上 J/K 提示区显示每箱件数、含税整箱价、折合单件价。
+
+## 并排交付首页
+
+- **合并工作簿**（`merge_quotes.py`）：新增 `build_landing_sheet(workbook, products)`，把各款 landing 块按列并排（`i*(LANDING_COLS+1)` → A/F/K/P，间隔列宽 3），以本批最长款对齐明细、合计行统一到 `global_total`（`map_row` 只下移汇总行）；新增 `rewrite_landing_formula(formula, *, col_delta, map_row, sheet_targets)` 把块内引用改到「本款分表 + 行偏移」；`build_product_sheet` 只复制 报价BOM+报价底稿。首页最终 `create_sheet(index=0)` 插到最前，`active=0`。
+- **单款首页**（`write_landing`）：R1 货号/含税整箱价（元/箱）、R2 产品名称/合计、R3 装箱件数（件/箱）/折合单件价（元/件）、R4 四列表头、明细 R5 起；数量格式 `0.###` 纯数字；合计行「含税合计（元/箱）」。
+- **校验**：`verify_merge.py` pairs 改 6 元素（`[sheet, source, front_rows, bottom_rows, front_start, bottom_start]`），产品分表比 BOM/底稿两块，首页按块逐格比对值与改写后公式，输出 `landing.blocks`。
+- **汇总**：`SUMMARY_HEADERS` 25 列（新增 装箱件数、含税整箱价 Q、折合单件价），合计只累加第 10–22 列；`SUMMARY_NOTES` 与 `checks.landing` 同步整箱口径。
+
+## 测试
+
+- `test/pricing.test.mjs` 增整箱用例（N=2 各项 2×、纸箱不除 N、固定 21.10、`perPiece`、`basis:"carton"`）；`test/landing.test.mjs` 改 R3/R4 结构与纯数字数量断言；`test/batch.test.mjs` 改 25 列与首页并排断言。
+- 全量 159 例（153 pass / 0 fail / 6 skip），四款狗笼样例 `examples/dog-crates/` 端到端通过。
+
 # 3.5.0
 
 ## 对内报价单首页（三表交付）
