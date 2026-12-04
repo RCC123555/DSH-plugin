@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:981831228366",
+  "capturedAt": "2026-12-04T01:57:58.097Z",
+  "storedAt": "2026-12-04T01:57:58.098Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/981831228366.html",
+    "skuHint": "304 不锈钢 悬挂 食杯",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/981831228366.html",
+    "title": "304食品级不锈钢悬挂式喂食喝水鸟用杯 固定鸟笼宠物仓鼠小宠用品",
+    "company": "义乌市萌逗宠物用品有限公司",
+    "unit": "个",
+    "saleNum": "200+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 1.1,
+        "priceText": "¥1.10",
+        "beginAmount": 1
+      },
+      {
+        "price": 2.8,
+        "priceText": "¥2.80",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "小号上螺丝不锈钢碗【32g】",
+          "大号上螺丝不锈钢碗【40g】",
+          "小号打孔碗【17g】",
+          "大号打孔碗【23g】"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "6104927179480",
+        "specId": "eef3fb074d514978cbdbb43861e5d22a",
+        "props": "小号上螺丝不锈钢碗【32g】",
+        "priceText": "¥1.80",
+        "price": 1.8,
+        "priceOriginal": 1.8,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 88838,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "6104927179482",
+        "specId": "00ee93485c52a58a46ca541ed09625be",
+        "props": "小号打孔碗【17g】",
+        "priceText": "¥1.10",
+        "price": 1.1,
+        "priceOriginal": 1.1,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 88886,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6104927179481",
+        "specId": "42ae0530d3a28389af7911b70e374584",
+        "props": "大号上螺丝不锈钢碗【40g】",
+        "priceText": "¥2.80",
+        "price": 2.8,
+        "priceOriginal": 2.8,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 88823,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6104927179483",
+        "specId": "6a0a92bbead9597a8648d006061ac5c6",
+        "props": "大号打孔碗【23g】",
+        "priceText": "¥1.50",
+        "price": 1.5,
+        "priceOriginal": 1.5,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 88788,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-04T01:57:58.097Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 4 条、价格档位 2 条",
+    "source": "window.context",
+    "specHint": "304 不锈钢 悬挂 食杯"
+  }
+}
