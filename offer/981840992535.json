@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:981840992535",
+  "capturedAt": "2026-12-04T01:58:57.981Z",
+  "storedAt": "2026-12-04T01:58:57.983Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/981840992535.html",
+    "skuHint": "大号 长方形",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/981840992535.html",
+    "title": "鸟笼蓝色加厚托盘接粪盘八哥笼底盘鹦鹉笼长方形大号塑料便盆尿盆",
+    "company": "临沂灵悦宠物用品有限公司",
+    "unit": "个",
+    "saleNum": "200+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 6,
+        "priceText": "¥6.00",
+        "beginAmount": 1
+      },
+      {
+        "price": 13,
+        "priceText": "¥13.00",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "58.3*42托盘 大群笼用",
+          "400型繁殖笼托盘（40*30）【颜色随机】",
+          "450型繁殖笼托盘（45*30.5）【颜色随机】",
+          "500型繁殖笼托盘（50*35）【颜色随机】",
+          "600型繁殖笼托盘（59.5*41.5）【颜色随机】"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "6104105910202",
+        "specId": "c4781af2b707b0eccfd94b3c664ad913",
+        "props": "58.3*42托盘 大群笼用",
+        "priceText": "¥13.00",
+        "price": 13,
+        "priceOriginal": 13,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 9988,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6104105910205",
+        "specId": "ec8e2838851c28301f160e59c3870d8b",
+        "props": "500型繁殖笼托盘（50*35）【颜色随机】",
+        "priceText": "¥7.50",
+        "price": 7.5,
+        "priceOriginal": 7.5,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 9969,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6104105910206",
+        "specId": "a72e4486ca06ee445d9faf259f73111b",
+        "props": "600型繁殖笼托盘（59.5*41.5）【颜色随机】",
+        "priceText": "¥10.00",
+        "price": 10,
+        "priceOriginal": 10,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 9923,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6104105910204",
+        "specId": "61189bc280faeb3199395f4a627e073d",
+        "props": "450型繁殖笼托盘（45*30.5）【颜色随机】",
+        "priceText": "¥7.20",
+        "price": 7.2,
+        "priceOriginal": 7.2,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 9991,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6104105910203",
+        "specId": "7823c11e829f76d474f953f3b926f661",
+        "props": "400型繁殖笼托盘（40*30）【颜色随机】",
+        "priceText": "¥6.00",
+        "price": 6,
+        "priceOriginal": 6,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 9907,
+        "saleCount": 0,
+        "selected": true
+      }
+    ],
+    "capturedAt": "2026-12-04T01:58:57.981Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 5 条、价格档位 2 条；DOM 价格文本「¥ 6 . 00 ~ ¥ 13 . 00」；DOM 供应商文本「临沂灵悦宠物用品有限公司」",
+    "source": "window.context",
+    "specHint": "大号 长方形"
+  }
+}
