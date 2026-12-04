@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:816832932562",
+  "capturedAt": "2026-12-04T01:58:18.405Z",
+  "storedAt": "2026-12-04T01:58:18.407Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/816832932562.html",
+    "skuHint": "实木 站杆 约45cm",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/816832932562.html",
+    "title": "虎皮鹦鹉鸟笼站杆站棍栖杆子木制栖杠实木棒繁殖箱配件鹦鹉栖息棒",
+    "company": "临沂高新区鹦鹉部落注塑厂",
+    "unit": "个",
+    "saleNum": "5500+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 0.6,
+        "priceText": "¥0.60",
+        "beginAmount": 1
+      },
+      {
+        "price": 2.2,
+        "priceText": "¥2.20",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "10cm单头螺丝实木站杆",
+          "15cm单头螺丝实木站杆",
+          "20cm单头螺丝实木站杆",
+          "25cm单头螺丝实木站杆",
+          "30cm单头螺丝实木站杆",
+          "50cm双头螺丝实木站杆",
+          "60cm双头螺丝实木站杆"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5517123057924",
+        "specId": "84deaf574fbeb857a1c80ba94718afee",
+        "props": "50cm双头螺丝实木站杆",
+        "priceText": "¥1.80",
+        "price": 1.8,
+        "priceOriginal": 1.8,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 99826,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5517123057919",
+        "specId": "a6b6748df5e658dfe392eff30b561078",
+        "props": "10cm单头螺丝实木站杆",
+        "priceText": "¥0.60",
+        "price": 0.6,
+        "priceOriginal": 0.6,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 98064,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "5517123057921",
+        "specId": "afa4689df7b72924b86701ce91b31989",
+        "props": "20cm单头螺丝实木站杆",
+        "priceText": "¥0.85",
+        "price": 0.85,
+        "priceOriginal": 0.85,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 98243,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5517123057922",
+        "specId": "71c669a50dded687900ff14406765da0",
+        "props": "25cm单头螺丝实木站杆",
+        "priceText": "¥0.98",
+        "price": 0.98,
+        "priceOriginal": 0.98,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 99626,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5517123057923",
+        "specId": "78be66dcca8e6d2f2caa92dc79226f51",
+        "props": "30cm单头螺丝实木站杆",
+        "priceText": "¥1.20",
+        "price": 1.2,
+        "priceOriginal": 1.2,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 99781,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5517123057920",
+        "specId": "7d3192bad8cb36ebcb50587470ca663d",
+        "props": "15cm单头螺丝实木站杆",
+        "priceText": "¥0.75",
+        "price": 0.75,
+        "priceOriginal": 0.75,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 96369,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5517123057925",
+        "specId": "3325f449f45cc8806fec058766cb36a7",
+        "props": "60cm双头螺丝实木站杆",
+        "priceText": "¥2.20",
+        "price": 2.2,
+        "priceOriginal": 2.2,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 99896,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-04T01:58:18.405Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 7 条、价格档位 2 条；DOM 价格文本「¥ 0 . 60 ~ ¥ 2 . 20」；DOM 供应商文本「临沂高新区鹦鹉部落注塑厂」",
+    "source": "window.context",
+    "specHint": "实木 站杆 约45cm"
+  }
+}
