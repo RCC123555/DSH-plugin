@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:652735029176",
+  "capturedAt": "2026-12-04T01:58:44.061Z",
+  "storedAt": "2026-12-04T01:58:44.063Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/652735029176.html",
+    "skuHint": "600D牛津布 大号",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/652735029176.html",
+    "title": "漫天亚马逊新款鸟笼罩600D牛津布遮光透气防雨鸟笼防尘罩一件代发",
+    "company": "常州漫天户外用品有限公司",
+    "unit": "个",
+    "saleNum": "3",
+    "beginNum": 3,
+    "tiers": [
+      {
+        "price": 60,
+        "priceText": "¥60.00",
+        "beginAmount": 3
+      },
+      {
+        "price": 57,
+        "priceText": "¥57.00",
+        "beginAmount": 50
+      },
+      {
+        "price": 55,
+        "priceText": "¥55.00",
+        "beginAmount": 100
+      }
+    ],
+    "props": [
+      {
+        "fid": 3216,
+        "prop": "颜色",
+        "values": [
+          "黑色"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "4886043931107",
+        "specId": "f561c4f7cdb23de81fc2303ebf1e8f55",
+        "props": "黑色",
+        "priceText": null,
+        "price": null,
+        "priceOriginal": null,
+        "unit": "个",
+        "moqText": "≥3个",
+        "moq": 3,
+        "canBookCount": 4997,
+        "saleCount": 0,
+        "selected": true
+      }
+    ],
+    "capturedAt": "2026-12-04T01:58:44.061Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 1 条、价格档位 3 条；DOM 价格文本「¥ 60 . 00」；DOM 供应商文本「常州漫天户外用品有限公司」",
+    "source": "window.context",
+    "specHint": "600D牛津布 大号"
+  }
+}
