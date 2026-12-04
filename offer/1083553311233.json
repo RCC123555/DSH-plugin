@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:1083553311233",
+  "capturedAt": "2026-12-04T01:57:51.946Z",
+  "storedAt": "2026-12-04T01:57:51.948Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/1083553311233.html",
+    "skuHint": "不锈钢 带挂钩 食碗",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/1083553311233.html",
+    "title": "小鸟喂食碗不锈钢带挂钩防打翻多功能鸟笼喂水喂食盆和尚鹦鹉八哥",
+    "company": "义乌市魔女日用品厂",
+    "unit": "个",
+    "saleNum": "1200+",
+    "beginNum": 2,
+    "tiers": [
+      {
+        "price": 1.4,
+        "priceText": "¥1.40",
+        "beginAmount": 2
+      },
+      {
+        "price": 1.3,
+        "priceText": "¥1.30",
+        "beginAmount": 1000
+      },
+      {
+        "price": 1.1,
+        "priceText": "¥1.10",
+        "beginAmount": 50000
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "304不锈钢喂食盆"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "6303661878858",
+        "specId": "e9f2367084c5c6b28b01af373e352845",
+        "props": "304不锈钢喂食盆",
+        "priceText": null,
+        "price": null,
+        "priceOriginal": null,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 98798,
+        "saleCount": 0,
+        "selected": true
+      }
+    ],
+    "capturedAt": "2026-12-04T01:57:51.946Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 1 条、价格档位 3 条",
+    "source": "window.context",
+    "specHint": "不锈钢 带挂钩 食碗"
+  }
+}
