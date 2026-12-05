@@ -38,7 +38,7 @@ export function cartonPrice(d, rate=4.2, cartonType='对口箱') {...}
 export function pricing(C, r, k, t) {...}
 export function calculate(input) {...}   // 输出对象字段与旧版一致
 ```
-`cartonType` 可选 `'对口箱'`（默认 `butt`，面积 `(长+2×高+2)×(2×宽+2×高+2)/10000`）或 `'全搭侧封箱'`（`full`，面积 `(长+2×高+2)×(2×宽+3×高+2)/10000`）；未知箱型报 `invalid_carton_type`（severity packaging）。`calculate` 输出新增 `cartonType`（中文 label）与 `cartonTypeKey`。EPS 默认要求 4 整片：`epsCoverage={topBottom:{...,fullPanelsPerCarton},frontBack:{...,fullPanelsPerCarton},fullPanelsPerCarton,requiredPanelsPerCarton:4}`，上下/前后各不足 2 片都报 `insufficient_eps_coverage`。
+`cartonType` 可选 `'对口箱'`（默认 `butt`，面积 `(长+2×高+2)×(2×宽+2×高+2)/10000`）或 `'全搭侧封箱'`（`full`，面积 `(长+2×高+2)×(2×宽+3×高+2)/10000`）；未知箱型报 `invalid_carton_type`（severity packaging）。`calculate` 输出新增 `cartonType`（中文 label）与 `cartonTypeKey`。EPS 默认要求六面整片（3.6.1 起）：`epsCoverage={topBottom:{...},frontBack:{...},leftRight:{...},thicknessCm,faces,fullPanelsPerCarton,requiredPanelsPerCarton:6}`，任一面不足 2 片都报 `insufficient_eps_coverage`。
 
 `calculate(input)` 输出必须保留旧字段（`ready`/`blocking`/`warnings`/`weights`/`costs`/`totals`/`rows`/`accessoryRows` 等，以旧文件实际结构为准），并**新增**：
 - `blockingIssues: [{code, message, severity:'weight'|'dimensions'|'packaging'|'input', draftAllowed:boolean}]`
@@ -107,12 +107,23 @@ export function statusMemory / listMemory / forgetMemory / pruneMemory / clearMe
 ## 工具注册（Lead 在 `lib/index.mjs`）
 `hwq_calculate`、`hwq_quote`、`hwq_quote_batch`、`hwq_1688_login`、`hwq_1688_search`、`hwq_1688_offer`、`hwq_1688_average`、`hwq_price_memory`。参数用 JSON Schema；返回值同时给模型可读文本摘要 + 结构化数据。所有工具都必须：参数校验失败时返回可修正的错误；不静默编造数据。
 
+## 3.6.1 契约增量（默认六面 EPS）
+
+### `lib/pricing.mjs`（A）
+- 新增导出 `EPS_FACE_KEYS`、`EPS_DEFAULT_THICKNESS_CM=1`、`EPS_THICK_THICKNESS_CM=1.5`、`EPS_WOOD_HEAVY_KG=5`、`EPS_WOOD_SHARE=0.3`；`VERSION='3.1.1'`。
+- `packaging.topBottomClearanceCm` 默认 0；`packaging.epsThicknessCm` 显式优先，否则木件重 ≥5kg 或 ≥30% 净重取 1.5cm（写 `assumptions`）；`packaging.epsFaces` 裁剪面组，默认 `['topBottom','frontBack','side']`，非法值报 `invalid_eps_faces`。
+- `protection` 未列 EPS 且 `requireTopBottomEps!==false` 时，自动追加六面默认片（`quantity:2`、`fitToCarton`、`perCarton:true`、`templateKey:'eps-15-volume'`、`densityKgM3:15`）。
+- 覆盖校验逐面统计（`fitToCarton` 优先，其余按最小余量面积归面），`epsCoverage` 增 `thicknessCm/faces/leftRight`，`requiredPanelsPerCarton = faces.length*2`。
+
+### `python/build_workbook.py`（B）
+- 保护材料区三行计数 H16/H17/H18（上下/前后/左右，直接取每箱用量 `C{r}`）；结论区 `F19:I19`；BOM 含税公式 `AND('底稿'!H16>=2,'底稿'!H17>=2,'底稿'!H18>=2)`。
+
 ## 3.6.0 契约增量（整箱报价 + 并排首页）
 
 ### `lib/pricing.mjs`（A）
 - `VERSION = '3.1.0'`；`FIXED_PACKAGING` 每项含 `perCarton`（贴标、护角按箱计；说明书、装柜人工、包装人工按件计），新增 `export function fixedPackagingFor(unitsPerCarton = 1)` → `{unitsPerCarton, items:[{..., cartonQuantity, amount}], total}`，`total = 9N + 3.10`。
 - `calculate(input)` 新增：`order.basis`（`piece` 默认 / `carton`，兼容 `quantityBasis`）、`order.cartonFactor`、`order.unitsPerCarton`；`costs` 全部为**整箱金额**（`carton` 不再除 N，`fixedPackaging` 取 `fixedPackagingFor(N).total`）；`totals` 增 `perCarton`/`perPiece`/`beforeTaxPerPiece`；`weights` 增 `grossCarton`/`netCarton`。
-- 保护包材 `packaging.protection[]` 支持 `perCarton:true` 与 `fitToCarton:"topBottom"|"frontBack"|"side"`：后者按外箱尺寸各减 `clearance`（默认 3cm）重算长宽、厚取原 `dimensions.height`（缺省 1.5cm）；`perCarton`/`fitToCarton` 条目不再乘 N，其余乘 N；EPS 覆盖检查按每箱片数统计。
+- 保护包材 `packaging.protection[]` 支持 `perCarton:true` 与 `fitToCarton:"topBottom"|"frontBack"|"side"`：后者按外箱尺寸各减 `clearance`（3.6.1 起默认 0）重算长宽、厚取原 `dimensions.height`（缺省取 `epsThicknessCm`）；`perCarton`/`fitToCarton` 条目不再乘 N，其余乘 N；EPS 覆盖检查按每箱逐面片数统计。
 
 ### `lib/quote.mjs`（B）+ `python/build_workbook.py`（B）
 - `write_front`：金属/木重量、配件数量、说明书/装柜/包装人工数量按 N；纸箱行数量固定 1、标签「整箱纸箱费用（元/箱）」；右上 J/K 提示区（每箱件数、含税整箱价、折合单件价）。

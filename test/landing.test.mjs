@@ -137,6 +137,33 @@ test('无配件产品：护角/说明书贴标/包装人工/验货装柜四项�
   }
 });
 
+test('未列包材时首页默认展示上下/前后/左右三行 EPS，数量为纯数字且计入成本合计', async () => {
+  const ctx = workspace('eps-default');
+  try {
+    const input = sampleInput();
+    input.accessories = [];
+    input.packaging.protection = [];
+    const res = await buildQuote(input, {outputDir: ctx.outputDir, workDir: ctx.workDir});
+    const rows = res.checks.landing.rows;
+    const epsRows = rows.filter((row) => row.tag === 'protection');
+    assert.deepEqual(epsRows.map((row) => row.label).sort(), ['EPS（上下）', 'EPS（前后）', 'EPS（左右）'].sort());
+    for (const row of epsRows) {
+      assert.ok(row.quantity > 0, `${row.label} 数量应为正数`);
+      assertClose(row.amount, row.quantity * 425, `${row.label} 金额按 425 元/m³ 计算`);
+    }
+    const detailSum = rows.reduce((acc, row) => acc + row.amount, 0);
+    assertClose(detailSum, res.checks.landing.costAmount, '明细和等于成本合计');
+    assertClose(res.checks.landing.total, res.checks.totals.taxed, '首页合计与 BOM 含税报价');
+    assert.equal(res.checks.landing.matchesBom, true);
+    const info = inspect(res.output);
+    const epsQtyFormats = Object.entries(info.formats).filter(([addr]) => epsRows.some((row) => `B${row.row}` === addr));
+    assert.equal(epsQtyFormats.length, 3);
+    for (const [addr, fmt] of epsQtyFormats) assert.equal(fmt, '0.###', `${addr} 数量格式应为纯数字`);
+  } finally {
+    cleanup(ctx);
+  }
+});
+
 test('多规格螺丝/螺母/垫片 + 门锁：紧固件按套合价、门锁一行、明细覆盖税与合计', async () => {
   const ctx = workspace('fastener-lock');
   try {

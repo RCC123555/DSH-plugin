@@ -362,8 +362,6 @@ test('缺价草稿：数值单元格写 #N/A，可导出且不误报公式错误
     delete item.unitPrice;
     delete item.templateKey;
   }
-  delete input.packaging.protection[0].unitPrice;
-  delete input.packaging.protection[0].templateKey;
 
   const expected = calculate(input);
   assert.equal(expected.ready, false);

@@ -15,10 +15,11 @@ const base = () => ({
   packaging: {protection: [], requireTopBottomEps: false, epsExceptionBasis: '该测试夹具只测重量和价格，显式排除EPS包装；EPS覆盖由专门用例验证。'},
 });
 
-// 3.3.0 起默认 EPS 4 片：上下各 1 片 + 前后两面（长×高）各 1 片。
-const epsFour = () => [
-  {name: '上下整片', material: 'EPS', quantity: 2, pricing: 'volume', dimensions: {length: 126, width: 30, height: 1.5, unit: 'cm'}, templateKey: 'eps-15-volume'},
-  {name: '前后整片', material: 'EPS', quantity: 2, pricing: 'volume', dimensions: {length: 126, width: 8, height: 1.5, unit: 'cm'}, templateKey: 'eps-15-volume'},
+// 3.6.1 起默认 EPS 六面：上下各 1 片（长×宽）、前后各 1 片（长×高）、左右各 1 片（宽×高），默认厚 1cm。
+const epsSix = () => [
+  {name: '上下整片', material: 'EPS', quantity: 2, pricing: 'volume', dimensions: {length: 129, width: 33, height: 1, unit: 'cm'}, templateKey: 'eps-15-volume'},
+  {name: '前后整片', material: 'EPS', quantity: 2, pricing: 'volume', dimensions: {length: 129, width: 11, height: 1, unit: 'cm'}, templateKey: 'eps-15-volume'},
+  {name: '左右整片', material: 'EPS', quantity: 2, pricing: 'volume', dimensions: {length: 33, width: 11, height: 1, unit: 'cm'}, templateKey: 'eps-15-volume'},
 ];
 
 /* ------------------------------------------------------------------ *
@@ -134,14 +135,16 @@ test('无需喷涂为明确零值', () => {
   near(calculate(x).costs.coating, 0);
 });
 
-test('EPS体积与上下+前后整片用量，固定项12.1元', () => {
+test('EPS六面整片用量，固定项12.1元', () => {
   const x = base(); x.packaging.requireTopBottomEps = true;
-  x.packaging.protection = epsFour();
+  x.packaging.protection = epsSix();
   const q = calculate(x);
-  assert.equal(q.ready, true); near(q.costs.protection, 6.1047); near(q.costs.fixedPackaging, 12.1);
+  assert.equal(q.ready, true); near(q.costs.protection, 5.13315); near(q.costs.fixedPackaging, 12.1);
+  assert.equal(q.epsCoverage.thicknessCm, 1);
   assert.equal(q.epsCoverage.topBottom.fullPanelsPerCarton, 2);
   assert.equal(q.epsCoverage.frontBack.fullPanelsPerCarton, 2);
-  assert.equal(q.epsCoverage.fullPanelsPerCarton, 4);
+  assert.equal(q.epsCoverage.leftRight.fullPanelsPerCarton, 2);
+  assert.equal(q.epsCoverage.fullPanelsPerCarton, 6);
 });
 
 test('7%、8.5%、10%净利率及管理费金额', () => {
@@ -180,15 +183,15 @@ test('pending缺价覆盖三类模板回填，未标pending的准确模板仍兼
     for (const pending of [false, true]) {
       const x = base();
       x.accessories.forEach(a => Object.assign(a, priceInput, pending ? {sourceType: 'pending'} : {}));
-      x.packaging.protection = epsFour().map(panel => ({...panel, ...priceInput, ...(pending ? {sourceType: 'pending'} : {})}));
+      x.packaging.protection = epsSix().map(panel => ({...panel, ...priceInput, ...(pending ? {sourceType: 'pending'} : {})}));
       const q = calculate(x), items = [...q.accessories, ...q.protection];
       assert.equal(q.ready, !pending);
-      assert.equal(q.issues.filter(i => i.code === 'missing_price').length, pending ? 4 : 0);
+      assert.equal(q.issues.filter(i => i.code === 'missing_price').length, pending ? 5 : 0);
       if (pending) {
         for (const item of items) {assert.equal(item.unitPrice, null); assert.equal(item.cost, null); assert.equal(item.sourceType, 'pending');}
         assert.equal(q.costs.accessories, null); assert.equal(q.costs.protection, null); assert.equal(q.totals, null);
       } else {
-        assert.deepEqual(items.map(i => i.unitPrice), [.1, .2, 425, 425]);
+        assert.deepEqual(items.map(i => i.unitPrice), [.1, .2, 425, 425, 425]);
         assert(items.every(i => i.sourceType === 'template'));
         assert(q.totals);
       }
@@ -199,7 +202,7 @@ test('pending缺价覆盖三类模板回填，未标pending的准确模板仍兼
 test('三类模板尊重用户明确零价，不回填默认价格', () => {
   const x = base();
   x.accessories.forEach(a => Object.assign(a, {unitPrice: 0, sourceType: 'user'}));
-  x.packaging.protection = epsFour().map(panel => ({...panel, unitPrice: 0, sourceType: 'user'}));
+  x.packaging.protection = epsSix().map(panel => ({...panel, unitPrice: 0, sourceType: 'user'}));
   const q = calculate(x);
   assert.equal(q.ready, true);
   for (const item of [...q.accessories, ...q.protection]) {assert.equal(item.unitPrice, 0); assert.equal(item.cost, 0); assert.equal(item.sourceType, 'user');}
@@ -352,18 +355,20 @@ test('用量变化同步改变主料、配件及喷涂', () => {
   near(after.costs.accessories, before.costs.accessories + .4);
 });
 
-test('124×63×22外箱的EPS：上下各121×60 + 前后各121×19，共4片', () => {
+test('124×63×22外箱的EPS：上下124×63 + 前后124×22 + 左右63×22，六面共6片', () => {
   const x = base(); x.product.cartonDimensions = {length: 124, width: 63, height: 22, unit: 'cm'}; x.packaging.requireTopBottomEps = true;
   x.packaging.protection = [
-    {name: '上下整片', material: 'EPS', quantity: 2, pricing: 'volume', dimensions: {length: 121, width: 60, height: 1.5, unit: 'cm'}, templateKey: 'eps-15-volume'},
-    {name: '前后整片', material: 'EPS', quantity: 2, pricing: 'volume', dimensions: {length: 121, width: 19, height: 1.5, unit: 'cm'}, templateKey: 'eps-15-volume'},
+    {name: '上下整片', material: 'EPS', quantity: 2, pricing: 'volume', dimensions: {length: 124, width: 63, height: 1, unit: 'cm'}, templateKey: 'eps-15-volume'},
+    {name: '前后整片', material: 'EPS', quantity: 2, pricing: 'volume', dimensions: {length: 124, width: 22, height: 1, unit: 'cm'}, templateKey: 'eps-15-volume'},
+    {name: '左右整片', material: 'EPS', quantity: 2, pricing: 'volume', dimensions: {length: 63, width: 22, height: 1, unit: 'cm'}, templateKey: 'eps-15-volume'},
   ];
   const q = calculate(x);
   assert.equal(q.ready, true);
-  near(q.costs.protection, 12.187725);
+  near(q.costs.protection, 10.1371);
   assert.equal(q.epsCoverage.topBottom.fullPanelsPerCarton, 2);
   assert.equal(q.epsCoverage.frontBack.fullPanelsPerCarton, 2);
-  assert.equal(q.epsCoverage.fullPanelsPerCarton, 4);
+  assert.equal(q.epsCoverage.leftRight.fullPanelsPerCarton, 2);
+  assert.equal(q.epsCoverage.fullPanelsPerCarton, 6);
 });
 
 test('四条10×60窄条不能替代两张上下整片', () => {
@@ -379,21 +384,30 @@ test('完整EPS只有一张也拦截', () => {
   assert.equal(calculate(x).ready, false);
 });
 
-test('多件一箱EPS按每箱至少四张（上下2+前后2）核对', () => {
+test('多件一箱EPS按每箱至少六张（上下2+前后2+左右2）核对', () => {
   const x = base(); x.order = {unitsPerCarton: 2}; x.packaging.requireTopBottomEps = true;
-  x.packaging.protection = epsFour().map(panel => ({...panel, quantity: 1}));
+  x.packaging.protection = epsSix().map(panel => ({...panel, quantity: 1}));
   const q = calculate(x);
   assert.equal(q.ready, true);
-  assert.equal(q.epsCoverage.fullPanelsPerCarton, 4);
+  assert.equal(q.epsCoverage.fullPanelsPerCarton, 6);
 });
 
-test('缺少EPS默认拦截，明确替代方案必须有依据', () => {
-  const x = base(); delete x.packaging.requireTopBottomEps;
-  assert.equal(calculate(x).ready, false);
-  x.packaging.requireTopBottomEps = false; delete x.packaging.epsExceptionBasis;
-  assert.equal(calculate(x).ready, false);
-  x.packaging.epsExceptionBasis = '用户明确使用其他完整上下缓冲包装';
-  assert.equal(calculate(x).ready, true);
+test('未列EPS时按六面1cm默认生成；木质较重默认1.5cm', () => {
+  const x = base(); delete x.packaging.requireTopBottomEps; delete x.packaging.epsExceptionBasis;
+  const q = calculate(x);
+  assert.equal(q.ready, true);
+  assert.equal(q.epsCoverage.thicknessCm, 1);
+  assert.equal(q.epsCoverage.fullPanelsPerCarton, 6);
+  assert.equal(q.protection.filter(p => p.material === 'EPS').length, 3);
+  near(q.costs.protection, 5.13315);
+  const heavy = base(); delete heavy.packaging.requireTopBottomEps; delete heavy.packaging.epsExceptionBasis;
+  heavy.accessories = []; heavy.product.material = 'mixed'; heavy.product.netWeightKg = 10; heavy.product.metalWeightKg = 4; heavy.product.woodWeightKg = 6;
+  const qh = calculate(heavy);
+  assert.equal(qh.ready, true);
+  assert.equal(qh.epsCoverage.thicknessCm, 1.5);
+  // 不用 EPS 时必须给出替代依据
+  const none = base(); none.packaging.requireTopBottomEps = false; delete none.packaging.epsExceptionBasis;
+  assert.equal(calculate(none).ready, false);
 });
 
 test('18.55组装净重保留四轮，纯金属不虚构木材', () => {
@@ -412,14 +426,14 @@ test('18.55组装净重保留四轮，纯金属不虚构木材', () => {
 const BLOCKING_KEYS = ['code', 'draftAllowed', 'message', 'severity'];
 const CATEGORIES = new Set(['weight', 'dimensions', 'packaging', 'input']);
 
-test('3.1.0 版本与整箱常量口径', () => {
-  assert.equal(VERSION, '3.1.0');
+test('3.1.1 版本与整箱常量口径', () => {
+  assert.equal(VERSION, '3.1.1');
   assert.equal(PROCESSING_RATE_PER_KG, 3);
   assert.deepEqual({...DEFAULT_RATES}, {metal: 5, wood: 5, coating: 2.5, carton: 4.2, tax: 0.1, netMargin: 0.085, managementToProfit: 0.9});
   assert.deepEqual(FIXED_PACKAGING.map(x => [x.name, x.quantity, x.unitPrice]), [['条形码/贴标', 1, 1.5], ['说明书', 1, 2.5], ['护角', 8, .2], ['装柜人工', 1, 1.5], ['包装人工', 1, 5]]);
   assert(DEFAULT_RATES && Object.isFrozen(DEFAULT_RATES));
   assert.match(quoteDate(), /^\d{4}-\d{2}-\d{2}$/);
-  assert.equal(calculate(base()).version, '3.1.0');
+  assert.equal(calculate(base()).version, '3.1.1');
 });
 
 test('ready 与 blockingIssues 完全对齐，warning 不进 blockingIssues', () => {
@@ -442,7 +456,9 @@ test('blockingIssues 条目形状固定且 severity 属于四类', () => {
   scenarios.push(missPrice);
   const weight = base(); weight.product.grossWeightKg = 9; scenarios.push(weight);
   const dims = base(); delete dims.product.dimensions; scenarios.push(dims);
-  const pack = base(); pack.packaging.requireTopBottomEps = true; scenarios.push(pack);
+  const pack = base(); pack.packaging.requireTopBottomEps = true;
+  pack.packaging.protection = [{name: '窄条', material: 'EPS', quantity: 4, pricing: 'volume', dimensions: {length: 10, width: 60, height: 1, unit: 'cm'}, templateKey: 'eps-15-volume'}];
+  scenarios.push(pack);
   const rejected = base(); rejected.accessories.push({name: '脚垫', quantity: 4, unitPrice: .5, sourceType: 'estimate', weightKgPerUnit: .01}); scenarios.push(rejected);
   for (const sc of scenarios) {
     const q = calculate(sc);
@@ -503,7 +519,8 @@ test('尺寸缺失归类 dimensions，draftOnly=false', () => {
 });
 
 test('包装不完整归类 packaging，draftOnly=false', () => {
-  const x = base(); x.packaging.requireTopBottomEps = true; x.packaging.protection = [];
+  const x = base(); x.packaging.requireTopBottomEps = true;
+  x.packaging.protection = [{name: '窄条', material: 'EPS', quantity: 4, pricing: 'volume', dimensions: {length: 10, width: 60, height: 1, unit: 'cm'}, templateKey: 'eps-15-volume'}];
   const q = calculate(x);
   assert.equal(q.ready, false);
   assert.equal(q.draftOnly, false);

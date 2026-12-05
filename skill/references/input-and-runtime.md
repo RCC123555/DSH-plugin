@@ -21,16 +21,9 @@
     {"name":"螺母","spec":"M6","quantity":8,"templateKey":"m6-nut","weightKgPerUnit":0.002,"weightSourceType":"estimate","weightBasis":"接口示例暂按2g/个；实际须按匹配规格核实"}
   ],
   "packaging": {
-    "cartonType": "对口箱", "requireTopBottomEps": true, "topBottomClearanceCm": 3,
-    "protection": [
-      {"name":"EPS上下整片","material":"EPS","spec":"15kg/m³，1.5cm厚","quantity":2,"pricing":"volume",
-       "dimensions":{"length":126,"width":62,"height":1.5,"unit":"cm"},"densityKgM3":15,
-       "templateKey":"eps-15-volume","notes":"上下各1片；演示原表参考价，实际优先联网核价"},
-      {"name":"EPS前后整片","material":"EPS","spec":"15kg/m³，1.5cm厚","quantity":2,"pricing":"volume",
-       "dimensions":{"length":126,"width":15,"height":1.5,"unit":"cm"},"densityKgM3":15,
-       "templateKey":"eps-15-volume","notes":"前后两面（长×高）各1片；高度=外箱高18−3cm"}
-    ],
-    "notes":"默认4整片：上下各1片（长宽各−3cm）+前后两面各1片（长×高各−3cm）；外箱129×65×18cm"
+    "cartonType": "对口箱",
+    "protection": [],
+    "notes":"未列保护包材：按 3.6.1 默认由外箱尺寸推六面 EPS（上下长×宽、前后长×高、左右宽×高，各2片，厚1cm）；外箱129×65×18cm"
   },
   "assumptions": ["图片未确定的参数在此说明"]
 }
@@ -56,7 +49,7 @@
 | `processing.needsCoating` | 本体是否喷涂，显式布尔。 |
 | `packaging.cartonType` | `对口箱`（默认）或 `全搭侧封箱`；也接受 `butt`/`full`。对应纸箱展开面积公式见价格依据；未知值报 `invalid_carton_type`。 |
 | `packaging.protection[]` | `quantity` 为每件用量；`pricing=piece/volume/area/length` 分别按个/片/套、m³、m²、m；后三项提供三维 `dimensions`，未计价的维度填实际厚度/宽度，不填 0。可填 `densityKgM3`、`weightKgPerUnit`。 |
-| `packaging.requireTopBottomEps/topBottomClearanceCm` | 默认 true/3cm；默认要求 4 整片（上下各 1 + 前后两面各 1），覆盖要求见报价规则。 |
+| `packaging.requireTopBottomEps/topBottomClearanceCm/epsThicknessCm/epsFaces` | 默认 true/0cm/自动（1cm，木重重 1.5cm）/三面全要；未列 EPS 时自动补六面整片，覆盖要求见报价规则。 |
 | `packaging.epsExceptionBasis` | 用户明确免用或替代 EPS 时，`requireTopBottomEps=false` 并填依据。 |
 | `product.date/imagePath` | 日期 YYYY-MM-DD，省略时按 Asia/Shanghai 当天；历史报价填固定日期。`imagePath` 为嵌入 BOM 的第一张产品图，绝对路径或相对输入 JSON 目录；也可用 `hwq_quote` 的 `imagePath` 传入。 |
 | `rates` | 可覆盖 `metal/wood/coating/carton/tax/netMargin/managementToProfit`，默认 5/5/2.5/4.2/0.1/0.085/0.9。 |

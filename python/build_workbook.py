@@ -831,7 +831,7 @@ def write_bottom(ws, plan):
         style_range(ws, 'H%d:I%d' % (row, row), font=FONT,
                     alignment=Alignment(horizontal='center', vertical='center'))
 
-    band(ws, 28, '保护材料用量（每件产品）：上下各一整片EPS + 前后两面各一整片EPS，局部垫块额外列明')
+    band(ws, 28, '保护材料用量（每箱）：3.6.1 默认上下/前后/左右六面各一整片EPS（厚1cm，木质较重时1.5cm），尺寸由外箱尺寸推导，局部垫块额外列明')
     header(ws, 29, ['名称', '材质 / 单价单位', '数量', '长 cm', '宽 cm', '厚 cm', '单价', '费用 元', '来源记录'])
     protection_rows = []
     cursor = 30
@@ -877,19 +877,47 @@ def write_bottom(ws, plan):
     if eps.get('required'):
         top = eps.get('topBottom') or {}
         front = eps.get('frontBack') or {}
+        side = eps.get('leftRight') or {}
         eligible = [protection_rows[i] for i, item in enumerate(calc.get('protection') or [])
                     if item.get('material') == 'EPS' and item.get('dimensions')]
 
-        def pn(value):
-            return ('%.10g' % value) if isinstance(value, (int, float)) else '0'
+        def face_of(item):
+            fit = item.get('fitToCarton')
+            if fit in ('topBottom', 'frontBack', 'side'):
+                return fit
+            dims = item.get('dimensions') or {}
+            try:
+                a, b = float(dims.get('length') or 0), float(dims.get('width') or 0)
+            except (TypeError, ValueError):
+                return None
+            if a <= 0 or b <= 0:
+                return None
+            lo, hi = min(a, b), max(a, b)
+            best = None
+            for face, mins in (
+                ('topBottom', (top.get('minimumLengthCm'), top.get('minimumWidthCm'))),
+                ('frontBack', (front.get('minimumLengthCm'), front.get('minimumHeightCm'))),
+                ('side', (side.get('minimumWidthCm'), side.get('minimumHeightCm'))),
+            ):
+                ml, mw = mins
+                if ml is None or mw is None:
+                    continue
+                if hi + 1e-9 >= ml and lo + 1e-9 >= mw:
+                    spare = a * b - ml * mw
+                    if best is None or spare < best[0]:
+                        best = (spare, face)
+            return best[1] if best else None
 
-        terms_top = ['IF(AND(MAX(D{r}:E{r})>={l},MIN(D{r}:E{r})>={w}),C{r}*$B$13,0)'
-                     .format(r=row, l=pn(top.get('minimumLengthCm')), w=pn(top.get('minimumWidthCm')))
-                     for row in eligible]
-        terms_front = ['IF(AND(MAX(D{r}:E{r})>={l},MIN(D{r}:E{r})<{w},MIN(D{r}:E{r})>={h}),C{r}*$B$13,0)'
-                       .format(r=row, l=pn(front.get('minimumLengthCm')), w=pn(top.get('minimumWidthCm')),
-                               h=pn(front.get('minimumHeightCm')))
-                       for row in eligible]
+        # 逐面按「该行是否就是这一面的整片」归类，再对 C 列求和：改数量会自动跟着变，且不再靠长宽大小猜面。
+        face_rows = {'topBottom': [], 'frontBack': [], 'side': []}
+        for row, item in zip(eligible, [it for it in (calc.get('protection') or [])
+                                        if it.get('material') == 'EPS' and it.get('dimensions')]):
+            face = face_of(item)
+            if face:
+                face_rows[face].append(row)
+        terms_top = ['C%d' % row for row in face_rows['topBottom']]
+        terms_front = ['C%d' % row for row in face_rows['frontBack']]
+        terms_side = ['C%d' % row for row in face_rows['side']]
         merge(ws, 'F16:G16')
         text(ws, 'F16', '每箱完整EPS片数（上下）')
         style_range(ws, 'F16:G16', font=FONT, alignment=Alignment(vertical='center', wrap_text=True))
@@ -902,9 +930,15 @@ def write_bottom(ws, plan):
         merge(ws, 'H17:I17')
         formula(ws, 'H17', '=' + ('+'.join(terms_front) if terms_front else '0'))
         style_range(ws, 'H17:I17', font=FONT, alignment=Alignment(horizontal='center', vertical='center'))
-        merge(ws, 'F18:I19')
-        formula(ws, 'F18', '=IF(AND(H16>=2,H17>=2),"上下+前后整片EPS覆盖通过（至少4片/箱）","EPS整片覆盖不足（需上下各1片、前后各1片，共4片），阻止确定报价")')
-        style_range(ws, 'F18:I19', font=FONT, alignment=Alignment(vertical='center', wrap_text=True))
+        merge(ws, 'F18:G18')
+        text(ws, 'F18', '每箱完整EPS片数（左右）')
+        style_range(ws, 'F18:G18', font=FONT, alignment=Alignment(vertical='center', wrap_text=True))
+        merge(ws, 'H18:I18')
+        formula(ws, 'H18', '=' + ('+'.join(terms_side) if terms_side else '0'))
+        style_range(ws, 'H18:I18', font=FONT, alignment=Alignment(horizontal='center', vertical='center'))
+        merge(ws, 'F19:I19')
+        formula(ws, 'F19', '=IF(AND(H16>=2,H17>=2,H18>=2),"上下+前后+左右六面整片EPS覆盖通过（至少6片/箱）","EPS整片覆盖不足（需上下各1片、前后各1片、左右各1片，共6片），阻止确定报价")')
+        style_range(ws, 'F19:I19', font=FONT, alignment=Alignment(vertical='center', wrap_text=True))
 
     carton_section = cursor + 1
     carton_type_key = calc.get('cartonTypeKey') or ((inp.get('packaging') or {}).get('cartonType') or 'butt')
@@ -1241,6 +1275,7 @@ def write_bottom(ws, plan):
         ('毛重', weights.get('gross'), 'kg', 'B20', '整件+包材+附带件', '0.000'),
         ('每箱完整EPS片数（上下）', (eps.get('topBottom') or {}).get('fullPanelsPerCarton'), '片/箱', 'H16', '上下各1片', '0'),
         ('每箱完整EPS片数（前后）', (eps.get('frontBack') or {}).get('fullPanelsPerCarton'), '片/箱', 'H17', '前后各1片', '0'),
+        ('每箱完整EPS片数（左右）', (eps.get('leftRight') or {}).get('fullPanelsPerCarton'), '片/箱', 'H18', '左右各1片', '0'),
     ]
     for label, value, unit, ref, description, fmt in recalc_rows:
         put(ws, cursor, 1, label)
@@ -1463,7 +1498,7 @@ def write_front(ws, plan, sources, protection_total, area_row):
         formula(ws, 'G%d' % management, '=NA()')
     formula(ws, 'G%d' % tax, "=G%d*'%s'!B9" % (before_tax, BOTTOM))
     if (calc.get('epsCoverage') or {}).get('required'):
-        formula(ws, 'G%d' % after_tax, "=IF(AND('%s'!H16>=2,'%s'!H17>=2),SUM(G%d,G%d),NA())" % (BOTTOM, BOTTOM, before_tax, tax))
+        formula(ws, 'G%d' % after_tax, "=IF(AND('%s'!H16>=2,'%s'!H17>=2,'%s'!H18>=2),SUM(G%d,G%d),NA())" % (BOTTOM, BOTTOM, BOTTOM, before_tax, tax))
     else:
         formula(ws, 'G%d' % after_tax, '=SUM(G%d,G%d)' % (before_tax, tax))
     formula(ws, 'L%d' % after_tax, '=G%d/G%d' % (profit, after_tax))
@@ -1886,7 +1921,8 @@ def evaluate_and_verify(path, plan):
         if row:
             evaluate(BOTTOM, row, 8)
     if (plan.get('calc', {}).get('epsCoverage') or {}).get('required'):
-        evaluate(BOTTOM, 16, 8)
+        for eps_row in (16, 17, 18):
+            evaluate(BOTTOM, eps_row, 8)
 
     links = []
     for sheet_name, worksheet, max_col in sheet_scan:
@@ -1972,7 +2008,8 @@ def evaluate_and_verify(path, plan):
     if (plan['calc'].get('epsCoverage') or {}).get('required'):
         expect(isinstance(bottom['H16'].value, str) and bottom['H16'].value.startswith('='), '报价底稿 H16 缺少上下EPS片数公式')
         expect(isinstance(bottom['H17'].value, str) and bottom['H17'].value.startswith('='), '报价底稿 H17 缺少前后EPS片数公式')
-        expect('F18:I19' in {str(x) for x in bottom.merged_cells.ranges}, '报价底稿 缺少EPS覆盖结论合并区')
+        expect(isinstance(bottom['H18'].value, str) and bottom['H18'].value.startswith('='), '报价底稿 H18 缺少左右EPS片数公式')
+        expect('F19:I19' in {str(x) for x in bottom.merged_cells.ranges}, '报价底稿 缺少EPS覆盖结论合并区')
     recalc_start = (plan.get('bottomLayout') or {}).get('recalcStart')
     expect(bool(recalc_start) and isinstance(bottom['A%d' % recalc_start].value, str)
            and '脚本复算' in bottom['A%d' % recalc_start].value, '报价底稿 缺少脚本复算区块')

@@ -1,3 +1,16 @@
+# 3.6.1
+
+## 默认六面 EPS
+
+- `packaging.protection` 未列 EPS 时自动补 6 片：上下（长×宽）、前后（长×高）、左右（宽×高），每片厚 1cm；`packaging.epsThicknessCm` 显式值优先，否则木件重量 ≥5kg 或 ≥30% 净重时取 1.5cm，判断依据写入 `assumptions`。
+- `packaging.topBottomClearanceCm` 默认从 3 改为 **0**，片材尺寸直接等于箱规；仍可显式留缝。
+- `packaging.epsFaces` 可裁剪面组（默认 `["topBottom","frontBack","side"]`），每面要求 ≥2 片；覆盖校验改为逐面统计（`fitToCarton` 优先，其余按「最小余量面积」归面），`epsCoverage` 增 `thicknessCm/faces/leftRight`，`requiredPanelsPerCarton = faces×2`。
+- 底稿保护材料区改为三行计数（H16 上下 / H17 前后 / H18 左右，计数直接取每箱用量 C 列，不再乘 B13），结论区 `F19:I19` 要求三面各 ≥2 片；BOM 含税公式同步 `AND(H16>=2,H17>=2,H18>=2)`。
+
+## 测试
+
+- 新增「未列 EPS 时按六面 1cm 默认生成；木质较重默认 1.5cm」与「首页默认三行 EPS」用例；样例输入统一改为 `protection: []`；全量 160 例（154 pass / 0 fail / 6 skip）。
+
 # 3.6.0
 
 ## 整箱报价（一箱 N 件）
