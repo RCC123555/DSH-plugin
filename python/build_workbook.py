@@ -1688,16 +1688,16 @@ def write_landing(ws, plan):
     add('护角', '=%s' % bom('D%d' % corner_row), '个', '=%s' % bom('H%d' % corner_row), tag='corner')
     add('说明书、贴标', pack_qty, '套',
         '=%s+%s' % (bom('H%d' % bar_row), bom('H%d' % manual_row)), tag='manual')
-    protection_start = bottom_layout.get('protectionStart')
-    for index, item in enumerate(protection):
-        if not protection_start:
-            break
-        prow = protection_start + index
-        unit_name = {'piece': landing_unit(item), 'volume': 'm³', 'area': 'm²',
-                     'length': 'm'}.get(item.get('pricing', 'piece'), '个')
-        add(landing_label(item.get('name')),
-            '=IF(ISNUMBER(%s),%s/%s,0)' % (bot('G%d' % prow), bot('H%d' % prow), bot('G%d' % prow)),
-            unit_name, '=%s' % bot('H%d' % prow), tag='protection')
+    # 包材在首页只占一行：底稿逐片/逐项明细保留，首页按整箱合计展示。
+    pack_total_row = bottom_layout.get('protectionTotalRow')
+    if protection and bottom_layout.get('protectionStart') and pack_total_row:
+        all_eps = all(
+            str(item.get('material') or '').upper() == 'EPS'
+            or item.get('templateKey') == 'eps-15-volume'
+            for item in protection
+        )
+        add('EPS' if all_eps else '包材', 1, '套',
+            '=%s' % bot('H%d' % pack_total_row), tag='protection')
     add('包装人工', '=%s' % bom('D%d' % labor_row), '件', '=%s' % bom('H%d' % labor_row), tag='labor')
     add('验货、装柜', '=%s' % bom('D%d' % cabinet_row), '件', '=%s' % bom('H%d' % cabinet_row), tag='inspection')
 

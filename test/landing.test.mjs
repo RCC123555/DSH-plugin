@@ -137,7 +137,7 @@ test('无配件产品：护角/说明书贴标/包装人工/验货装柜四项�
   }
 });
 
-test('未列包材时首页默认展示上下/前后/左右三行 EPS，数量为纯数字且计入成本合计', async () => {
+test('未列包材时首页只用一行 EPS 展示六面默认包材，数量为纯数字且计入成本合计', async () => {
   const ctx = workspace('eps-default');
   try {
     const input = sampleInput();
@@ -145,20 +145,20 @@ test('未列包材时首页默认展示上下/前后/左右三行 EPS，数量�
     input.packaging.protection = [];
     const res = await buildQuote(input, {outputDir: ctx.outputDir, workDir: ctx.workDir});
     const rows = res.checks.landing.rows;
-    const epsRows = rows.filter((row) => row.tag === 'protection');
-    assert.deepEqual(epsRows.map((row) => row.label).sort(), ['EPS（上下）', 'EPS（前后）', 'EPS（左右）'].sort());
-    for (const row of epsRows) {
-      assert.ok(row.quantity > 0, `${row.label} 数量应为正数`);
-      assertClose(row.amount, row.quantity * 425, `${row.label} 金额按 425 元/m³ 计算`);
-    }
+    const packRows = rows.filter((row) => row.tag === 'protection');
+    assert.equal(packRows.length, 1, '首页包材只占一行');
+    assert.equal(packRows[0].label, 'EPS');
+    assert.equal(packRows[0].quantity, 1);
+    assert.ok(packRows[0].amount > 0, '包材金额应为正数');
+    // 底稿仍保留六面明细（上下/前后/左右三组、每组 2 片）
+    assert.equal(res.metadata.protectionItems, 3);
     const detailSum = rows.reduce((acc, row) => acc + row.amount, 0);
     assertClose(detailSum, res.checks.landing.costAmount, '明细和等于成本合计');
     assertClose(res.checks.landing.total, res.checks.totals.taxed, '首页合计与 BOM 含税报价');
     assert.equal(res.checks.landing.matchesBom, true);
     const info = inspect(res.output);
-    const epsQtyFormats = Object.entries(info.formats).filter(([addr]) => epsRows.some((row) => `B${row.row}` === addr));
-    assert.equal(epsQtyFormats.length, 3);
-    for (const [addr, fmt] of epsQtyFormats) assert.equal(fmt, '0.###', `${addr} 数量格式应为纯数字`);
+    const qtyFormat = info.formats[`B${packRows[0].row}`];
+    assert.equal(qtyFormat, '0.###', '包材数量格式应为纯数字');
   } finally {
     cleanup(ctx);
   }

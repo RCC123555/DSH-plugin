@@ -1,17 +1,21 @@
-# 五金产品报价 · DSH 插件（hardware-quote 3.6.1）
+# 五金产品报价 · DSH 插件（hardware-quote 3.6.2）
 
-把 Codex 版 `hardware-quote` 2.4.1 重做成 DeepSeek Harness 插件：**1 个技能 + 8 个 `hwq_*` 工具**，保留原有全部报价规则，并重做 1688 自动登录/搜索/证据这条最薄弱的能力。3.3.0 起增加**跨机共享的物料价格记忆**与**后台查价 + 验证时弹窗**策略；3.4.0 修掉「记忆不生效、查询白花钱」；3.5.0 新增**对内报价单首页**（四列落地页，默认选中）；3.6.0 改为**整箱报价 + 并排首页**：一箱 N 件按整箱计价，合并工作簿首页由各款从左到右并排（A/F/K/P…），产品分表只留 BOM 与底稿；3.6.1 把默认包材改为**六面 1cm EPS**（木质重时 1.5cm），尺寸由外箱尺寸推算。
+把 Codex 版 `hardware-quote` 2.4.1 重做成 DeepSeek Harness 插件：**1 个技能 + 8 个 `hwq_*` 工具**，保留原有全部报价规则，并重做 1688 自动登录/搜索/证据这条最薄弱的能力。3.3.0 起增加**跨机共享的物料价格记忆**与**后台查价 + 验证时弹窗**策略；3.4.0 修掉「记忆不生效、查询白花钱」；3.5.0 新增**对内报价单首页**（四列落地页，默认选中）；3.6.0 改为**整箱报价 + 并排首页**：一箱 N 件按整箱计价，合并工作簿首页由各款从左到右并排（A/F/K/P…），产品分表只留 BOM 与底稿；3.6.1 把默认包材改为**六面 1cm EPS**（木质重时 1.5cm），尺寸由外箱尺寸推算；3.6.2 首页把包材合并为**一行「EPS」/「包材」**。
 
 - 技能名：`hardware-quote`
 - 包名：`hardware-quote-dsh-plugin`（bundle 入口 `lib/index.mjs`，`inject: ["tools"]`）
 - 依赖：宿主 Node（v24+）、DSH 运行时自带 Python（openpyxl + Pillow）；**不需要** LibreOffice、不需要 MCP、不需要第三方 npm 包
 
-## 3.6.1 新增
+## 3.6.2 新增
+
+- **首页包材只占一行**：不再按上下/前后/左右拆行，合并为一行「EPS」；若包材里还含非 EPS 项目则显示「包材」。数量固定 1（套），金额取底稿保护材料合计，逐片尺寸与单价仍完整保留在底稿。
+
+## 3.6.1 新增（历史；首页三行已被 3.6.2 合并为一行）
 
 - **默认六面 EPS**：`packaging.protection` 未列 EPS 时自动补 6 片——上下 2 片（长×宽）、前后 2 片（长×高）、左右 2 片（宽×高），每片厚 1cm；尺寸直接由外箱尺寸推算，不再预留 3cm（`topBottomClearanceCm` 默认 0，需要时可覆盖）。
 - **木质重则 1.5cm**：木件重量 ≥5kg 或 ≥30% 净重时默认厚 1.5cm（也可用 `packaging.epsThicknessCm` 显式指定），判断依据写进 `assumptions`。
 - **面组可裁剪**：`packaging.epsFaces` 可只保留 `topBottom`/`frontBack`/`side` 中的部分，默认三面全要；每面仍要求 ≥2 片，缺片报 `insufficient_eps_coverage`。
-- **向后兼容**：显式列出的 EPS 条目仍以录入为准（`fitToCarton` 按箱规重算）；首页多出上下/前后/左右三行，数量为纯数字，金额计入成本合计与含税整箱价。
+- **向后兼容**：显式列出的 EPS 条目仍以录入为准（`fitToCarton` 按箱规重算）；首页 3.6.2 起合并为一行「EPS」，金额计入成本合计与含税整箱价。
 
 ## 3.6.0 新增（历史；默认包材已被 3.6.1 取代，见上）
 
@@ -57,7 +61,7 @@
 
 ## 安装
 
-本机 desktop profile 以 `link:` 方式安装（`hardware-quote-dsh-plugin 3.6.1` → `link:D:/工作/Projects/DSH/hardware-quote`），改完源码重载插件即生效。重装/更新：
+本机 desktop profile 以 `link:` 方式安装（`hardware-quote-dsh-plugin 3.6.2` → `link:D:/工作/Projects/DSH/hardware-quote`），改完源码重载插件即生效。重装/更新：
 
 ```
 plugin_manager({action:"install_bundle", target:"D:/工作/Projects/DSH/hardware-quote"})
@@ -76,7 +80,7 @@ github:RCC123555/DSH-plugin#五金报价
 想锁版本、避免两台机器随上游漂移，就钉 tag（推荐，tag 名带插件前缀）：
 
 ```
-github:RCC123555/DSH-plugin#五金报价-v3.6.1
+github:RCC123555/DSH-plugin#五金报价-v3.6.2
 ```
 
 装好后在 profile 里登记为 `hardware-quote-dsh-plugin`，`cordis.patch.yml` 自动插入 id `hardware-quote`。
@@ -90,7 +94,7 @@ github:RCC123555/DSH-plugin#五金报价-v3.6.1
 一个仓库放多个插件：**每个插件一个分支，分支名 = 插件名**；不建子目录、不做 monorepo，每个分支的根目录就是那个插件的包根。
 
 - 本插件在分支 `五金报价`：`github:RCC123555/DSH-plugin#五金报价`（不写 `#分支` 就装仓库默认分支）
-- 中文分支名已实测可被 pnpm/git 正常解析（`pnpm add github:RCC123555/DSH-plugin#五金报价` → `hardware-quote-dsh-plugin 3.6.1`）；若某台机器或工具对非 ASCII ref 不友好，把分支改成英文名（如 `hardware-quote`）即可，仓库内文件不用动。
+- 中文分支名已实测可被 pnpm/git 正常解析（`pnpm add github:RCC123555/DSH-plugin#五金报价` → `hardware-quote-dsh-plugin 3.6.2`）；若某台机器或工具对非 ASCII ref 不友好，把分支改成英文名（如 `hardware-quote`）即可，仓库内文件不用动。
 - 新增插件（干净起点，不带别人的文件）：
 
 ```
@@ -99,7 +103,7 @@ git add -A && git commit -m "feat: 新插件名 初始提交"
 git push -u origin "新插件名"
 ```
 
-- tag 带插件前缀，避免跨分支撞名：`五金报价-v3.6.1`（当前版本）、`新插件名-v1.0.0`
+- tag 带插件前缀，避免跨分支撞名：`五金报价-v3.6.2`（当前版本）、`新插件名-v1.0.0`
 - 好处：每个分支都满足「仓库根即包根」，`github:` spec 不需要 `#path:/子目录`，桌面端插件管理器能直接装。
 
 ## 怎么用
@@ -167,7 +171,7 @@ NODE="C:/Users/Lenovo/.dsh/dsh-runtimes/dsh-primary-runtime/dependencies/node/bi
 5. 整箱报价按「一箱 N 件」建模（纸箱一箱 1 只、材料/配件/加工 ×N）；未接旧包的 6 份补充模板。
 6. 插件内 Chrome 与宿主 ego 浏览器是两套独立实例；两者不要同时操作同一个 1688 账号的敏感操作。
 7. **价格记忆是“上次抓到的价格”**：180 天内直接复用可省时间，但市场调价、SKU 下架或页面改价不会立刻反映；关键单要求实时价时传 `useMemory:false`。记忆放在 public 仓库，只有 1688 公共页面价格与供应商/标题，不含账号、Cookie、截图和报价 Excel；介意公开可改用 `HWQ_MEMORY_DIR` 私有目录或另建私有仓库。
-8. **包装默认值是报价口径，不是实物测量**：3.6.1 默认按外箱尺寸推六面 EPS（厚 1cm，木件重时 1.5cm），不预留间隙；若实物是分体垫块或护角，按实际尺寸录入并说明，工具只校验整面片数，不判断结构合理性。
+8. **包装默认值是报价口径，不是实物测量**：3.6.1 默认按外箱尺寸推六面 EPS（厚 1cm，木件重时 1.5cm），不预留间隙；3.6.2 首页只展示一行包材合计；若实物是分体垫块或护角，按实际尺寸录入并说明，工具只校验整面片数，不判断结构合理性。
 
 ## 目录
 
