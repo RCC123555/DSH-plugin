@@ -18,3 +18,4 @@ Thumbs.db
 
 # 本机插件运行状态（登录态等，绝不入库）
 .dsh-state/
+tmp-*/
