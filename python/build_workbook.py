@@ -1784,7 +1784,7 @@ def write_landing(ws, plan):
         ws['B%d' % row].value = row_def['qty']
         ws['C%d' % row].value = '=IF(B%d>0,D%d/B%d,0)' % (row, row, row)
         ws['D%d' % row].value = row_def['amount']
-        numfmt(ws, 'B%d' % row, '0.###')
+        # 数量用默认（常规）格式：整数不显示小数点，小数按实际有效位显示。
         numfmt(ws, 'C%d:D%d' % (row, row), '0.00')
         for col in 'ABCD':
             cell = ws['%s%d' % (col, row)]

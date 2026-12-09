@@ -96,11 +96,12 @@ test('首页结构：三表顺序、默认选中、四列、公式链与横向�
       res.checks.weights.metal + (res.checks.weights.wood ?? 0),
       '材料数量应取 BOM 的金属+木重量',
     );
-    const qtyFormats = Object.entries(info.formats).filter(([addr]) => /^B([5-9]|\d\d)$/.test(addr));
-    assert.ok(qtyFormats.length >= 8, `数量列应有明细格式：${JSON.stringify(info.formats)}`);
-    for (const [addr, fmt] of qtyFormats) {
-      assert.ok(!/[\u4e00-\u9fa5a-zA-Z"]/.test(fmt), `${addr} 数量格式必须是纯数字：${fmt}`);
-    }
+    // 数量列用 Excel 默认格式：不写自定义格式，整数才不会显示成「8.」
+    const qtyAddrs = res.checks.landing.rows.map((row) => `B${row.row}`);
+    const customQty = qtyAddrs.filter((addr) => addr in info.formats);
+    assert.deepEqual(customQty, [], `数量列不应有自定义格式：${JSON.stringify(customQty)}`);
+    assert.ok(res.checks.landing.rows.some((row) => Number.isInteger(row.quantity)),
+      '明细里应存在整数数量，用于确认默认格式下不带小数点');
     assert.equal(info.formats.D2, '0.00');
     assert.equal(res.checks.landing.packQuantity, 1);
     assertClose(res.checks.landing.perPiece, res.checks.landing.total, '单件装折合单件价');
@@ -157,8 +158,7 @@ test('未列包材时首页只用一行 EPS 展示六面默认包材，数量为
     assertClose(res.checks.landing.total, res.checks.totals.taxed, '首页合计与 BOM 含税报价');
     assert.equal(res.checks.landing.matchesBom, true);
     const info = inspect(res.output);
-    const qtyFormat = info.formats[`B${packRows[0].row}`];
-    assert.equal(qtyFormat, '0.###', '包材数量格式应为纯数字');
+    assert.ok(!(`B${packRows[0].row}` in info.formats), '包材数量用默认格式（整数不显示小数点）');
   } finally {
     cleanup(ctx);
   }

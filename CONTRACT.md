@@ -127,7 +127,7 @@ export function statusMemory / listMemory / forgetMemory / pruneMemory / clearMe
 
 ### `lib/quote.mjs`（B）+ `python/build_workbook.py`（B）
 - `write_front`：金属/木重量、配件数量、说明书/装柜/包装人工数量按 N；纸箱行数量固定 1、标签「整箱纸箱费用（元/箱）」；右上 J/K 提示区（每箱件数、含税整箱价、折合单件价）。
-- `write_landing`：R1 货号/含税整箱价（元/箱）、R2 产品名称/合计、R3 装箱件数（件/箱）/折合单件价（元/件）、R4 四列表头、明细 R5 起；数量格式 `0.###` 纯数字；合计标签「含税合计（元/箱）」；`freeze_panes='A5'`；返回含 `headerRow`/`detailStart`/`packQuantity`。
+- `write_landing`：R1 货号/含税整箱价（元/箱）、R2 产品名称/合计、R3 装箱件数（件/箱）/折合单件价（元/件）、R4 四列表头、明细 R5 起；数量列用 Excel 默认格式（整数不显示小数点，值仍为纯数字）；合计标签「含税合计（元/箱）」；`freeze_panes='A5'`；返回含 `headerRow`/`detailStart`/`packQuantity`。
 - `write_bottom`：N>1 时「每件用量」C 列写单件数值；纸箱费用行 `=展开面积×B8`（一箱 1 只）。
 - `checks.landing` 增 `packQuantity`/`perPiece`；`metadata` 增 `perCarton`/`perPiece`；JS 强校验首页合计 = `totals.afterTax`（1e-6）。
 
