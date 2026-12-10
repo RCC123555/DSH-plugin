@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:638287169171",
+  "capturedAt": "2026-12-10T08:12:57.353Z",
+  "storedAt": "2026-12-10T08:12:57.361Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/638287169171.html",
+    "skuHint": "15kg/m3 高密度 EPS 板材",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/638287169171.html",
+    "title": "低中高密度eps泡沫板白色防震泡沫块定做保丽龙泡沫定制包装打包",
+    "company": "金华市鑫邦包装有限公司",
+    "unit": "个",
+    "saleNum": "4.9万+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 0.1,
+        "priceText": "¥0.10",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 126526541,
+        "prop": "泡沫箱规格",
+        "values": [
+          "低密度6k",
+          "中密度10k",
+          "高密度18k",
+          "加硬高密度25k"
+        ]
+      },
+      {
+        "fid": 100136716,
+        "prop": "盖厚",
+        "values": [
+          "定制切片选择"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5672123574380",
+        "specId": "5663b534ae1ee25e48471336aaf5df98",
+        "props": "高密度18k > 定制切片选择",
+        "priceText": "¥0.10",
+        "price": 0.1,
+        "priceOriginal": 0.1,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 309,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5672123574378",
+        "specId": "4de7d31d0d751bd4ab7b9501d1230d09",
+        "props": "中密度10k > 定制切片选择",
+        "priceText": "¥0.10",
+        "price": 0.1,
+        "priceOriginal": 0.1,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 2,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5672123574379",
+        "specId": "16dce96919dd73adf8311a0cadbdbaf0",
+        "props": "加硬高密度25k > 定制切片选择",
+        "priceText": "¥0.10",
+        "price": 0.1,
+        "priceOriginal": 0.1,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 6,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5672123574377",
+        "specId": "ace3e5f18556db3d33dd6fe62cd8bb6c",
+        "props": "低密度6k > 定制切片选择",
+        "priceText": "¥0.10",
+        "price": 0.1,
+        "priceOriginal": 0.1,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 10028,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-10T08:12:57.353Z",
+    "domNotes": "window.context 可读：SKU 属性 2 组、SKU 明细 4 条、价格档位 1 条；DOM 价格文本「¥ 0 . 10」；DOM 供应商文本「金华市鑫邦包装有限公司」；未找到同时满足「15kg/m3 高密度 EPS 板材」的螺纹/长度/头型/非套装 SKU（全部 SKU 均不匹配）",
+    "source": "window.context",
+    "specHint": "15kg/m3 高密度 EPS 板材"
+  }
+}
