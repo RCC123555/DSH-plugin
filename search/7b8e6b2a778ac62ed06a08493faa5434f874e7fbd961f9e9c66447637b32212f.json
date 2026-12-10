@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "kind": "search",
+  "key": "search:keyword:内六角法兰面螺丝m6x15碳钢",
+  "capturedAt": "2026-12-10T08:12:31.710Z",
+  "storedAt": "2026-12-10T08:12:31.712Z",
+  "source": {
+    "method": "keyword",
+    "keyword": "内六角法兰面螺丝 M6*15 碳钢",
+    "imagePath": null,
+    "limit": 5,
+    "sameSpecOnly": false,
+    "backend": "git"
+  },
+  "payload": {
+    "method": "keyword",
+    "keyword": "内六角法兰面螺丝 M6*15 碳钢",
+    "imagePath": null,
+    "searchedAt": "2026-12-10T08:12:31.710Z",
+    "candidates": [
+      {
+        "url": "https://detail.1688.com/offer/1087384691268.html",
+        "title": "12.9级碳钢黑色圆柱头内六角法兰螺丝杯头内六角法兰螺栓M3M4M5M6",
+        "priceText": "¥0.19",
+        "price": 0.19,
+        "unitText": null,
+        "moqText": null,
+        "company": "深圳市豪生不锈钢制品有限公司",
+        "soldText": null,
+        "snippet": "12.9级碳钢黑色圆柱头内六角法兰螺丝杯头内六角法兰螺栓M3M4M5M6 每200减20|跨店 ¥ 0 .19 运费2元 6300+件 退货包运费 3天达 先采后付 回头率 58% 深圳市豪生不锈钢制品有限公司",
+        "specMatch": {
+          "matched": false,
+          "reason": "螺纹规格不符：要求 M6，候选未标注螺纹；长度规格不符：要求 15，候选未标注长度"
+        },
+        "capturedAt": "2026-12-10T08:12:31.708Z",
+        "evidence": {
+          "kind": "dom",
+          "pageUrl": "https://s.1688.com/selloffer/offer_search.htm?keywords=%C4%DA%C1%F9%BD%C7%B7%A8%C0%BC%C3%E6%C2%DD%CB%BF%20M6*15%20%CC%BC%B8%D6",
+          "snippet": "12.9级碳钢黑色圆柱头内六角法兰螺丝杯头内六角法兰螺栓M3M4M5M6 每200减20|跨店 ¥ 0 .19 运费2元 6300+件 退货包运费 3天达 先采后付 回头率 58% 深圳市豪生不锈钢制品有限公司",
+          "note": "来自页面可见商品卡片"
+        },
+        "matchHint": "匹配关键词 1/3（部分词元命中 2/3）",
+        "keywordMatched": 1,
+        "keywordPartial": 2
+      },
+      {
+        "url": "https://detail.1688.com/offer/849694987642.html",
+        "title": "8.8级中碳钢内六角带齿法兰面螺丝带垫防滑圆柱头螺栓M4M5M6M8M10",
+        "priceText": "¥0.17",
+        "price": 0.17,
+        "unitText": null,
+        "moqText": null,
+        "company": "兴化市天卓不锈钢有限公司",
+        "soldText": "3.3万+",
+        "snippet": "8.8级中碳钢内六角带齿法兰面螺丝带垫防滑圆柱头螺栓M4M5M6M8M10 16mm ｜ 20.5mm ｜ 碳钢 ¥ 0 .17 运费2元 全网3.3万+件 退货包运费 后天达 先采后付 回头率 59% 兴化市天卓不锈钢有限公司",
+        "specMatch": {
+          "matched": false,
+          "reason": "螺纹规格不符：要求 M6，候选未标注螺纹；长度规格不符：要求 15，候选未标注长度"
+        },
+        "capturedAt": "2026-12-10T08:12:31.708Z",
+        "evidence": {
+          "kind": "dom",
+          "pageUrl": "https://s.1688.com/selloffer/offer_search.htm?keywords=%C4%DA%C1%F9%BD%C7%B7%A8%C0%BC%C3%E6%C2%DD%CB%BF%20M6*15%20%CC%BC%B8%D6",
+          "snippet": "8.8级中碳钢内六角带齿法兰面螺丝带垫防滑圆柱头螺栓M4M5M6M8M10 16mm ｜ 20.5mm ｜ 碳钢 ¥ 0 .17 运费2元 全网3.3万+件 退货包运费 后天达 先采后付 回头率 59% 兴化市天卓不锈钢有限公司",
+          "note": "来自页面可见商品卡片"
+        },
+        "matchHint": "匹配关键词 1/3（部分词元命中 2/3）",
+        "keywordMatched": 1,
+        "keywordPartial": 2
+      },
+      {
+        "url": "https://detail.1688.com/offer/1095636152701.html",
+        "title": "12.9级碳钢黑色圆柱头内六角法兰螺丝杯头内六角法兰螺栓M3M4M5M6",
+        "priceText": "¥0.22",
+        "price": 0.22,
+        "unitText": null,
+        "moqText": null,
+        "company": "深圳市紧洋钢实业有限公司",
+        "soldText": null,
+        "snippet": "12.9级碳钢黑色圆柱头内六角法兰螺丝杯头内六角法兰螺栓M3M4M5M6 每200减20|跨店 ¥ 0 .22 运费2元 10+件 退货包运费 后天达 先采后付 回头率 51% 深圳市紧洋钢实业有限公司",
+        "specMatch": {
+          "matched": false,
+          "reason": "螺纹规格不符：要求 M6，候选未标注螺纹；长度规格不符：要求 15，候选未标注长度"
+        },
+        "capturedAt": "2026-12-10T08:12:31.708Z",
+        "evidence": {
+          "kind": "dom",
+          "pageUrl": "https://s.1688.com/selloffer/offer_search.htm?keywords=%C4%DA%C1%F9%BD%C7%B7%A8%C0%BC%C3%E6%C2%DD%CB%BF%20M6*15%20%CC%BC%B8%D6",
+          "snippet": "12.9级碳钢黑色圆柱头内六角法兰螺丝杯头内六角法兰螺栓M3M4M5M6 每200减20|跨店 ¥ 0 .22 运费2元 10+件 退货包运费 后天达 先采后付 回头率 51% 深圳市紧洋钢实业有限公司",
+          "note": "来自页面可见商品卡片"
+        },
+        "matchHint": "匹配关键词 1/3（部分词元命中 2/3）",
+        "keywordMatched": 1,
+        "keywordPartial": 2
+      },
+      {
+        "url": "https://detail.1688.com/offer/1030325645622.html",
+        "title": "8.8级内六角电泳黑法兰螺栓碳钢圆柱头带垫防松螺丝M4M5M8M10",
+        "priceText": "¥0.17",
+        "price": 0.17,
+        "unitText": null,
+        "moqText": null,
+        "company": "温州市丰鼎紧固件制造有限公司",
+        "soldText": "5.9万+",
+        "snippet": "8.8级内六角电泳黑法兰螺栓碳钢圆柱头带垫防松螺丝M4M5M8M10 下单返拿样费 ｜ 好评率100%的口碑商品 ¥ 0 .17 新人价 全网5.9万+件 包邮 退货包运费 3天达 回头率 44% 温州市丰鼎紧固件制造有限公司",
+        "specMatch": {
+          "matched": false,
+          "reason": "螺纹规格不符：要求 M6，候选未标注螺纹；长度规格不符：要求 15，候选未标注长度"
+        },
+        "capturedAt": "2026-12-10T08:12:31.709Z",
+        "evidence": {
+          "kind": "dom",
+          "pageUrl": "https://s.1688.com/selloffer/offer_search.htm?keywords=%C4%DA%C1%F9%BD%C7%B7%A8%C0%BC%C3%E6%C2%DD%CB%BF%20M6*15%20%CC%BC%B8%D6",
+          "snippet": "8.8级内六角电泳黑法兰螺栓碳钢圆柱头带垫防松螺丝M4M5M8M10 下单返拿样费 ｜ 好评率100%的口碑商品 ¥ 0 .17 新人价 全网5.9万+件 包邮 退货包运费 3天达 回头率 44% 温州市丰鼎紧固件制造有限公司",
+          "note": "来自页面可见商品卡片"
+        },
+        "matchHint": "匹配关键词 1/3（部分词元命中 2/3）",
+        "keywordMatched": 1,
+        "keywordPartial": 2
+      },
+      {
+        "url": "https://detail.1688.com/offer/1060065669425.html",
+        "title": "碳钢锌半圆头压花介内六角螺钉M6M8法兰面带齿防滑垫家具转椅螺丝",
+        "priceText": "¥0.13",
+        "price": 0.13,
+        "unitText": null,
+        "moqText": null,
+        "company": "上海赞迅紧固件有限公司",
+        "soldText": null,
+        "snippet": "碳钢锌半圆头压花介内六角螺钉M6M8法兰面带齿防滑垫家具转椅螺丝 ¥ 0 .13 运费5元 300+件 退货包运费 后天达 先采后付 回头率 46% 上海赞迅紧固件有限公司",
+        "specMatch": {
+          "matched": false,
+          "reason": "螺纹规格不符：要求 M6，候选未标注螺纹；长度规格不符：要求 15，候选未标注长度"
+        },
+        "capturedAt": "2026-12-10T08:12:31.709Z",
+        "evidence": {
+          "kind": "dom",
+          "pageUrl": "https://s.1688.com/selloffer/offer_search.htm?keywords=%C4%DA%C1%F9%BD%C7%B7%A8%C0%BC%C3%E6%C2%DD%CB%BF%20M6*15%20%CC%BC%B8%D6",
+          "snippet": "碳钢锌半圆头压花介内六角螺钉M6M8法兰面带齿防滑垫家具转椅螺丝 ¥ 0 .13 运费5元 300+件 退货包运费 后天达 先采后付 回头率 46% 上海赞迅紧固件有限公司",
+          "note": "来自页面可见商品卡片"
+        },
+        "matchHint": "匹配关键词 1/3（部分词元命中 2/3）",
+        "keywordMatched": 1,
+        "keywordPartial": 2
+      }
+    ],
+    "nearMisses": [],
+    "rawCount": 59,
+    "note": "未从 HTML 解析出候选（页面可能是 JS 壳或被重定向）；DOM 可见商品卡片 59 个；原始候选 59 个，按 limit=5 返回 5 个；搜索页是 JS 渲染，HTML 解析未命中，使用可见 DOM 文本；单位/MOQ 可能缺失，需在详情页确认",
+    "url": "https://s.1688.com/selloffer/offer_search.htm?keywords=%C4%DA%C1%F9%BD%C7%B7%A8%C0%BC%C3%E6%C2%DD%CB%BF%20M6*15%20%CC%BC%B8%D6",
+    "limit": 5,
+    "sameSpecOnly": false
+  }
+}
