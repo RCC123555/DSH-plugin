@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:763266043157",
+  "capturedAt": "2026-12-10T08:12:49.369Z",
+  "storedAt": "2026-12-10T08:12:49.372Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/763266043157.html",
+    "skuHint": "25*25 黑色 内塞",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/763266043157.html",
+    "title": "25x25外套管塞螺母加厚管套塑料堵头方管堵盖堵帽管帽吸盘橡胶胶",
+    "company": "佛山市南海区西樵精诚模具维修店",
+    "unit": "个",
+    "saleNum": "1.5万+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 0.06,
+        "priceText": "¥0.06",
+        "beginAmount": 1
+      },
+      {
+        "price": 0.36,
+        "priceText": "¥0.36",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 3216,
+        "prop": "颜色",
+        "values": [
+          "黑色"
+        ]
+      },
+      {
+        "fid": 446,
+        "prop": "尺寸",
+        "values": [
+          "16*16方PVC外套",
+          "19*19方PVC外套",
+          "20*20方PVC外套",
+          "22*22方PVC外套",
+          "25*25方PVC外套",
+          "30*30方PVC外套",
+          "32*32方PVC外套",
+          "35*35方PVC外套",
+          "38*38方PVC外套",
+          "40*40方PVC外套",
+          "45*45方PVC外套",
+          "50*50方PVC外套",
+          "60*60方PVC外套"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5254025804175",
+        "specId": "478989cc55329e3981e808dd40c962c0",
+        "props": "黑色 > 50*50方PVC外套",
+        "priceText": "¥0.29",
+        "price": 0.29,
+        "priceOriginal": 0.29,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 240,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5254025804178",
+        "specId": "c1150e9ca967f8adcee3b6019b52f650",
+        "props": "黑色 > 60*60方PVC外套",
+        "priceText": "¥0.36",
+        "price": 0.36,
+        "priceOriginal": 0.36,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 1,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5254025804180",
+        "specId": "6baf15c5760ba7831b13f2cda78f3071",
+        "props": "黑色 > 35*35方PVC外套",
+        "priceText": "¥0.18",
+        "price": 0.18,
+        "priceOriginal": 0.18,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 0,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5254025804176",
+        "specId": "1cdf474eb326e5ff7ade403ef74b2cd9",
+        "props": "黑色 > 45*45方PVC外套",
+        "priceText": "¥0.26",
+        "price": 0.26,
+        "priceOriginal": 0.26,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 0,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5254025804179",
+        "specId": "94c598336d3cd9b8d121d0a66df2630c",
+        "props": "黑色 > 16*16方PVC外套",
+        "priceText": "¥0.06",
+        "price": 0.06,
+        "priceOriginal": 0.06,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 9005,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5254025804177",
+        "specId": "0377771f73e3b0b498a3ad5f8a673c57",
+        "props": "黑色 > 22*22方PVC外套",
+        "priceText": "¥0.08",
+        "price": 0.08,
+        "priceOriginal": 0.08,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 9336,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5254025804173",
+        "specId": "4732485b804110b80ad9a64ac7400282",
+        "props": "黑色 > 38*38方PVC外套",
+        "priceText": "¥0.19",
+        "price": 0.19,
+        "priceOriginal": 0.19,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 1000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5254025804174",
+        "specId": "a8102ab9eeb7bf627869b3ff9cf72438",
+        "props": "黑色 > 20*20方PVC外套",
+        "priceText": "¥0.06",
+        "price": 0.06,
+        "priceOriginal": 0.06,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 0,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5254025804171",
+        "specId": "d99898e7b0e988435c60f27d35e6c1d5",
+        "props": "黑色 > 30*30方PVC外套",
+        "priceText": "¥0.13",
+        "price": 0.13,
+        "priceOriginal": 0.13,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 100,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5254025804182",
+        "specId": "8f9cee8e1773eebd59ddb06d82410449",
+        "props": "黑色 > 19*19方PVC外套",
+        "priceText": "¥0.06",
+        "price": 0.06,
+        "priceOriginal": 0.06,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 0,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5254025804181",
+        "specId": "5245a40dcb8b3a7dbd471854551440bc",
+        "props": "黑色 > 32*32方PVC外套",
+        "priceText": "¥0.18",
+        "price": 0.18,
+        "priceOriginal": 0.18,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 0,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5254025804172",
+        "specId": "17e0dc8ef748a90b87da691b69135b6f",
+        "props": "黑色 > 40*40方PVC外套",
+        "priceText": "¥0.22",
+        "price": 0.22,
+        "priceOriginal": 0.22,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 0,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5254025804170",
+        "specId": "adf29f94ef9a2527488cc3d8e2b2b4b7",
+        "props": "黑色 > 25*25方PVC外套",
+        "priceText": "¥0.08",
+        "price": 0.08,
+        "priceOriginal": 0.08,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 10000,
+        "saleCount": 0,
+        "selected": true
+      }
+    ],
+    "capturedAt": "2026-12-10T08:12:49.369Z",
+    "domNotes": "window.context 可读：SKU 属性 2 组、SKU 明细 13 条、价格档位 2 条；DOM 价格文本「¥ 0 . 06 ~ ¥ 0 . 36」；DOM 供应商文本「佛山市南海区西樵精诚模具维修店」",
+    "source": "window.context",
+    "specHint": "25*25 黑色 内塞"
+  }
+}
