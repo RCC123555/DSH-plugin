@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:778686240171",
+  "capturedAt": "2026-12-11T06:35:40.419Z",
+  "storedAt": "2026-12-11T06:35:40.422Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/778686240171.html",
+    "skuHint": "2mm 透明 1220×2440",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/778686240171.html",
+    "title": "透明亚克力板整张防刮2mm厚板挤压透光ps有机玻璃大尺寸亚克力板",
+    "company": "惠州市大荣新材料科技有限公司",
+    "unit": "件",
+    "saleNum": "0",
+    "beginNum": 5,
+    "tiers": [
+      {
+        "price": 10,
+        "priceText": "¥10.00",
+        "beginAmount": 5
+      },
+      {
+        "price": 50,
+        "priceText": "¥50.00",
+        "beginAmount": 5
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "1220*1830mm常用厚度0.7-15mm",
+          "1220*2440mm常用厚度0.7-15mm",
+          "定制尺寸厚度"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "6230901470171",
+        "specId": "c935d7598339b305f90c6093321a412b",
+        "props": "1220*2440mm常用厚度0.7-15mm",
+        "priceText": "¥50.00",
+        "price": 50,
+        "priceOriginal": 50,
+        "unit": "件",
+        "moqText": "≥5件",
+        "moq": 5,
+        "canBookCount": 10000,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "6230901470172",
+        "specId": "bfaca885f639d73b951dfa87b073b1e0",
+        "props": "定制尺寸厚度",
+        "priceText": "¥10.00",
+        "price": 10,
+        "priceOriginal": 10,
+        "unit": "件",
+        "moqText": "≥5件",
+        "moq": 5,
+        "canBookCount": 1000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6230901470170",
+        "specId": "85f752803eaca91d099b1dabd6e30ab5",
+        "props": "1220*1830mm常用厚度0.7-15mm",
+        "priceText": "¥50.00",
+        "price": 50,
+        "priceOriginal": 50,
+        "unit": "件",
+        "moqText": "≥5件",
+        "moq": 5,
+        "canBookCount": 10000,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-11T06:35:40.419Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 3 条、价格档位 2 条；DOM 价格文本「¥ 8 . 00」；DOM 供应商文本「惠州市大荣新材料科技有限公司」",
+    "source": "window.context",
+    "specHint": "2mm 透明 1220×2440"
+  }
+}
