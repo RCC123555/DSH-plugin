@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "kind": "search",
+  "key": "search:keyword:自攻螺丝4x16十字沉头木螺丝",
+  "capturedAt": "2026-12-11T06:36:25.737Z",
+  "storedAt": "2026-12-11T06:36:25.739Z",
+  "source": {
+    "method": "keyword",
+    "keyword": "自攻螺丝 4*16 十字沉头 木螺丝",
+    "imagePath": null,
+    "limit": 6,
+    "sameSpecOnly": false,
+    "backend": "git"
+  },
+  "payload": {
+    "method": "keyword",
+    "keyword": "自攻螺丝 4*16 十字沉头 木螺丝",
+    "imagePath": null,
+    "searchedAt": "2026-12-11T06:36:25.737Z",
+    "candidates": [
+      {
+        "url": "https://detail.1688.com/offer/1091381280919.html",
+        "title": "按斤卖彩锌纤维板钉自攻螺丝钉大全十字沉头自攻螺丝木螺丝M3-M4",
+        "priceText": "¥7",
+        "price": 7,
+        "unitText": null,
+        "moqText": null,
+        "company": "广州市龙咸五金有限公司",
+        "soldText": "200+",
+        "snippet": "按斤卖彩锌纤维板钉自攻螺丝钉大全十字沉头自攻螺丝木螺丝M3-M4 元宝可抵1% ｜ 沉头自攻钉热度榜TOP7 ¥ 7 新人价 全网200+件 退货包运费 明天达 先采后付 回头率 54% 广州市龙咸五金有限公司",
+        "specMatch": {
+          "matched": false,
+          "reason": "套装/组合件价格，不能当单颗价；长度规格不符：要求 16，候选未标注长度"
+        },
+        "capturedAt": "2026-12-11T06:36:25.736Z",
+        "evidence": {
+          "kind": "dom",
+          "pageUrl": "https://s.1688.com/selloffer/offer_search.htm?keywords=%D7%D4%B9%A5%C2%DD%CB%BF%204*16%20%CA%AE%D7%D6%B3%C1%CD%B7%20%C4%BE%C2%DD%CB%BF",
+          "snippet": "按斤卖彩锌纤维板钉自攻螺丝钉大全十字沉头自攻螺丝木螺丝M3-M4 元宝可抵1% ｜ 沉头自攻钉热度榜TOP7 ¥ 7 新人价 全网200+件 退货包运费 明天达 先采后付 回头率 54% 广州市龙咸五金有限公司",
+          "note": "来自页面可见商品卡片"
+        },
+        "matchHint": "匹配关键词 3/4（部分词元命中 3/4）",
+        "keywordMatched": 3,
+        "keywordPartial": 3
+      },
+      {
+        "url": "https://detail.1688.com/offer/985841406920.html",
+        "title": "304不锈钢自攻螺丝十字沉头螺丝加长螺钉平头木螺丝自攻丝M2M3M4",
+        "priceText": "¥0.05",
+        "price": 0.05,
+        "unitText": null,
+        "moqText": null,
+        "company": "品类店铺",
+        "soldText": "10万+",
+        "snippet": "金超 304不锈钢自攻螺丝十字沉头螺丝加长螺钉平头木螺丝自攻丝M2M3M4 下单返拿样费 ｜ 品类店铺 ¥ 0 .05 运费5元 全网10万+件 退货包运费 后天达 先采后付 回头率 55% 泰州市工品金超紧固件有限公司",
+        "specMatch": {
+          "matched": false,
+          "reason": "长度规格不符：要求 16，候选未标注长度"
+        },
+        "capturedAt": "2026-12-11T06:36:25.736Z",
+        "evidence": {
+          "kind": "dom",
+          "pageUrl": "https://s.1688.com/selloffer/offer_search.htm?keywords=%D7%D4%B9%A5%C2%DD%CB%BF%204*16%20%CA%AE%D7%D6%B3%C1%CD%B7%20%C4%BE%C2%DD%CB%BF",
+          "snippet": "金超 304不锈钢自攻螺丝十字沉头螺丝加长螺钉平头木螺丝自攻丝M2M3M4 下单返拿样费 ｜ 品类店铺 ¥ 0 .05 运费5元 全网10万+件 退货包运费 后天达 先采后付 回头率 55% 泰州市工品金超紧固件有限公司",
+          "note": "来自页面可见商品卡片"
+        },
+        "matchHint": "匹配关键词 3/4（部分词元命中 3/4）",
+        "keywordMatched": 3,
+        "keywordPartial": 3
+      },
+      {
+        "url": "https://detail.1688.com/offer/898033645125.html",
+        "title": "蓝白锌平头自攻螺丝十字沉头自攻螺丝钉 GB846自攻钉木螺丝自攻丝",
+        "priceText": "¥0.06",
+        "price": 0.06,
+        "unitText": null,
+        "moqText": null,
+        "company": "深圳市金斌紧固件制造有限公司",
+        "soldText": "1.4万+",
+        "snippet": "蓝白锌平头自攻螺丝十字沉头自攻螺丝钉 GB846自攻钉木螺丝自攻丝 每200减20 ¥ 0 .06 新人价 全网1.4万+件 包邮 退货包运费 后天达 回头率 45% 深圳市金斌紧固件制造有限公司",
+        "specMatch": {
+          "matched": false,
+          "reason": "长度规格不符：要求 16，候选未标注长度"
+        },
+        "capturedAt": "2026-12-11T06:36:25.736Z",
+        "evidence": {
+          "kind": "dom",
+          "pageUrl": "https://s.1688.com/selloffer/offer_search.htm?keywords=%D7%D4%B9%A5%C2%DD%CB%BF%204*16%20%CA%AE%D7%D6%B3%C1%CD%B7%20%C4%BE%C2%DD%CB%BF",
+          "snippet": "蓝白锌平头自攻螺丝十字沉头自攻螺丝钉 GB846自攻钉木螺丝自攻丝 每200减20 ¥ 0 .06 新人价 全网1.4万+件 包邮 退货包运费 后天达 回头率 45% 深圳市金斌紧固件制造有限公司",
+          "note": "来自页面可见商品卡片"
+        },
+        "matchHint": "匹配关键词 3/4（部分词元命中 3/4）",
+        "keywordMatched": 3,
+        "keywordPartial": 3
+      },
+      {
+        "url": "https://detail.1688.com/offer/907340922747.html",
+        "title": "批发价彩锌纤维板钉十字沉头自攻螺丝钉自攻丝自攻钉干壁钉木螺丝",
+        "priceText": "¥4.9",
+        "price": 4.9,
+        "unitText": null,
+        "moqText": null,
+        "company": "东莞市金斌螺丝有限公司",
+        "soldText": "10万+",
+        "snippet": "批发价彩锌纤维板钉十字沉头自攻螺丝钉自攻丝自攻钉干壁钉木螺丝 每200减20 ¥ 4 .9 新人价 全网10万+件 包邮 退货包运费 明天达 回头率 51% 东莞市金斌螺丝有限公司",
+        "specMatch": {
+          "matched": false,
+          "reason": "长度规格不符：要求 16，候选未标注长度"
+        },
+        "capturedAt": "2026-12-11T06:36:25.736Z",
+        "evidence": {
+          "kind": "dom",
+          "pageUrl": "https://s.1688.com/selloffer/offer_search.htm?keywords=%D7%D4%B9%A5%C2%DD%CB%BF%204*16%20%CA%AE%D7%D6%B3%C1%CD%B7%20%C4%BE%C2%DD%CB%BF",
+          "snippet": "批发价彩锌纤维板钉十字沉头自攻螺丝钉自攻丝自攻钉干壁钉木螺丝 每200减20 ¥ 4 .9 新人价 全网10万+件 包邮 退货包运费 明天达 回头率 51% 东莞市金斌螺丝有限公司",
+          "note": "来自页面可见商品卡片"
+        },
+        "matchHint": "匹配关键词 3/4（部分词元命中 3/4）",
+        "keywordMatched": 3,
+        "keywordPartial": 3
+      },
+      {
+        "url": "https://detail.1688.com/offer/599531552679.html",
+        "title": "304不锈钢自攻螺丝十字沉头自攻螺丝GB846平头自攻丝木螺丝自攻丝",
+        "priceText": "¥0.05",
+        "price": 0.05,
+        "unitText": null,
+        "moqText": null,
+        "company": "深圳市金斌紧固件制造有限公司",
+        "soldText": "10万+",
+        "snippet": "304不锈钢自攻螺丝十字沉头自攻螺丝GB846平头自攻丝木螺丝自攻丝 每200减20 ｜ 商机组货：高强度不锈钢螺钉 ¥ 0 .05 新人价 全网10万+件 包邮 退货包运费 后天达 回头率 45% 深圳市金斌紧固件制造有限公司",
+        "specMatch": {
+          "matched": false,
+          "reason": "长度规格不符：要求 16，候选未标注长度"
+        },
+        "capturedAt": "2026-12-11T06:36:25.736Z",
+        "evidence": {
+          "kind": "dom",
+          "pageUrl": "https://s.1688.com/selloffer/offer_search.htm?keywords=%D7%D4%B9%A5%C2%DD%CB%BF%204*16%20%CA%AE%D7%D6%B3%C1%CD%B7%20%C4%BE%C2%DD%CB%BF",
+          "snippet": "304不锈钢自攻螺丝十字沉头自攻螺丝GB846平头自攻丝木螺丝自攻丝 每200减20 ｜ 商机组货：高强度不锈钢螺钉 ¥ 0 .05 新人价 全网10万+件 包邮 退货包运费 后天达 回头率 45% 深圳市金斌紧固件制造有限公司",
+          "note": "来自页面可见商品卡片"
+        },
+        "matchHint": "匹配关键词 3/4（部分词元命中 3/4）",
+        "keywordMatched": 3,
+        "keywordPartial": 3
+      },
+      {
+        "url": "https://detail.1688.com/offer/653521527801.html",
+        "title": "KA镀黑色十字沉头自攻螺丝自攻丝平头自攻螺丝木螺丝钉小螺丝批发",
+        "priceText": "¥21.15",
+        "price": 21.15,
+        "unitText": null,
+        "moqText": null,
+        "company": "东莞市金斌螺丝有限公司",
+        "soldText": "8.3万+",
+        "snippet": "KA镀黑色十字沉头自攻螺丝自攻丝平头自攻螺丝木螺丝钉小螺丝批发 每200减20 ¥ 21 .15 新人价 全网8.3万+件 包邮 退货包运费 后天达 回头率 51% 东莞市金斌螺丝有限公司",
+        "specMatch": {
+          "matched": false,
+          "reason": "长度规格不符：要求 16，候选未标注长度"
+        },
+        "capturedAt": "2026-12-11T06:36:25.736Z",
+        "evidence": {
+          "kind": "dom",
+          "pageUrl": "https://s.1688.com/selloffer/offer_search.htm?keywords=%D7%D4%B9%A5%C2%DD%CB%BF%204*16%20%CA%AE%D7%D6%B3%C1%CD%B7%20%C4%BE%C2%DD%CB%BF",
+          "snippet": "KA镀黑色十字沉头自攻螺丝自攻丝平头自攻螺丝木螺丝钉小螺丝批发 每200减20 ¥ 21 .15 新人价 全网8.3万+件 包邮 退货包运费 后天达 回头率 51% 东莞市金斌螺丝有限公司",
+          "note": "来自页面可见商品卡片"
+        },
+        "matchHint": "匹配关键词 3/4（部分词元命中 3/4）",
+        "keywordMatched": 3,
+        "keywordPartial": 3
+      }
+    ],
+    "nearMisses": [],
+    "rawCount": 58,
+    "note": "未从 HTML 解析出候选（页面可能是 JS 壳或被重定向）；DOM 可见商品卡片 58 个；原始候选 58 个，按 limit=6 返回 6 个；搜索页是 JS 渲染，HTML 解析未命中，使用可见 DOM 文本；单位/MOQ 可能缺失，需在详情页确认",
+    "url": "https://s.1688.com/selloffer/offer_search.htm?keywords=%D7%D4%B9%A5%C2%DD%CB%BF%204*16%20%CA%AE%D7%D6%B3%C1%CD%B7%20%C4%BE%C2%DD%CB%BF",
+    "limit": 6,
+    "sameSpecOnly": false
+  }
+}
