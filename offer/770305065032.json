@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:770305065032",
+  "capturedAt": "2026-12-11T06:36:06.663Z",
+  "storedAt": "2026-12-11T06:36:06.666Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/770305065032.html",
+    "skuHint": "1.5寸 30mm 不锈钢",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/770305065032.html",
+    "title": "30mm迷你不锈钢合页 工艺品盒小合页1.5寸加厚门窗柜门折页铰链",
+    "company": "瑞安市鼎元五金厂",
+    "unit": "个",
+    "saleNum": "1300+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 1.85,
+        "priceText": "¥1.85",
+        "beginAmount": 1
+      },
+      {
+        "price": 1.95,
+        "priceText": "¥1.95",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "30*30*2mm有孔",
+          "30*30*2mm无孔焊接"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5281530873812",
+        "specId": "82543c07f3e720e4734b546901393313",
+        "props": "30*30*2mm有孔",
+        "priceText": "¥1.95",
+        "price": 1.95,
+        "priceOriginal": 1.95,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 3871,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5281530873813",
+        "specId": "d582ba14dc49d378f2fc6630ca5c8a96",
+        "props": "30*30*2mm无孔焊接",
+        "priceText": "¥1.85",
+        "price": 1.85,
+        "priceOriginal": 1.85,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 4916,
+        "saleCount": 0,
+        "selected": true
+      }
+    ],
+    "capturedAt": "2026-12-11T06:36:06.663Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 2 条、价格档位 2 条；DOM 价格文本「¥ 1 . 85 ~ ¥ 1 . 95」；DOM 供应商文本「瑞安市鼎元五金厂」",
+    "source": "window.context",
+    "specHint": "1.5寸 30mm 不锈钢"
+  }
+}
