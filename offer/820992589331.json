@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:820992589331",
+  "capturedAt": "2026-12-15T07:17:41.544Z",
+  "storedAt": "2026-12-15T07:17:41.547Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/820992589331.html",
+    "skuHint": "黑色 提手 工具箱",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/820992589331.html",
+    "title": "箱包拉手配件ABS塑料把手批发 工具箱拱形折叠提手仪器设备箱挽手",
+    "company": "佛山市瑞派特五金制品有限公司",
+    "unit": "个",
+    "saleNum": "2100+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 2.6,
+        "priceText": "¥2.60",
+        "beginAmount": 1
+      },
+      {
+        "price": 5.3,
+        "priceText": "¥5.30",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "3423-108",
+          "3423-125",
+          "3423-150",
+          "3435-130",
+          "3423-160"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5698303891560",
+        "specId": "7e514a9210f4c924f9b8576a581e9838",
+        "props": "3435-130",
+        "priceText": "¥5.30",
+        "price": 5.3,
+        "priceOriginal": 5.3,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 372,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5698303891559",
+        "specId": "d05889f7981c251bacf66fe16fd431ed",
+        "props": "3423-160",
+        "priceText": "¥3.90",
+        "price": 3.9,
+        "priceOriginal": 3.9,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 0,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5698303891558",
+        "specId": "67398f9f5e757fe1060764f984d87c94",
+        "props": "3423-150",
+        "priceText": "¥3.00",
+        "price": 3,
+        "priceOriginal": 3,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 536,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5698303891556",
+        "specId": "0b1c7f05a6c7752f449ec4123789baa0",
+        "props": "3423-108",
+        "priceText": "¥2.60",
+        "price": 2.6,
+        "priceOriginal": 2.6,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 471,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "5698303891557",
+        "specId": "ad87e64333cb66b3c55719197e98c2a0",
+        "props": "3423-125",
+        "priceText": "¥2.80",
+        "price": 2.8,
+        "priceOriginal": 2.8,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 82,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-15T07:17:41.544Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 5 条、价格档位 2 条；DOM 价格文本「¥ 1 . 60」；DOM 供应商文本「佛山市瑞派特五金制品有限公司」",
+    "source": "window.context",
+    "specHint": "黑色 提手 工具箱"
+  }
+}
