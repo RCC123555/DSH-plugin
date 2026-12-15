@@ -983,7 +983,7 @@ def write_bottom(ws, plan):
             text(ws, 'A%d' % row, '木件%d' % (index + 1))
             for col, key in (('B', 'length'), ('C', 'width'), ('D', 'thickness'), ('E', 'quantity'), ('F', 'density')):
                 set_value(ws, '%s%d' % (col, row), piece.get(key))
-            formula(ws, 'G%d' % row, '=B%d*C%d*D%d*E%d*F%d/1000000' % ((row,) * 6))
+            formula(ws, 'G%d' % row, '=B%d*C%d*D%d*E%d*F%d/1000000' % ((row,) * 5))
             numfmt(ws, 'G%d' % row, '0.000')
             merge(ws, 'H%d:I%d' % (row, row))
             text(ws, 'H%d' % row, piece.get('notes'))
