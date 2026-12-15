@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:681535904500",
+  "capturedAt": "2026-12-15T07:25:41.959Z",
+  "storedAt": "2026-12-15T07:25:41.963Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/681535904500.html",
+    "skuHint": "3*6 铁镀镍 半圆头 半空心铆钉",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/681535904500.html",
+    "title": "厂家定制拉杆箱配件半空心铁铆钉 3*6铁镀镍非标半圆头实心铆钉",
+    "company": "东莞市巨旺五金有限公司",
+    "unit": "个",
+    "saleNum": "0",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 0.03,
+        "priceText": "¥0.03",
+        "beginAmount": 1
+      }
+    ],
+    "props": [],
+    "offers": [],
+    "capturedAt": "2026-12-15T07:25:41.959Z",
+    "domNotes": "window.context 可读：SKU 属性 0 组、SKU 明细 0 条、价格档位 1 条；DOM 价格文本「¥ 0 . 03」；DOM 供应商文本「东莞市巨旺五金有限公司」；未找到同时满足「3*6 铁镀镍 半圆头 半空心铆钉」的螺纹/长度/头型/非套装 SKU（全部 SKU 均不匹配）",
+    "source": "window.context",
+    "specHint": "3*6 铁镀镍 半圆头 半空心铆钉"
+  }
+}
