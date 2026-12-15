@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:811777517016",
+  "capturedAt": "2026-12-15T07:17:53.001Z",
+  "storedAt": "2026-12-15T07:17:53.004Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/811777517016.html",
+    "skuHint": "507 铁镀铬 工具箱提手",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/811777517016.html",
+    "title": "AW安望 507铁镀铬 不锈钢拉手 铁皮柜箱 户外活动 工业工具箱提手",
+    "company": "上海展粤五金制品有限公司",
+    "unit": "件",
+    "saleNum": "0",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 2.8,
+        "priceText": "¥2.80",
+        "beginAmount": 1
+      },
+      {
+        "price": 4.8,
+        "priceText": "¥4.80",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "507-90不锈钢",
+          "507-90铁镀铬",
+          "507-100不锈钢",
+          "507-100铁镀铬",
+          "507-120不锈钢",
+          "507-120铁镀铬"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5507321225078",
+        "specId": "f430484fa8fc5868e9da96af074511cc",
+        "props": "507-120铁镀铬",
+        "priceText": "¥3.00",
+        "price": 3,
+        "priceOriginal": 3,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 99999,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5507321225073",
+        "specId": "4a8c21f0d7de1291a2e65d156df0856c",
+        "props": "507-90不锈钢",
+        "priceText": "¥4.20",
+        "price": 4.2,
+        "priceOriginal": 4.2,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 99999,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5507321225074",
+        "specId": "89a5cf359a4f8c06ce1d8de1c4cf1130",
+        "props": "507-90铁镀铬",
+        "priceText": "¥3.00",
+        "price": 3,
+        "priceOriginal": 3,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 99999,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5507321225077",
+        "specId": "7a43de6f6520aa305830b64d151ef455",
+        "props": "507-120不锈钢",
+        "priceText": "¥4.80",
+        "price": 4.8,
+        "priceOriginal": 4.8,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 99999,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5507321225075",
+        "specId": "9ef9a695670eca63c892be3d8ef3ff9d",
+        "props": "507-100不锈钢",
+        "priceText": "¥4.40",
+        "price": 4.4,
+        "priceOriginal": 4.4,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 99999,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5507321225076",
+        "specId": "1c93aa771aba16e5a8598c7f1e12269b",
+        "props": "507-100铁镀铬",
+        "priceText": "¥2.80",
+        "price": 2.8,
+        "priceOriginal": 2.8,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 99999,
+        "saleCount": 0,
+        "selected": true
+      }
+    ],
+    "capturedAt": "2026-12-15T07:17:53.001Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 6 条、价格档位 2 条；DOM 价格文本「¥ 2 . 80 ~ ¥ 4 . 80」；DOM 供应商文本「上海展粤五金制品有限公司」",
+    "source": "window.context",
+    "specHint": "507 铁镀铬 工具箱提手"
+  }
+}
