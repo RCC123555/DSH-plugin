@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:792885505274",
+  "capturedAt": "2026-12-15T07:18:46.509Z",
+  "storedAt": "2026-12-15T07:18:46.511Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/792885505274.html",
+    "skuHint": "长合页 200mm 工具箱 合页",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/792885505274.html",
+    "title": "201不锈钢长合页排铰链铁芯长条折页钢琴合页木箱消防柜合叶批发",
+    "company": "东莞市九爱五金科技有限公司",
+    "unit": "副",
+    "saleNum": "10万+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 2.8,
+        "priceText": "¥2.80",
+        "beginAmount": 1
+      },
+      {
+        "price": 9.2,
+        "priceText": "¥9.20",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "500mm*25mm*0.5厚【304】",
+          "1.8米* 1寸25mm*0.8厚",
+          "1.8米*1.2寸30mm*0.8厚",
+          "1.8米*1.5寸38mm*0.8厚",
+          "1.8米* 1寸25mm*1.0厚",
+          "1.8米*1.2寸30mm*1.0厚",
+          "1.8米*1.5寸38mm*1.0厚",
+          "1.8米* 1寸25mm*1.2厚",
+          "1.8米*1.2寸30mm*1.2厚",
+          "1.8米*1.5寸38mm*1.2厚"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5435634825053",
+        "specId": "68d1f69b415f7cb2248d6c35e20f8658",
+        "props": "1.8米* 1寸25mm*0.8厚",
+        "priceText": "¥5.20",
+        "price": 5.2,
+        "priceOriginal": 5.2,
+        "unit": "副",
+        "moqText": "≥1副",
+        "moq": 1,
+        "canBookCount": 94265,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5435634825059",
+        "specId": "ef55c91b15e306c91895082b78c16bff",
+        "props": "1.8米* 1寸25mm*1.2厚",
+        "priceText": "¥7.60",
+        "price": 7.6,
+        "priceOriginal": 7.6,
+        "unit": "副",
+        "moqText": "≥1副",
+        "moq": 1,
+        "canBookCount": 97796,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5435634825061",
+        "specId": "a2fe014fac228d7bfa02e91babdb8292",
+        "props": "1.8米*1.5寸38mm*1.2厚",
+        "priceText": "¥9.20",
+        "price": 9.2,
+        "priceOriginal": 9.2,
+        "unit": "副",
+        "moqText": "≥1副",
+        "moq": 1,
+        "canBookCount": 99793,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5435634825058",
+        "specId": "1b372e4b3225145e905be1130af6360d",
+        "props": "1.8米*1.5寸38mm*1.0厚",
+        "priceText": "¥8.00",
+        "price": 8,
+        "priceOriginal": 8,
+        "unit": "副",
+        "moqText": "≥1副",
+        "moq": 1,
+        "canBookCount": 99716,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5435634825060",
+        "specId": "19d95caa044fc61dd10212ff6c14dd5c",
+        "props": "1.8米*1.2寸30mm*1.2厚",
+        "priceText": "¥8.20",
+        "price": 8.2,
+        "priceOriginal": 8.2,
+        "unit": "副",
+        "moqText": "≥1副",
+        "moq": 1,
+        "canBookCount": 99177,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5435634825056",
+        "specId": "c471614e9349287b3aae2afe3a9723e1",
+        "props": "1.8米* 1寸25mm*1.0厚",
+        "priceText": "¥6.00",
+        "price": 6,
+        "priceOriginal": 6,
+        "unit": "副",
+        "moqText": "≥1副",
+        "moq": 1,
+        "canBookCount": 97974,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5435634825057",
+        "specId": "bdbfbb8a4cd2ba47e595179a2c891c6a",
+        "props": "1.8米*1.2寸30mm*1.0厚",
+        "priceText": "¥7.00",
+        "price": 7,
+        "priceOriginal": 7,
+        "unit": "副",
+        "moqText": "≥1副",
+        "moq": 1,
+        "canBookCount": 99785,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5435634825054",
+        "specId": "80baa37a5f68b31be658d6013bea2a5d",
+        "props": "1.8米*1.2寸30mm*0.8厚",
+        "priceText": "¥6.00",
+        "price": 6,
+        "priceOriginal": 6,
+        "unit": "副",
+        "moqText": "≥1副",
+        "moq": 1,
+        "canBookCount": 98821,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5581099254795",
+        "specId": "a345195d647c8402665c474f370337b9",
+        "props": "500mm*25mm*0.5厚【304】",
+        "priceText": "¥2.80",
+        "price": 2.8,
+        "priceOriginal": 2.8,
+        "unit": "副",
+        "moqText": "≥1副",
+        "moq": 1,
+        "canBookCount": 85907,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "5435634825055",
+        "specId": "ba2cb828ebcbf40a0706bdd44c03a074",
+        "props": "1.8米*1.5寸38mm*0.8厚",
+        "priceText": "¥7.00",
+        "price": 7,
+        "priceOriginal": 7,
+        "unit": "副",
+        "moqText": "≥1副",
+        "moq": 1,
+        "canBookCount": 99783,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-15T07:18:46.509Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 10 条、价格档位 2 条；DOM 价格文本「¥ 2 . 80 ~ ¥ 9 . 20」；DOM 供应商文本「东莞市九爱五金科技有限公司」",
+    "source": "window.context",
+    "specHint": "长合页 200mm 工具箱 合页"
+  }
+}
