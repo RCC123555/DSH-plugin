@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:734163378555",
+  "capturedAt": "2026-12-17T14:34:40.410Z",
+  "storedAt": "2026-12-17T14:34:40.412Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/734163378555.html",
+    "skuHint": "透明 亚克力 自粘 拉手",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/734163378555.html",
+    "title": "亚克力透明拉手有机玻璃水晶实心自粘贴把手免钉胶开孔无痕提手柄",
+    "company": "顺德区伦教播丽多销亚克力工艺品店",
+    "unit": "平方米",
+    "saleNum": "10+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 0.8,
+        "priceText": "¥0.80",
+        "beginAmount": 1
+      },
+      {
+        "price": 2.8,
+        "priceText": "¥2.80",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "小三角",
+          "小钻石",
+          "小圆钻",
+          "小鸟蛋",
+          "小圆球",
+          "大三角"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5075481828869",
+        "specId": "12d99d96395da2700580dbeedc3039d3",
+        "props": "小圆钻",
+        "priceText": "¥0.99",
+        "price": 0.99,
+        "priceOriginal": 0.99,
+        "unit": "平方米",
+        "moqText": "≥1平方米",
+        "moq": 1,
+        "canBookCount": 99983,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5075481828871",
+        "specId": "56e401bf8b402a4e8ee59cdc30b62688",
+        "props": "小圆球",
+        "priceText": "¥0.99",
+        "price": 0.99,
+        "priceOriginal": 0.99,
+        "unit": "平方米",
+        "moqText": "≥1平方米",
+        "moq": 1,
+        "canBookCount": 99983,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5075481828872",
+        "specId": "5fb9e060ac20bf69f07c49728f6b63a3",
+        "props": "大三角",
+        "priceText": "¥2.80",
+        "price": 2.8,
+        "priceOriginal": 2.8,
+        "unit": "平方米",
+        "moqText": "≥1平方米",
+        "moq": 1,
+        "canBookCount": 99998,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5075481828867",
+        "specId": "6c969b3b21934d506c4b1162d06f6a66",
+        "props": "小三角",
+        "priceText": "¥0.90",
+        "price": 0.9,
+        "priceOriginal": 0.9,
+        "unit": "平方米",
+        "moqText": "≥1平方米",
+        "moq": 1,
+        "canBookCount": 99983,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5075481828868",
+        "specId": "2bc20c3e5abcfc03e2556d87ad66c564",
+        "props": "小钻石",
+        "priceText": "¥0.90",
+        "price": 0.9,
+        "priceOriginal": 0.9,
+        "unit": "平方米",
+        "moqText": "≥1平方米",
+        "moq": 1,
+        "canBookCount": 99846,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5075481828870",
+        "specId": "42e7afd583b4a754e3f78fb961a3f729",
+        "props": "小鸟蛋",
+        "priceText": "¥0.80",
+        "price": 0.8,
+        "priceOriginal": 0.8,
+        "unit": "平方米",
+        "moqText": "≥1平方米",
+        "moq": 1,
+        "canBookCount": 99829,
+        "saleCount": 0,
+        "selected": true
+      }
+    ],
+    "capturedAt": "2026-12-17T14:34:40.410Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 6 条、价格档位 2 条；DOM 价格文本「¥ 0 . 80 ~ ¥ 2 . 80」；DOM 供应商文本「顺德区伦教播丽多销亚克力工艺品店」",
+    "source": "window.context",
+    "specHint": "透明 亚克力 自粘 拉手"
+  }
+}
