@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:909437421606",
+  "capturedAt": "2026-12-17T05:49:35.723Z",
+  "storedAt": "2026-12-17T05:49:35.741Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/909437421606.html",
+    "skuHint": "鸟食盒 不锈钢 塑料碗",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/909437421606.html",
+    "title": "宠物鸟笼用品鸟食盒 不锈钢挂钩塑料鸟进食槽 喂水器喂食器鸟食杯",
+    "company": "宁波市鄞州煜伟地暖设备厂",
+    "unit": "个",
+    "saleNum": "1600+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 1.8,
+        "priceText": "¥1.80",
+        "beginAmount": 1
+      },
+      {
+        "price": 2.4,
+        "priceText": "¥2.40",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "小号",
+          "中号",
+          "大号"
+        ]
+      },
+      {
+        "fid": 3216,
+        "prop": "颜色",
+        "values": [
+          "乳白色（带斑点）",
+          "深蓝色",
+          "黄色",
+          "玫红色"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5937119586722",
+        "specId": "5d17d78ba1d11da04fc85c9ead56f8c1",
+        "props": "中号 > 乳白色（带斑点）",
+        "priceText": "¥2.00",
+        "price": 2,
+        "priceOriginal": 2,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 1,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5937119586720",
+        "specId": "132d560f24ec1fbbc5eeea52546011ca",
+        "props": "小号 > 黄色",
+        "priceText": "¥1.80",
+        "price": 1.8,
+        "priceOriginal": 1.8,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 1,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "5937119586724",
+        "specId": "d1fdf7d6ad4fb292f16823de5bff550b",
+        "props": "中号 > 黄色",
+        "priceText": "¥2.00",
+        "price": 2,
+        "priceOriginal": 2,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 1,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5937119586719",
+        "specId": "64c7efc4504929bc4d05b8059b06d352",
+        "props": "小号 > 深蓝色",
+        "priceText": "¥1.80",
+        "price": 1.8,
+        "priceOriginal": 1.8,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 1,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5937119586721",
+        "specId": "93369f9f62418b79cfacfd1f6d2fa653",
+        "props": "小号 > 玫红色",
+        "priceText": "¥1.80",
+        "price": 1.8,
+        "priceOriginal": 1.8,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 1,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5937119586727",
+        "specId": "b01ad2482960a8562f0e7de2f50641ac",
+        "props": "大号 > 深蓝色",
+        "priceText": "¥2.40",
+        "price": 2.4,
+        "priceOriginal": 2.4,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 1,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5937119586725",
+        "specId": "c69274d148fd3e3431450747976e72c0",
+        "props": "中号 > 玫红色",
+        "priceText": "¥2.00",
+        "price": 2,
+        "priceOriginal": 2,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 0,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5937119586718",
+        "specId": "ff317ca41f3f739fbce097c2040f6521",
+        "props": "小号 > 乳白色（带斑点）",
+        "priceText": "¥1.80",
+        "price": 1.8,
+        "priceOriginal": 1.8,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 1,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5937119586726",
+        "specId": "41810b6c63f2056828cad54f0e87839c",
+        "props": "大号 > 乳白色（带斑点）",
+        "priceText": "¥2.40",
+        "price": 2.4,
+        "priceOriginal": 2.4,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 1,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5937119586723",
+        "specId": "1ab350b45854c47f2781f229a17cff23",
+        "props": "中号 > 深蓝色",
+        "priceText": "¥2.00",
+        "price": 2,
+        "priceOriginal": 2,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 1,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5937119586728",
+        "specId": "57bdb68a53f70c9a82bcee4dbc1383df",
+        "props": "大号 > 黄色",
+        "priceText": "¥2.40",
+        "price": 2.4,
+        "priceOriginal": 2.4,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 1,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5937119586729",
+        "specId": "8ecce1b55223fa319e921e326d5db236",
+        "props": "大号 > 玫红色",
+        "priceText": "¥2.40",
+        "price": 2.4,
+        "priceOriginal": 2.4,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 1,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-17T05:49:35.723Z",
+    "domNotes": "window.context 可读：SKU 属性 2 组、SKU 明细 12 条、价格档位 2 条；DOM 价格文本「¥ 1 . 80 ~ ¥ 2 . 40」；DOM 供应商文本「宁波市鄞州煜伟地暖设备厂」",
+    "source": "window.context",
+    "specHint": "鸟食盒 不锈钢 塑料碗"
+  }
+}
