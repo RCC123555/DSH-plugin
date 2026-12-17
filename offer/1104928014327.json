@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:1104928014327",
+  "capturedAt": "2026-12-17T05:49:54.204Z",
+  "storedAt": "2026-12-17T05:49:54.226Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/1104928014327.html",
+    "skuHint": "彩色串珠秋千 木制站杆 带铃铛",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/1104928014327.html",
+    "title": "鹦鹉玩具磨砂秋千虎皮玄凤牡丹鸟笼配件彩色串珠磨爪磨嘴站杆",
+    "company": "临沂饭小宠宠物用品有限公司",
+    "unit": "件",
+    "saleNum": "0",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 1.98,
+        "priceText": "¥1.98",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "M-01磨砂秋千【绿色】",
+          "M-01磨砂秋千【紫色】",
+          "M-01磨砂秋千【蓝色】",
+          "M-01磨砂秋千【粉红色】"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "6330365963880",
+        "specId": "dacb804f4f286f5ad47a17ca9de3e96e",
+        "props": "M-01磨砂秋千【紫色】",
+        "priceText": "¥1.98",
+        "price": 1.98,
+        "priceOriginal": 1.98,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 258854,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "6330365963882",
+        "specId": "f6858ed2218bd21164f75f38625d2d8e",
+        "props": "M-01磨砂秋千【粉红色】",
+        "priceText": "¥1.98",
+        "price": 1.98,
+        "priceOriginal": 1.98,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 258854,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6330365963879",
+        "specId": "26ac29142731cfff2732e99a3056ee5c",
+        "props": "M-01磨砂秋千【绿色】",
+        "priceText": "¥1.98",
+        "price": 1.98,
+        "priceOriginal": 1.98,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 258854,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6330365963881",
+        "specId": "cd4e4edc76291565df474bbfcbe9d9d4",
+        "props": "M-01磨砂秋千【蓝色】",
+        "priceText": "¥1.98",
+        "price": 1.98,
+        "priceOriginal": 1.98,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 258854,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-17T05:49:54.204Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 4 条、价格档位 1 条；DOM 价格文本「¥ 1 . 98」；DOM 供应商文本「临沂饭小宠宠物用品有限公司」",
+    "source": "window.context",
+    "specHint": "彩色串珠秋千 木制站杆 带铃铛"
+  }
+}
