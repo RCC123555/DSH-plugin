@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:718799637250",
+  "capturedAt": "2026-12-17T05:59:56.845Z",
+  "storedAt": "2026-12-17T05:59:56.847Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/718799637250.html",
+    "skuHint": "特大号 鸟笼托盘 底盘",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/718799637250.html",
+    "title": "厂家直供 电镀鸟笼托盘适用特大号尺寸 接粪盘加厚塑料盆子",
+    "company": "邢台旺度商贸有限公司",
+    "unit": "个",
+    "saleNum": "200+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 6.9,
+        "priceText": "¥6.90",
+        "beginAmount": 1
+      },
+      {
+        "price": 7.9,
+        "priceText": "¥7.90",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "小号（适合电镀普通款）",
+          "大号（适合加粗加大款）"
+        ]
+      },
+      {
+        "fid": 3216,
+        "prop": "颜色",
+        "values": [
+          "随机色"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5032835749194",
+        "specId": "6dbd9fd232a3ea513e5c82c81b30e878",
+        "props": "大号（适合加粗加大款） > 随机色",
+        "priceText": "¥7.90",
+        "price": 7.9,
+        "priceOriginal": 7.9,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 628,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5032835749195",
+        "specId": "32cda34d078321b3525151c833e9279e",
+        "props": "小号（适合电镀普通款） > 随机色",
+        "priceText": "¥6.90",
+        "price": 6.9,
+        "priceOriginal": 6.9,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 1924,
+        "saleCount": 0,
+        "selected": true
+      }
+    ],
+    "capturedAt": "2026-12-17T05:59:56.845Z",
+    "domNotes": "window.context 可读：SKU 属性 2 组、SKU 明细 2 条、价格档位 2 条；DOM 价格文本「¥ 6 . 90 ~ ¥ 7 . 90」；DOM 供应商文本「邢台旺度商贸有限公司」",
+    "source": "window.context",
+    "specHint": "特大号 鸟笼托盘 底盘"
+  }
+}
