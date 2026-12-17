@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:530492545997",
+  "capturedAt": "2026-12-17T14:34:26.129Z",
+  "storedAt": "2026-12-17T14:34:26.130Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/530492545997.html",
+    "skuHint": "玻璃双门锁 带钥匙",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/530492545997.html",
+    "title": "玻璃锁柜台锁推拉门移门趟门双门冰柜手机珠宝展示柜锁橱窗橱柜锁",
+    "company": "广州伟利固家俱有限公司",
+    "unit": "件",
+    "saleNum": "9300+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 6.5,
+        "priceText": "¥6.50",
+        "beginAmount": 1
+      },
+      {
+        "price": 6.2,
+        "priceText": "¥6.20",
+        "beginAmount": 1000
+      },
+      {
+        "price": 6,
+        "priceText": "¥6.00",
+        "beginAmount": 10000
+      }
+    ],
+    "props": [],
+    "offers": [],
+    "capturedAt": "2026-12-17T14:34:26.129Z",
+    "domNotes": "window.context 可读：SKU 属性 0 组、SKU 明细 0 条、价格档位 3 条；DOM 价格文本「¥ 6 . 50」；DOM 供应商文本「广州伟利固家俱有限公司」；未找到同时满足「玻璃双门锁 带钥匙」的螺纹/长度/头型/非套装 SKU（全部 SKU 均不匹配）",
+    "source": "window.context",
+    "specHint": "玻璃双门锁 带钥匙"
+  }
+}
