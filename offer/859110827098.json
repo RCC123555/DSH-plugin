@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:859110827098",
+  "capturedAt": "2026-12-17T14:35:59.522Z",
+  "storedAt": "2026-12-17T14:35:59.524Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/859110827098.html",
+    "skuHint": "4mm 超白 钢化玻璃",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/859110827098.html",
+    "title": "2mm 3.2mm 4mm超白低铁钢化耐高温压花光伏玻璃半透",
+    "company": "河北镜显科技有限公司",
+    "unit": "件",
+    "saleNum": "500+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 8,
+        "priceText": "¥8.00",
+        "beginAmount": 1
+      },
+      {
+        "price": 10,
+        "priceText": "¥10.00",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "TG 5-100",
+          "TG 5-300"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5674543137526",
+        "specId": "3688ee287ea497aaa023d91b3bb916b8",
+        "props": "TG 5-100",
+        "priceText": "¥8.00",
+        "price": 8,
+        "priceOriginal": 8,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 9614,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "5674543137527",
+        "specId": "1c97c2815661edb965cc0c3f63bead30",
+        "props": "TG 5-300",
+        "priceText": "¥10.00",
+        "price": 10,
+        "priceOriginal": 10,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 9524,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-17T14:35:59.522Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 2 条、价格档位 2 条；DOM 价格文本「¥ 7 . 00」；DOM 供应商文本「河北镜显科技有限公司」",
+    "source": "window.context",
+    "specHint": "4mm 超白 钢化玻璃"
+  }
+}
