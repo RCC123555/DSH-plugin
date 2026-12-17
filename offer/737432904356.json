@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:737432904356",
+  "capturedAt": "2026-12-17T08:24:33.631Z",
+  "storedAt": "2026-12-17T08:24:33.633Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/737432904356.html",
+    "skuHint": "22mm 黑色",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/737432904356.html",
+    "title": "22MM圆塞管塞圆形塞头课桌椅塑料堵头平面孔塞管不锈钢管内塞脚垫",
+    "company": "杭州顺力橡塑制品有限公司",
+    "unit": "件",
+    "saleNum": "10万+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 0.04,
+        "priceText": "¥0.04",
+        "beginAmount": 1
+      },
+      {
+        "price": 0.07,
+        "priceText": "¥0.07",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1236,
+        "prop": "规格型号",
+        "values": [
+          "22MM圆塞黑色空心*PE",
+          "22MM圆塞白色空心*PE",
+          "22MM圆塞黑色叶片*PE",
+          "22MM圆塞白色叶片*PE"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5741155147098",
+        "specId": "53ca81455c9e833fdcbfbe797a71f200",
+        "props": "22MM圆塞白色空心*PE",
+        "priceText": "¥0.06",
+        "price": 0.06,
+        "priceOriginal": 0.06,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 500000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5741155147099",
+        "specId": "39760508c3ab344b2f7b88183cf1f0d8",
+        "props": "22MM圆塞黑色叶片*PE",
+        "priceText": "¥0.05",
+        "price": 0.05,
+        "priceOriginal": 0.05,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 496050,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5741155147097",
+        "specId": "8d3b6ce62f5abb86ebb66ba80851c70e",
+        "props": "22MM圆塞黑色空心*PE",
+        "priceText": "¥0.04",
+        "price": 0.04,
+        "priceOriginal": 0.04,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 366089,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "5741155147100",
+        "specId": "ced550abf8a586770dfe3e91f9ef6f5b",
+        "props": "22MM圆塞白色叶片*PE",
+        "priceText": "¥0.07",
+        "price": 0.07,
+        "priceOriginal": 0.07,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 500000,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-17T08:24:33.631Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 4 条、价格档位 2 条；DOM 价格文本「¥ 0 . 04 ~ ¥ 0 . 07」；DOM 供应商文本「杭州顺力橡塑制品有限公司」",
+    "source": "window.context",
+    "specHint": "22mm 黑色"
+  }
+}
