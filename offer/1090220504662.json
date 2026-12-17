@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:1090220504662",
+  "capturedAt": "2026-12-17T05:51:50.718Z",
+  "storedAt": "2026-12-17T05:51:50.722Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/1090220504662.html",
+    "skuHint": "小鸟不锈钢带挂钩食碗 大号",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/1090220504662.html",
+    "title": "小鸟喂食碗不锈钢带挂钩防打翻多功能鸟笼喂水喂食盆和尚鹦鹉八哥",
+    "company": "义乌市苍裕日用品有限公司",
+    "unit": "个",
+    "saleNum": "20+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 1.27,
+        "priceText": "¥1.27",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "304不锈钢喂食盆"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "6308318766801",
+        "specId": "e9f2367084c5c6b28b01af373e352845",
+        "props": "304不锈钢喂食盆",
+        "priceText": "¥1.27",
+        "price": 1.27,
+        "priceOriginal": 1.27,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 99999,
+        "saleCount": 0,
+        "selected": true
+      }
+    ],
+    "capturedAt": "2026-12-17T05:51:50.718Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 1 条、价格档位 1 条；DOM 价格文本「¥ 1 . 27」；DOM 供应商文本「义乌市苍裕日用品有限公司」",
+    "source": "window.context",
+    "specHint": "小鸟不锈钢带挂钩食碗 大号"
+  }
+}
