@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:679421265671",
+  "capturedAt": "2026-12-17T16:53:42.008Z",
+  "storedAt": "2026-12-17T16:53:42.010Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/679421265671.html",
+    "skuHint": "4mm 透明 1.22×2.44m 整张",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/679421265671.html",
+    "title": "高透明亚克力板切割有机玻璃塑料板2 3 4 5 6 8 10 12 15 20mm厚",
+    "company": "佛山市星屿塑胶制品有限公司",
+    "unit": "片",
+    "saleNum": "1.4万+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 2,
+        "priceText": "¥2.00",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "1000"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5595937781228",
+        "specId": "0c33f1a859572257654d19596026df60",
+        "props": "1000",
+        "priceText": null,
+        "price": null,
+        "priceOriginal": null,
+        "unit": "片",
+        "moqText": "≥1片",
+        "moq": 1,
+        "canBookCount": 99799212,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-17T16:53:42.008Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 1 条、价格档位 1 条；DOM 价格文本「¥ 2 . 00」；DOM 供应商文本「佛山市星屿塑胶制品有限公司」；未找到同时满足「4mm 透明 1.22×2.44m 整张」的螺纹/长度/头型/非套装 SKU（全部 SKU 均不匹配）",
+    "source": "window.context",
+    "specHint": "4mm 透明 1.22×2.44m 整张"
+  }
+}
