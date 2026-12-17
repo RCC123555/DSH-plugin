@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:974546579352",
+  "capturedAt": "2026-12-17T05:51:11.275Z",
+  "storedAt": "2026-12-17T05:51:11.277Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/974546579352.html",
+    "skuHint": "鸟笼木制平台 鹦鹉站板 实木",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/974546579352.html",
+    "title": "鸟玩具 鹦鹉扇形站台 鸟笼用品 仓鼠跳台跳板休息平台 鸟笼配件",
+    "company": "临沂布梵星宠物用品有限公司",
+    "unit": "件",
+    "saleNum": "500+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 2.27,
+        "priceText": "¥2.27",
+        "beginAmount": 1
+      },
+      {
+        "price": 6.39,
+        "priceText": "¥6.39",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "PD扇形站板小号",
+          "PD扇形站板大号",
+          "【小号半圆】实木站板",
+          "【大号半圆】实木站板",
+          "15*8cm小号实木站板",
+          "19*10cm大号实木站板",
+          "三角实木站板",
+          "V33站台",
+          "12*12正方形实木站台"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "6095151315950",
+        "specId": "85c6b3078679fca0afb59d622871e37d",
+        "props": "PD扇形站板大号",
+        "priceText": "¥4.53",
+        "price": 4.53,
+        "priceOriginal": 4.53,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 5075,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6095151315957",
+        "specId": "ce4d9b036a3499753e98a3bb7722f00e",
+        "props": "12*12正方形实木站台",
+        "priceText": "¥2.27",
+        "price": 2.27,
+        "priceOriginal": 2.27,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 5097,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "6095151315952",
+        "specId": "52a00f5e80faf62d6e5d5d53c45a767c",
+        "props": "【大号半圆】实木站板",
+        "priceText": "¥2.99",
+        "price": 2.99,
+        "priceOriginal": 2.99,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 5250,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6095151315954",
+        "specId": "87e59f9dd0f5135b147355332d0ae3b9",
+        "props": "19*10cm大号实木站板",
+        "priceText": "¥2.78",
+        "price": 2.78,
+        "priceOriginal": 2.78,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 5110,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6095151315951",
+        "specId": "f6f74232405caffa990c41d3339ab85e",
+        "props": "【小号半圆】实木站板",
+        "priceText": "¥2.68",
+        "price": 2.68,
+        "priceOriginal": 2.68,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 5109,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6095151315949",
+        "specId": "10a1e521acfb9a0b6dff141a036e9b23",
+        "props": "PD扇形站板小号",
+        "priceText": "¥2.99",
+        "price": 2.99,
+        "priceOriginal": 2.99,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 5244,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6095151315956",
+        "specId": "bfafb09ca564ccce7fa864beb8a0c7ec",
+        "props": "V33站台",
+        "priceText": "¥4.53",
+        "price": 4.53,
+        "priceOriginal": 4.53,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 601,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6095151315955",
+        "specId": "bcd8081e30d05ac1c21a2fbf21f3ad5c",
+        "props": "三角实木站板",
+        "priceText": "¥6.39",
+        "price": 6.39,
+        "priceOriginal": 6.39,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 192,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6095151315953",
+        "specId": "260919e09b315da491552f50b2f04943",
+        "props": "15*8cm小号实木站板",
+        "priceText": "¥2.47",
+        "price": 2.47,
+        "priceOriginal": 2.47,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 5105,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-17T05:51:11.275Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 9 条、价格档位 2 条；DOM 价格文本「¥ 0 . 27」；DOM 供应商文本「临沂布梵星宠物用品有限公司」",
+    "source": "window.context",
+    "specHint": "鸟笼木制平台 鹦鹉站板 实木"
+  }
+}
