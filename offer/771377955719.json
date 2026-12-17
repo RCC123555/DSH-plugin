@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:771377955719",
+  "capturedAt": "2026-12-17T14:35:13.539Z",
+  "storedAt": "2026-12-17T14:35:13.541Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/771377955719.html",
+    "skuHint": "铝网 网片 通风",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/771377955719.html",
+    "title": "铝网菱形网铝板网过滤网养蜂网造型网阳台花架网垫板防鼠电极铝网",
+    "company": "佛山市乾亿金属筛网制造有限公司",
+    "unit": "件",
+    "saleNum": "0",
+    "beginNum": 2,
+    "tiers": [
+      {
+        "price": 3,
+        "priceText": "¥3.00",
+        "beginAmount": 2
+      },
+      {
+        "price": 750,
+        "priceText": "¥750.00",
+        "beginAmount": 2
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "0.5*0.5米（不包邮）",
+          "1*1米（不包邮）",
+          "1.2*1米（不包邮）",
+          "1.5*1米（不包邮）",
+          "0.3*0.3米（不包邮）",
+          "0.2*0.2米（不包邮）",
+          "0.1*0.1米（不包邮）",
+          "1*10米（不包邮）",
+          "1.2*10米（不包邮）",
+          "1.5*10米（不包邮）"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5453123450531",
+        "specId": "caf3ca802a5e42aeec9dd453497f9794",
+        "props": "0.1*0.1米（不包邮）",
+        "priceText": "¥3.00",
+        "price": 3,
+        "priceOriginal": 3,
+        "unit": "件",
+        "moqText": "≥2件",
+        "moq": 2,
+        "canBookCount": 10000,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "5453123450529",
+        "specId": "4b4a93ac3a72b09026f74bedc27f2a4a",
+        "props": "0.3*0.3米（不包邮）",
+        "priceText": "¥5.00",
+        "price": 5,
+        "priceOriginal": 5,
+        "unit": "件",
+        "moqText": "≥2件",
+        "moq": 2,
+        "canBookCount": 10000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5453123450526",
+        "specId": "392c726913d0b385d27a5984d21890fa",
+        "props": "1*1米（不包邮）",
+        "priceText": "¥50.00",
+        "price": 50,
+        "priceOriginal": 50,
+        "unit": "件",
+        "moqText": "≥2件",
+        "moq": 2,
+        "canBookCount": 10000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5453123450533",
+        "specId": "5c720f3c25f4e6552c3755aab6c62bc9",
+        "props": "1.2*10米（不包邮）",
+        "priceText": "¥600.00",
+        "price": 600,
+        "priceOriginal": 600,
+        "unit": "件",
+        "moqText": "≥2件",
+        "moq": 2,
+        "canBookCount": 10000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5453123450527",
+        "specId": "e91c65265cd617d06a6616401828d761",
+        "props": "1.2*1米（不包邮）",
+        "priceText": "¥60.00",
+        "price": 60,
+        "priceOriginal": 60,
+        "unit": "件",
+        "moqText": "≥2件",
+        "moq": 2,
+        "canBookCount": 10000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5453123450530",
+        "specId": "bbce81fe56a6160c895717378deeceef",
+        "props": "0.2*0.2米（不包邮）",
+        "priceText": "¥4.00",
+        "price": 4,
+        "priceOriginal": 4,
+        "unit": "件",
+        "moqText": "≥2件",
+        "moq": 2,
+        "canBookCount": 10000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5453123450532",
+        "specId": "b3c99360cdfc5e93ff75bf8cc7e109c5",
+        "props": "1*10米（不包邮）",
+        "priceText": "¥500.00",
+        "price": 500,
+        "priceOriginal": 500,
+        "unit": "件",
+        "moqText": "≥2件",
+        "moq": 2,
+        "canBookCount": 10000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5453123450528",
+        "specId": "f241bdfd2e9d1aadb0796f31bd2597e3",
+        "props": "1.5*1米（不包邮）",
+        "priceText": "¥75.00",
+        "price": 75,
+        "priceOriginal": 75,
+        "unit": "件",
+        "moqText": "≥2件",
+        "moq": 2,
+        "canBookCount": 10000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5453123450534",
+        "specId": "1e9543e3aa262d6316a2e2cffdcc8377",
+        "props": "1.5*10米（不包邮）",
+        "priceText": "¥750.00",
+        "price": 750,
+        "priceOriginal": 750,
+        "unit": "件",
+        "moqText": "≥2件",
+        "moq": 2,
+        "canBookCount": 10000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5453123450525",
+        "specId": "af5f2d4432bc5df814c6f0cea05661ed",
+        "props": "0.5*0.5米（不包邮）",
+        "priceText": "¥16.00",
+        "price": 16,
+        "priceOriginal": 16,
+        "unit": "件",
+        "moqText": "≥2件",
+        "moq": 2,
+        "canBookCount": 10000,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-17T14:35:13.539Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 10 条、价格档位 2 条；DOM 价格文本「¥ 3 . 00 ~ ¥ 750 . 00」；DOM 供应商文本「佛山市乾亿金属筛网制造有限公司」",
+    "source": "window.context",
+    "specHint": "铝网 网片 通风"
+  }
+}
