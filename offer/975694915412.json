@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:975694915412",
+  "capturedAt": "2026-12-17T05:49:06.785Z",
+  "storedAt": "2026-12-17T05:49:06.787Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/975694915412.html",
+    "skuHint": "木制平台 鹦鹉实木站台 鸟笼配件",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/975694915412.html",
+    "title": "鹦鹉实木站台跳台站杆异形鸟站架仓鼠小宠木质玩具鸟笼配件鸟用品",
+    "company": "义乌市啾咪宠物用品有限公司",
+    "unit": "个",
+    "saleNum": "300+",
+    "beginNum": 2,
+    "tiers": [
+      {
+        "price": 1.1,
+        "priceText": "¥1.10",
+        "beginAmount": 2
+      },
+      {
+        "price": 3.8,
+        "priceText": "¥3.80",
+        "beginAmount": 2
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "松木圆形小号站台【30g】",
+          "松木圆形特大号站台【65g】",
+          "猫头站台【35g】",
+          "梅花站台【35g】",
+          "披萨站台【40g】",
+          "奶酪站台【45g】",
+          "圣诞树站台【35g】",
+          "南瓜站台【36g】",
+          "树叶站台【35g】",
+          "松木圆环站台10cm【35g】",
+          "松木圆环站台15cm【50g】",
+          "铃铛月亮站台20cm【90g】",
+          "小鸟型站台20cm【70g】"
+        ]
+      },
+      {
+        "fid": 3216,
+        "prop": "颜色",
+        "values": [
+          "尺寸如图"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5930322572240",
+        "specId": "a0cf72d0fc068b68f049da30da6092a8",
+        "props": "猫头站台【35g】 > 尺寸如图",
+        "priceText": "¥2.50",
+        "price": 2.5,
+        "priceOriginal": 2.5,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 888885,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5930322572245",
+        "specId": "540600688ed5ff2a7778c6b10c68f80c",
+        "props": "南瓜站台【36g】 > 尺寸如图",
+        "priceText": "¥2.90",
+        "price": 2.9,
+        "priceOriginal": 2.9,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 888845,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5930322572238",
+        "specId": "a42562547717408223372fefcc7ad989",
+        "props": "松木圆形小号站台【30g】 > 尺寸如图",
+        "priceText": "¥1.10",
+        "price": 1.1,
+        "priceOriginal": 1.1,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 888854,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "6319410971294",
+        "specId": "ff18d7041324460b9b9945f55d67cc36",
+        "props": "圣诞树站台【35g】 > 尺寸如图",
+        "priceText": "¥2.90",
+        "price": 2.9,
+        "priceOriginal": 2.9,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 888756,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5930322572242",
+        "specId": "f630c53898705a4b2321388f8a611210",
+        "props": "披萨站台【40g】 > 尺寸如图",
+        "priceText": "¥2.90",
+        "price": 2.9,
+        "priceOriginal": 2.9,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 888818,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5930322572250",
+        "specId": "2dab5f82fc034472cb4c53f37f408a38",
+        "props": "小鸟型站台20cm【70g】 > 尺寸如图",
+        "priceText": "¥3.80",
+        "price": 3.8,
+        "priceOriginal": 3.8,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 888887,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5930322572246",
+        "specId": "28030cde1ef772812d2f6bfaaead8201",
+        "props": "树叶站台【35g】 > 尺寸如图",
+        "priceText": "¥2.90",
+        "price": 2.9,
+        "priceOriginal": 2.9,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 888783,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5930322572247",
+        "specId": "a80c48b62df171e0e885170f68e395af",
+        "props": "松木圆环站台10cm【35g】 > 尺寸如图",
+        "priceText": "¥2.80",
+        "price": 2.8,
+        "priceOriginal": 2.8,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 888885,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5930322572239",
+        "specId": "75c99340fe129150e2d5a06e9b7b0919",
+        "props": "松木圆形特大号站台【65g】 > 尺寸如图",
+        "priceText": "¥1.85",
+        "price": 1.85,
+        "priceOriginal": 1.85,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 888879,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5930322572241",
+        "specId": "080e9d61c534d895c32265547d551ec0",
+        "props": "梅花站台【35g】 > 尺寸如图",
+        "priceText": "¥2.50",
+        "price": 2.5,
+        "priceOriginal": 2.5,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 888885,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5930322572248",
+        "specId": "ab99d6c622c054d074ab5afb839f9ee4",
+        "props": "松木圆环站台15cm【50g】 > 尺寸如图",
+        "priceText": "¥3.80",
+        "price": 3.8,
+        "priceOriginal": 3.8,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 888883,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5930322572243",
+        "specId": "1aad7f937f27e77ce92ca6ad08751beb",
+        "props": "奶酪站台【45g】 > 尺寸如图",
+        "priceText": "¥2.90",
+        "price": 2.9,
+        "priceOriginal": 2.9,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 888794,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5930322572249",
+        "specId": "8ac556ea26cbe2faa2350656094f3d87",
+        "props": "铃铛月亮站台20cm【90g】 > 尺寸如图",
+        "priceText": "¥3.80",
+        "price": 3.8,
+        "priceOriginal": 3.8,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 888762,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-17T05:49:06.785Z",
+    "domNotes": "window.context 可读：SKU 属性 2 组、SKU 明细 13 条、价格档位 2 条；DOM 价格文本「¥ 1 . 10 ~ ¥ 3 . 80」；DOM 供应商文本「义乌市啾咪宠物用品有限公司」",
+    "source": "window.context",
+    "specHint": "木制平台 鹦鹉实木站台 鸟笼配件"
+  }
+}
