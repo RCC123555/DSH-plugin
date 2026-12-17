@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:1082397600526",
+  "capturedAt": "2026-12-17T14:35:02.514Z",
+  "storedAt": "2026-12-17T14:35:02.516Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/1082397600526.html",
+    "skuHint": "二折 折叠支撑杆 不锈钢",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/1082397600526.html",
+    "title": "曲手加厚二折折叠支撑拉杆柜门活动支撑杆家具配件折叠支撑杆",
+    "company": "佛山市南海区洲百通五金厂",
+    "unit": "套",
+    "saleNum": "40+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 0.6,
+        "priceText": "¥0.60",
+        "beginAmount": 1
+      },
+      {
+        "price": 0.9,
+        "priceText": "¥0.90",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "84mm彩锌",
+          "65mm镀铬",
+          "85mm哑光黑",
+          "85mm镀铬",
+          "85mm哑光黑加强筋",
+          "85mm镀铬加强筋"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "6134211697954",
+        "specId": "562633eef491e398dae8c006e1978916",
+        "props": "85mm镀铬",
+        "priceText": "¥0.85",
+        "price": 0.85,
+        "priceOriginal": 0.85,
+        "unit": "套",
+        "moqText": "≥1套",
+        "moq": 1,
+        "canBookCount": 1000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6134211697955",
+        "specId": "8ef807b8827582b8b838969be7e97382",
+        "props": "85mm哑光黑加强筋",
+        "priceText": "¥0.90",
+        "price": 0.9,
+        "priceOriginal": 0.9,
+        "unit": "套",
+        "moqText": "≥1套",
+        "moq": 1,
+        "canBookCount": 957,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6134211697951",
+        "specId": "e162c84d7dcbdbca1a6f6bd4cd21c865",
+        "props": "84mm彩锌",
+        "priceText": "¥0.72",
+        "price": 0.72,
+        "priceOriginal": 0.72,
+        "unit": "套",
+        "moqText": "≥1套",
+        "moq": 1,
+        "canBookCount": 1000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6134211697953",
+        "specId": "a256872b7616b54ced6ef9a281ad556b",
+        "props": "85mm哑光黑",
+        "priceText": "¥0.85",
+        "price": 0.85,
+        "priceOriginal": 0.85,
+        "unit": "套",
+        "moqText": "≥1套",
+        "moq": 1,
+        "canBookCount": 1000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6134211697952",
+        "specId": "fabba57e0522a28ca861170c280a085c",
+        "props": "65mm镀铬",
+        "priceText": "¥0.60",
+        "price": 0.6,
+        "priceOriginal": 0.6,
+        "unit": "套",
+        "moqText": "≥1套",
+        "moq": 1,
+        "canBookCount": 1000,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "6134211697956",
+        "specId": "c7aaff5bcdcd12c650702373579d5739",
+        "props": "85mm镀铬加强筋",
+        "priceText": "¥0.90",
+        "price": 0.9,
+        "priceOriginal": 0.9,
+        "unit": "套",
+        "moqText": "≥1套",
+        "moq": 1,
+        "canBookCount": 997,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-17T14:35:02.514Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 6 条、价格档位 2 条；DOM 价格文本「¥ 0 . 60 ~ ¥ 0 . 90」；DOM 供应商文本「佛山市南海区洲百通五金厂」",
+    "source": "window.context",
+    "specHint": "二折 折叠支撑杆 不锈钢"
+  }
+}
