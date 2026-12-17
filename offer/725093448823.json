@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:725093448823",
+  "capturedAt": "2026-12-17T08:23:41.837Z",
+  "storedAt": "2026-12-17T08:23:41.838Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/725093448823.html",
+    "skuHint": "3寸 M10 带刹车",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/725093448823.html",
+    "title": "静音丝杆万向轮1.6/2/3寸M10带刹车转向脚轮家具橡胶轮子螺丝滚轮",
+    "company": "中山承载之星五金制造有限公司",
+    "unit": "个",
+    "saleNum": "80+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 0.45,
+        "priceText": "¥0.45",
+        "beginAmount": 1
+      },
+      {
+        "price": 35,
+        "priceText": "¥35.00",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 3151,
+        "prop": "型号",
+        "values": [
+          "1.6寸丝杆万向（紫色单轴TPE轮）",
+          "2寸丝杆万向（紫色单轴TPE轮）",
+          "3寸丝杆万向（紫色单轴TPE轮）",
+          "1.6寸丝杆刹车（紫色单轴TPE轮）",
+          "2寸丝杆刹车（紫色单轴TPE轮）",
+          "3寸丝杆刹车（紫色单轴TPE轮）",
+          "4粒M10螺母＋配套安装扳手（4支脚轮拍1包）",
+          "配套安装扳手",
+          "套装销售（任意4支脚轮＋配件）（备注改价）"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5038427257339",
+        "specId": "1fde6ce86ec354766c2afaf63d8dc262",
+        "props": "1.6寸丝杆万向（紫色单轴TPE轮）",
+        "priceText": "¥4.90",
+        "price": 4.9,
+        "priceOriginal": 4.9,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 10000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5209949279335",
+        "specId": "40a590d2730a9219534a23ef6dfe21f7",
+        "props": "套装销售（任意4支脚轮＋配件）（备注改价）",
+        "priceText": "¥35.00",
+        "price": 35,
+        "priceOriginal": 35,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 1000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5209949279336",
+        "specId": "df79c78244430c48455ef4acc93816d0",
+        "props": "4粒M10螺母＋配套安装扳手（4支脚轮拍1包）",
+        "priceText": "¥0.90",
+        "price": 0.9,
+        "priceOriginal": 0.9,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 9998,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "5206187462793",
+        "specId": "5ac576721552ad1f4d14736b2c9648da",
+        "props": "配套安装扳手",
+        "priceText": "¥0.45",
+        "price": 0.45,
+        "priceOriginal": 0.45,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 5000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5038427257341",
+        "specId": "c91987b530bca682a0a4f1bf887fd55d",
+        "props": "3寸丝杆万向（紫色单轴TPE轮）",
+        "priceText": "¥6.70",
+        "price": 6.7,
+        "priceOriginal": 6.7,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 9990,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5038427257340",
+        "specId": "9b6a8bd7698e0a2b938c6b7f13e7fe2d",
+        "props": "2寸丝杆万向（紫色单轴TPE轮）",
+        "priceText": "¥5.60",
+        "price": 5.6,
+        "priceOriginal": 5.6,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 9984,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5038427257342",
+        "specId": "1f1d5bad661a0665853ee66335fa5987",
+        "props": "1.6寸丝杆刹车（紫色单轴TPE轮）",
+        "priceText": "¥6.30",
+        "price": 6.3,
+        "priceOriginal": 6.3,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 10000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5038427257344",
+        "specId": "32a3c6dbe92cb3cf5725bb80735bf9cd",
+        "props": "3寸丝杆刹车（紫色单轴TPE轮）",
+        "priceText": "¥8.20",
+        "price": 8.2,
+        "priceOriginal": 8.2,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 9857,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5038427257343",
+        "specId": "befac908878af5be6cc4de986fd22bd0",
+        "props": "2寸丝杆刹车（紫色单轴TPE轮）",
+        "priceText": "¥7.00",
+        "price": 7,
+        "priceOriginal": 7,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 9988,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-17T08:23:41.837Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 9 条、价格档位 2 条；DOM 价格文本「¥ 0 . 45 ~ ¥ 35 . 00」；DOM 供应商文本「中山承载之星五金制造有限公司」",
+    "source": "window.context",
+    "specHint": "3寸 M10 带刹车"
+  }
+}
