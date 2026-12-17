@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:622928008191",
+  "capturedAt": "2026-12-17T05:50:10.283Z",
+  "storedAt": "2026-12-17T05:50:10.284Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/622928008191.html",
+    "skuHint": "彩珠花椒木站棒秋千 带铃铛",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/622928008191.html",
+    "title": "中大型鹦鹉秋千 宠物鸡小鸡母鸡公鸡彩珠花椒木站棒秋千 磨爪解闷",
+    "company": "合肥翩翩贸易有限公司",
+    "unit": "件",
+    "saleNum": "8200+",
+    "beginNum": 2,
+    "tiers": [
+      {
+        "price": 6.8,
+        "priceText": "¥6.80",
+        "beginAmount": 2
+      },
+      {
+        "price": 6.5,
+        "priceText": "¥6.50",
+        "beginAmount": 100
+      }
+    ],
+    "props": [],
+    "offers": [],
+    "capturedAt": "2026-12-17T05:50:10.283Z",
+    "domNotes": "window.context 可读：SKU 属性 0 组、SKU 明细 0 条、价格档位 2 条；DOM 价格文本「¥ 6 . 80」；DOM 供应商文本「合肥翩翩贸易有限公司」；未找到同时满足「彩珠花椒木站棒秋千 带铃铛」的螺纹/长度/头型/非套装 SKU（全部 SKU 均不匹配）",
+    "source": "window.context",
+    "specHint": "彩珠花椒木站棒秋千 带铃铛"
+  }
+}
