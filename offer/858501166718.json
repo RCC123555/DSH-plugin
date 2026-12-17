@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:858501166718",
+  "capturedAt": "2026-12-17T05:49:13.873Z",
+  "storedAt": "2026-12-17T05:49:13.875Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/858501166718.html",
+    "skuHint": "木制平台 鹦鹉站台 鸟笼配件",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/858501166718.html",
+    "title": "鹦鹉站台休息平台鸟玩具虎皮玄凤站板木头跳台鸟笼配件小鸟用品",
+    "company": "临沂寻它记宠物用品有限公司",
+    "unit": "个",
+    "saleNum": "40+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 1.96,
+        "priceText": "¥1.96",
+        "beginAmount": 1
+      },
+      {
+        "price": 1.68,
+        "priceText": "¥1.68",
+        "beginAmount": 10
+      },
+      {
+        "price": 1.38,
+        "priceText": "¥1.38",
+        "beginAmount": 20
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "加厚多层板站台--【梅花】",
+          "加厚多层板站台--【八瓣梅】",
+          "加厚多层板站台--【八角】",
+          "加厚多层板站台--【团扇】",
+          "加厚多层板站台--【芭蕉扇】",
+          "加厚多层板站台--【掌扇】",
+          "加厚多层板站台--【冬瓜】"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5839208211960",
+        "specId": "953616da121bf3eea33f76c991716385",
+        "props": "加厚多层板站台--【八瓣梅】",
+        "priceText": "¥1.96",
+        "price": 1.96,
+        "priceOriginal": null,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 98967,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "5839208211959",
+        "specId": "f86b932c8a484237db19dbd98c295203",
+        "props": "加厚多层板站台--【梅花】",
+        "priceText": "¥1.96",
+        "price": 1.96,
+        "priceOriginal": null,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 98934,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5839208211963",
+        "specId": "e3662776f4b93a6c087d83dd9d51d83c",
+        "props": "加厚多层板站台--【芭蕉扇】",
+        "priceText": "¥1.96",
+        "price": 1.96,
+        "priceOriginal": null,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 98979,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5839208211962",
+        "specId": "ff96d9bf87c6aca127a2999541a58953",
+        "props": "加厚多层板站台--【团扇】",
+        "priceText": "¥1.96",
+        "price": 1.96,
+        "priceOriginal": null,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 98987,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5839208211965",
+        "specId": "2c4a98efdc2ba9041a7938542a3354c0",
+        "props": "加厚多层板站台--【冬瓜】",
+        "priceText": "¥1.96",
+        "price": 1.96,
+        "priceOriginal": null,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 98981,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5839208211961",
+        "specId": "00ffdbb10ecd8afe7db65caada755caa",
+        "props": "加厚多层板站台--【八角】",
+        "priceText": "¥1.96",
+        "price": 1.96,
+        "priceOriginal": null,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 98987,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5839208211964",
+        "specId": "c9a9f456ae574e074bef5cade747d613",
+        "props": "加厚多层板站台--【掌扇】",
+        "priceText": "¥1.96",
+        "price": 1.96,
+        "priceOriginal": null,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 98987,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-17T05:49:13.873Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 7 条、价格档位 3 条；DOM 价格文本「¥ 0 . 96」；DOM 供应商文本「临沂寻它记宠物用品有限公司」",
+    "source": "window.context",
+    "specHint": "木制平台 鹦鹉站台 鸟笼配件"
+  }
+}
