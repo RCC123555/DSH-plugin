@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:42731464881",
+  "capturedAt": "2026-12-17T14:29:59.576Z",
+  "storedAt": "2026-12-17T14:29:59.578Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/42731464881.html",
+    "skuHint": "2寸 万向 黑色 PP",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/42731464881.html",
+    "title": "黑色扁轮2寸万向PP脚轮晾杆家具轻型定向轮游乐设备尼龙脚轮笼子",
+    "company": "中山市小榄镇森速五金塑料制品厂",
+    "unit": "个",
+    "saleNum": "10万+",
+    "beginNum": 4,
+    "tiers": [
+      {
+        "price": 1.1,
+        "priceText": "¥1.10",
+        "beginAmount": 4
+      },
+      {
+        "price": 1.6,
+        "priceText": "¥1.60",
+        "beginAmount": 4
+      }
+    ],
+    "props": [
+      {
+        "fid": 1236,
+        "prop": "规格型号",
+        "values": [
+          "1.5寸黑PP丝杆M8*15万向",
+          "1.5寸黑PP丝杆M8*15带刹",
+          "1.5寸黑PP丝杆M10*15万向",
+          "1.5寸黑PP丝杆M10*15带刹",
+          "2寸黑PP丝杆M8*15万向",
+          "2寸黑PP丝杆M8*15带刹",
+          "2寸黑PP丝杆M10*15万向",
+          "2寸黑PP丝杆M10*15带刹"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5445903156020",
+        "specId": "c867fa68e884a02b47a3850b358279e8",
+        "props": "2寸黑PP丝杆M10*15带刹",
+        "priceText": "¥1.60",
+        "price": 1.6,
+        "priceOriginal": 1.6,
+        "unit": "个",
+        "moqText": "≥4个",
+        "moq": 4,
+        "canBookCount": 999999,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5445903156021",
+        "specId": "c97639fcb58c0db879ad7bd651d6f00d",
+        "props": "1.5寸黑PP丝杆M10*15万向",
+        "priceText": "¥1.10",
+        "price": 1.1,
+        "priceOriginal": 1.1,
+        "unit": "个",
+        "moqText": "≥4个",
+        "moq": 4,
+        "canBookCount": 999999,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5445903156022",
+        "specId": "3bca7042d2109af8d18c4868a58c3534",
+        "props": "1.5寸黑PP丝杆M8*15带刹",
+        "priceText": "¥1.50",
+        "price": 1.5,
+        "priceOriginal": 1.5,
+        "unit": "个",
+        "moqText": "≥4个",
+        "moq": 4,
+        "canBookCount": 998772,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5445903156018",
+        "specId": "d18e83aaf08eab4364dd49524e9d5321",
+        "props": "2寸黑PP丝杆M10*15万向",
+        "priceText": "¥1.40",
+        "price": 1.4,
+        "priceOriginal": 1.4,
+        "unit": "个",
+        "moqText": "≥4个",
+        "moq": 4,
+        "canBookCount": 999587,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "5445903156019",
+        "specId": "dc1dcb8f2ae4c390cbf5bcda79623748",
+        "props": "2寸黑PP丝杆M8*15带刹",
+        "priceText": "¥1.60",
+        "price": 1.6,
+        "priceOriginal": 1.6,
+        "unit": "个",
+        "moqText": "≥4个",
+        "moq": 4,
+        "canBookCount": 994515,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5445903156023",
+        "specId": "76ef74be425ac41729f4aac269167b4b",
+        "props": "1.5寸黑PP丝杆M8*15万向",
+        "priceText": "¥1.10",
+        "price": 1.1,
+        "priceOriginal": 1.1,
+        "unit": "个",
+        "moqText": "≥4个",
+        "moq": 4,
+        "canBookCount": 999749,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5445903156017",
+        "specId": "f94bf214f417696a92db8a32a3da5ae8",
+        "props": "1.5寸黑PP丝杆M10*15带刹",
+        "priceText": "¥1.50",
+        "price": 1.5,
+        "priceOriginal": 1.5,
+        "unit": "个",
+        "moqText": "≥4个",
+        "moq": 4,
+        "canBookCount": 999994,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5445903156016",
+        "specId": "cd1c41eb6fb67811e189fe06a28b6e67",
+        "props": "2寸黑PP丝杆M8*15万向",
+        "priceText": "¥1.40",
+        "price": 1.4,
+        "priceOriginal": 1.4,
+        "unit": "个",
+        "moqText": "≥4个",
+        "moq": 4,
+        "canBookCount": 998108,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-17T14:29:59.576Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 8 条、价格档位 2 条；DOM 价格文本「¥ 0 . 60」；DOM 供应商文本「中山市小榄镇森速五金塑料制品厂」",
+    "source": "window.context",
+    "specHint": "2寸 万向 黑色 PP"
+  }
+}
