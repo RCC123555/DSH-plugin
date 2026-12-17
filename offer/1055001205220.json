@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:1055001205220",
+  "capturedAt": "2026-12-17T14:35:10.938Z",
+  "storedAt": "2026-12-17T14:35:10.939Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/1055001205220.html",
+    "skuHint": "铝板网 小孔 网片",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/1055001205220.html",
+    "title": "除尘过滤菱形小孔铝板网隔音吸声冲压拉伸铝网喷塑黑色铝制窗纱",
+    "company": "安平县裕超丝网制品有限公司",
+    "unit": "平方米",
+    "saleNum": "2400+",
+    "beginNum": 10,
+    "tiers": [
+      {
+        "price": 1,
+        "priceText": "¥1.00",
+        "beginAmount": 10
+      },
+      {
+        "price": 12,
+        "priceText": "¥12.00",
+        "beginAmount": 10
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "2x3",
+          "3x6",
+          "4x8",
+          "6x12",
+          "10x20",
+          "15x30",
+          "特殊规格加工定做",
+          "290X325毫米",
+          "222X325毫米",
+          "302X83毫米",
+          "84X264毫米",
+          "87X273毫米"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "6095298853669",
+        "specId": "5ea6e03d1fce6bcb09c39ec4ea32f0f5",
+        "props": "3x6",
+        "priceText": "¥11.00",
+        "price": 11,
+        "priceOriginal": 11,
+        "unit": "平方米",
+        "moqText": "≥10平方米",
+        "moq": 10,
+        "canBookCount": 884878,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6095298853670",
+        "specId": "a65f68b7b7f19059b77f7b224cbbecae",
+        "props": "4x8",
+        "priceText": "¥10.00",
+        "price": 10,
+        "priceOriginal": 10,
+        "unit": "平方米",
+        "moqText": "≥10平方米",
+        "moq": 10,
+        "canBookCount": 8888,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6095298853675",
+        "specId": "1b9a9c1406f5353647ce2d9d70589ab0",
+        "props": "290X325毫米",
+        "priceText": "¥2.40",
+        "price": 2.4,
+        "priceOriginal": 2.4,
+        "unit": "平方米",
+        "moqText": "≥10平方米",
+        "moq": 10,
+        "canBookCount": 88888,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6095298853676",
+        "specId": "e8caa1953abca5f505a7aa44d25f2b4e",
+        "props": "222X325毫米",
+        "priceText": "¥2.40",
+        "price": 2.4,
+        "priceOriginal": 2.4,
+        "unit": "平方米",
+        "moqText": "≥10平方米",
+        "moq": 10,
+        "canBookCount": 8866488,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6138393436650",
+        "specId": "f746104587cd7658fe0a91ab31fecd0a",
+        "props": "87X273毫米",
+        "priceText": "¥1.50",
+        "price": 1.5,
+        "priceOriginal": 1.5,
+        "unit": "平方米",
+        "moqText": "≥10平方米",
+        "moq": 10,
+        "canBookCount": 7688,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6095298853671",
+        "specId": "bfe4d82fd4f8c868f0cfa32de9703fb0",
+        "props": "6x12",
+        "priceText": "¥10.00",
+        "price": 10,
+        "priceOriginal": 10,
+        "unit": "平方米",
+        "moqText": "≥10平方米",
+        "moq": 10,
+        "canBookCount": 8828,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6138393436649",
+        "specId": "6b594c3a21a35ae1a1cf8ef92f547877",
+        "props": "84X264毫米",
+        "priceText": "¥1.50",
+        "price": 1.5,
+        "priceOriginal": 1.5,
+        "unit": "平方米",
+        "moqText": "≥10平方米",
+        "moq": 10,
+        "canBookCount": 87688,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6095298853668",
+        "specId": "69e5bf9754d332073ad2e7de4c4561cb",
+        "props": "2x3",
+        "priceText": "¥12.00",
+        "price": 12,
+        "priceOriginal": 12,
+        "unit": "平方米",
+        "moqText": "≥10平方米",
+        "moq": 10,
+        "canBookCount": 88888,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6095298853672",
+        "specId": "e19ac3c2a3a3a18cd7491ebe634e83c7",
+        "props": "10x20",
+        "priceText": "¥10.00",
+        "price": 10,
+        "priceOriginal": 10,
+        "unit": "平方米",
+        "moqText": "≥10平方米",
+        "moq": 10,
+        "canBookCount": 8888,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6095298853673",
+        "specId": "2e70ed70e80fa7a94355c11af3e2600d",
+        "props": "15x30",
+        "priceText": "¥10.00",
+        "price": 10,
+        "priceOriginal": 10,
+        "unit": "平方米",
+        "moqText": "≥10平方米",
+        "moq": 10,
+        "canBookCount": 8888,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6095298853674",
+        "specId": "1636e1c1e723cdd609b0920b8026e3f2",
+        "props": "特殊规格加工定做",
+        "priceText": "¥10.00",
+        "price": 10,
+        "priceOriginal": 10,
+        "unit": "平方米",
+        "moqText": "≥10平方米",
+        "moq": 10,
+        "canBookCount": 8888,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6095298853677",
+        "specId": "fe6099d0d5c6d4460bc8f7b5b595a425",
+        "props": "302X83毫米",
+        "priceText": "¥1.00",
+        "price": 1,
+        "priceOriginal": 1,
+        "unit": "平方米",
+        "moqText": "≥10平方米",
+        "moq": 10,
+        "canBookCount": 16888,
+        "saleCount": 0,
+        "selected": true
+      }
+    ],
+    "capturedAt": "2026-12-17T14:35:10.938Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 12 条、价格档位 2 条；DOM 价格文本「¥ 1 . 00 ~ ¥ 12 . 00」；DOM 供应商文本「安平县裕超丝网制品有限公司」",
+    "source": "window.context",
+    "specHint": "铝板网 小孔 网片"
+  }
+}
