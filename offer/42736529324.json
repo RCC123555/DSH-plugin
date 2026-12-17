@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:42736529324",
+  "capturedAt": "2026-12-17T14:36:12.921Z",
+  "storedAt": "2026-12-17T14:36:12.923Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/42736529324.html",
+    "skuHint": "2寸 黑色 万向脚轮",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/42736529324.html",
+    "title": "1.5寸2寸中型聚氨酯双轴万向脚轮黑色滚轮平底置物架静音轮子机柜",
+    "company": "中山市小榄镇森速五金塑料制品厂",
+    "unit": "个",
+    "saleNum": "10万+",
+    "beginNum": 4,
+    "tiers": [
+      {
+        "price": 2,
+        "priceText": "¥2.00",
+        "beginAmount": 4
+      },
+      {
+        "price": 3.5,
+        "priceText": "¥3.50",
+        "beginAmount": 4
+      }
+    ],
+    "props": [
+      {
+        "fid": 1236,
+        "prop": "规格型号",
+        "values": [
+          "2寸万向轮",
+          "2寸定向轮",
+          "2寸刹车轮",
+          "1.5寸万向轮",
+          "1.5寸定向轮",
+          "1.5寸刹车轮",
+          "2寸丝杆10*25万向轮",
+          "2寸丝杆10*25刹车轮",
+          "1.5寸丝杆8*25万向轮",
+          "1.5寸丝杆8*25刹车轮"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5451984793866",
+        "specId": "f8df02ed5460958806aca05b85d83959",
+        "props": "2寸定向轮",
+        "priceText": "¥2.20",
+        "price": 2.2,
+        "priceOriginal": 2.2,
+        "unit": "个",
+        "moqText": "≥4个",
+        "moq": 4,
+        "canBookCount": 999871,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "5451984793869",
+        "specId": "4b6ccc35782b5bda5f6051acf6ffe975",
+        "props": "2寸万向轮",
+        "priceText": "¥2.40",
+        "price": 2.4,
+        "priceOriginal": 2.4,
+        "unit": "个",
+        "moqText": "≥4个",
+        "moq": 4,
+        "canBookCount": 999763,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5451984793870",
+        "specId": "da6e2058ca380286f9641e70898a7825",
+        "props": "2寸丝杆10*25刹车轮",
+        "priceText": "¥3.50",
+        "price": 3.5,
+        "priceOriginal": 3.5,
+        "unit": "个",
+        "moqText": "≥4个",
+        "moq": 4,
+        "canBookCount": 999997,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5451984793864",
+        "specId": "8601a89b3e4cb7f50ab2043a71296324",
+        "props": "1.5寸刹车轮",
+        "priceText": "¥3.00",
+        "price": 3,
+        "priceOriginal": 3,
+        "unit": "个",
+        "moqText": "≥4个",
+        "moq": 4,
+        "canBookCount": 999681,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5451984793865",
+        "specId": "120394c51cd9e67e8304d309b90f30ce",
+        "props": "1.5寸定向轮",
+        "priceText": "¥2.00",
+        "price": 2,
+        "priceOriginal": 2,
+        "unit": "个",
+        "moqText": "≥4个",
+        "moq": 4,
+        "canBookCount": 998807,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5451984793871",
+        "specId": "870f564e85e602f3f731a71b0cb29807",
+        "props": "1.5寸丝杆8*25刹车轮",
+        "priceText": "¥3.00",
+        "price": 3,
+        "priceOriginal": 3,
+        "unit": "个",
+        "moqText": "≥4个",
+        "moq": 4,
+        "canBookCount": 999989,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5451984793863",
+        "specId": "cac025602d9cadaf6eb35d1e2aff76a7",
+        "props": "1.5寸万向轮",
+        "priceText": "¥2.20",
+        "price": 2.2,
+        "priceOriginal": 2.2,
+        "unit": "个",
+        "moqText": "≥4个",
+        "moq": 4,
+        "canBookCount": 999599,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5451984793867",
+        "specId": "a5d2cc8ed7aae218dc1bfd64b14b6562",
+        "props": "2寸丝杆10*25万向轮",
+        "priceText": "¥2.50",
+        "price": 2.5,
+        "priceOriginal": 2.5,
+        "unit": "个",
+        "moqText": "≥4个",
+        "moq": 4,
+        "canBookCount": 999997,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5451984793868",
+        "specId": "40471f272599f808ec8ed42fabf15ba7",
+        "props": "2寸刹车轮",
+        "priceText": "¥3.40",
+        "price": 3.4,
+        "priceOriginal": 3.4,
+        "unit": "个",
+        "moqText": "≥4个",
+        "moq": 4,
+        "canBookCount": 999572,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5451984793872",
+        "specId": "bbd94bbbb2839bdf3cbbfbdeaf2b80cc",
+        "props": "1.5寸丝杆8*25万向轮",
+        "priceText": "¥2.30",
+        "price": 2.3,
+        "priceOriginal": 2.3,
+        "unit": "个",
+        "moqText": "≥4个",
+        "moq": 4,
+        "canBookCount": 999993,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-17T14:36:12.921Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 10 条、价格档位 2 条；DOM 价格文本「¥ 1 . 50」；DOM 供应商文本「中山市小榄镇森速五金塑料制品厂」",
+    "source": "window.context",
+    "specHint": "2寸 黑色 万向脚轮"
+  }
+}
