@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:733994078708",
+  "capturedAt": "2026-12-17T14:33:43.031Z",
+  "storedAt": "2026-12-17T14:33:43.034Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/733994078708.html",
+    "skuHint": "35mm 杯 阻尼 全盖",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/733994078708.html",
+    "title": "厂家直供加厚阻尼缓冲静音铰链橱柜门衣柜门液压合页门铰五金批发",
+    "company": "揭阳市雅固五金实业有限公司",
+    "unit": "个",
+    "saleNum": "4.1万+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 1.15,
+        "priceText": "¥1.15",
+        "beginAmount": 1
+      },
+      {
+        "price": 1.6,
+        "priceText": "¥1.60",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "升级款1.2mm（固定)中弯半盖",
+          "升级款1.2mm（固定)直弯全盖",
+          "升级款1.2mm（固定)大弯无盖",
+          "升级款1.5mm（固定)中弯半盖",
+          "升级款1.5mm（固定)直弯全盖",
+          "升级款1.5mm（固定)大弯无盖",
+          "升级款1.2mm（自卸)2千个起订",
+          "升级款1.5mm（自卸)2千个起订",
+          "升级款1.2mm（固定)散装"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5074825836656",
+        "specId": "1b5582a8903f63bbb5896d195af9cb9e",
+        "props": "升级款1.5mm（固定)直弯全盖",
+        "priceText": "¥1.50",
+        "price": 1.5,
+        "priceOriginal": 1.5,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 64513,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5074825836652",
+        "specId": "3abc8e4ac42b555b2316e93986fbfcb1",
+        "props": "升级款1.2mm（固定)中弯半盖",
+        "priceText": "¥1.30",
+        "price": 1.3,
+        "priceOriginal": 1.3,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 37998,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5074825836654",
+        "specId": "b150367f3ae85c9aa621a5fb4458bfa3",
+        "props": "升级款1.2mm（固定)大弯无盖",
+        "priceText": "¥1.30",
+        "price": 1.3,
+        "priceOriginal": 1.3,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 61299,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5074825836655",
+        "specId": "04576d86f810531aa292cbc7fe8b820c",
+        "props": "升级款1.5mm（固定)中弯半盖",
+        "priceText": "¥1.50",
+        "price": 1.5,
+        "priceOriginal": 1.5,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 77244,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5074825836657",
+        "specId": "4e2ba370e30ee8da2d25ef64c436957c",
+        "props": "升级款1.5mm（固定)大弯无盖",
+        "priceText": "¥1.50",
+        "price": 1.5,
+        "priceOriginal": 1.5,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 84038,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5074825836653",
+        "specId": "82347489b3e9514bdc3cca2b5fd8ffc1",
+        "props": "升级款1.2mm（固定)直弯全盖",
+        "priceText": "¥1.30",
+        "price": 1.3,
+        "priceOriginal": 1.3,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 59282,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "5074825836658",
+        "specId": "fbb316d62594c87f6df54495d377b690",
+        "props": "升级款1.2mm（自卸)2千个起订",
+        "priceText": "¥1.40",
+        "price": 1.4,
+        "priceOriginal": 1.4,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 83669,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5074825836660",
+        "specId": "ca1dd9e730f4bb8f3183d0bd34b9e843",
+        "props": "升级款1.2mm（固定)散装",
+        "priceText": "¥1.15",
+        "price": 1.15,
+        "priceOriginal": 1.15,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 48612,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5074825836659",
+        "specId": "b981a73f980c0f7a8dcd9ebd890e74fe",
+        "props": "升级款1.5mm（自卸)2千个起订",
+        "priceText": "¥1.60",
+        "price": 1.6,
+        "priceOriginal": 1.6,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 81082,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-17T14:33:43.031Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 9 条、价格档位 2 条；DOM 价格文本「¥ 1 . 15 ~ ¥ 1 . 60」；DOM 供应商文本「揭阳市雅固五金实业有限公司」",
+    "source": "window.context",
+    "specHint": "35mm 杯 阻尼 全盖"
+  }
+}
