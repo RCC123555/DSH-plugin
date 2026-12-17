@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:811257819502",
+  "capturedAt": "2026-12-17T05:51:01.517Z",
+  "storedAt": "2026-12-17T05:51:01.520Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/811257819502.html",
+    "skuHint": "鸟笼木制平台 鹦鹉站板 实木",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/811257819502.html",
+    "title": "宠漫奇鹦鹉玩具虎皮玄凤站台千层纸板磨嘴发泄啃咬站板鸟笼配件",
+    "company": "漳州宠漫奇宠物用品有限公司",
+    "unit": "个",
+    "saleNum": "3400+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 3.22,
+        "priceText": "¥3.22",
+        "beginAmount": 1
+      },
+      {
+        "price": 5.98,
+        "priceText": "¥5.98",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "小号【长12.2*宽9*高4cm】",
+          "中号【长18.8*宽12.7*高4cm】",
+          "大号【长31.4*宽20.5*高4cm】"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5675300887681",
+        "specId": "41cd841ccfc738b77961af04ce18e416",
+        "props": "中号【长18.8*宽12.7*高4cm】",
+        "priceText": "¥4.56",
+        "price": 4.56,
+        "priceOriginal": 4.56,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 4044,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5675300887680",
+        "specId": "8262555ee0205d52506a88663f609c2c",
+        "props": "小号【长12.2*宽9*高4cm】",
+        "priceText": "¥3.22",
+        "price": 3.22,
+        "priceOriginal": 3.22,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 1657,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "5675300887682",
+        "specId": "656560b220fa15cc06ee34de43c9f7c8",
+        "props": "大号【长31.4*宽20.5*高4cm】",
+        "priceText": "¥5.98",
+        "price": 5.98,
+        "priceOriginal": 5.98,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 4161,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-17T05:51:01.517Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 3 条、价格档位 2 条；DOM 价格文本「¥ 3 . 22 ~ ¥ 5 . 98」；DOM 供应商文本「漳州宠漫奇宠物用品有限公司」",
+    "source": "window.context",
+    "specHint": "鸟笼木制平台 鹦鹉站板 实木"
+  }
+}
