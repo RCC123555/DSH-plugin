@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:677171280973",
+  "capturedAt": "2026-12-17T05:50:03.566Z",
+  "storedAt": "2026-12-17T05:50:03.569Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/677171280973.html",
+    "skuHint": "彩珠秋千 鸟笼装饰",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/677171280973.html",
+    "title": "鹦鹉彩珠秋千吊环虎皮杜丹玄凤啃咬攀爬玩具鸟笼装饰鹦鹉秋千用品",
+    "company": "蚌埠九辰宠物用品有限公司",
+    "unit": "个",
+    "saleNum": "100+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 5.2,
+        "priceText": "¥5.20",
+        "beginAmount": 1
+      },
+      {
+        "price": 5.4,
+        "priceText": "¥5.40",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "彩珠秋千小号",
+          "彩珠秋千大号"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "4867436677338",
+        "specId": "7bac31edad7a3d1404448f8f13f84bb8",
+        "props": "彩珠秋千小号",
+        "priceText": "¥5.20",
+        "price": 5.2,
+        "priceOriginal": 5.2,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 596,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "4867436677339",
+        "specId": "7327895f4b8f7c3a9f0736f321ef996d",
+        "props": "彩珠秋千大号",
+        "priceText": "¥5.40",
+        "price": 5.4,
+        "priceOriginal": 5.4,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 489,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-17T05:50:03.566Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 2 条、价格档位 2 条；DOM 价格文本「¥ 3 . 20」；DOM 供应商文本「蚌埠九辰宠物用品有限公司」",
+    "source": "window.context",
+    "specHint": "彩珠秋千 鸟笼装饰"
+  }
+}
