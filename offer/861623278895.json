@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:861623278895",
+  "capturedAt": "2026-12-17T05:48:58.418Z",
+  "storedAt": "2026-12-17T05:48:58.420Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/861623278895.html",
+    "skuHint": "木制平台 鸟笼 鹦鹉实木站台",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/861623278895.html",
+    "title": "鹦鹉跳台实木站台牡丹玄凤虎皮站板小宠休息栖息平台用品鹦鹉站杆",
+    "company": "蚌埠九辰宠物用品有限公司",
+    "unit": "个",
+    "saleNum": "2300+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 2.5,
+        "priceText": "¥2.50",
+        "beginAmount": 1
+      },
+      {
+        "price": 2.35,
+        "priceText": "¥2.35",
+        "beginAmount": 50
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "爱心跳台",
+          "花朵跳台",
+          "米奇跳台",
+          "维尼跳台",
+          "圆形跳台",
+          "月饼跳台"
+        ]
+      },
+      {
+        "fid": 3216,
+        "prop": "颜色",
+        "values": [
+          "实木款"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "6003853373758",
+        "specId": "d2ae01eab6c0757090e1f0ee00ce2eb6",
+        "props": "爱心跳台 > 实木款",
+        "priceText": "¥2.50",
+        "price": 2.5,
+        "priceOriginal": null,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 1932,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "6003853373757",
+        "specId": "419037c7c915487027993c1da417c7e4",
+        "props": "维尼跳台 > 实木款",
+        "priceText": "¥2.50",
+        "price": 2.5,
+        "priceOriginal": null,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 1865,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6003853373759",
+        "specId": "915600b6cf46a13e4aeca9d7261da409",
+        "props": "花朵跳台 > 实木款",
+        "priceText": "¥2.50",
+        "price": 2.5,
+        "priceOriginal": null,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 1065,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6003853373755",
+        "specId": "a3a8ada6037ce76032968a1b467c664a",
+        "props": "圆形跳台 > 实木款",
+        "priceText": "¥2.50",
+        "price": 2.5,
+        "priceOriginal": null,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 1589,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6003853373756",
+        "specId": "5fbfaa0b9bc03c70a6e9bdca6f4fac3b",
+        "props": "月饼跳台 > 实木款",
+        "priceText": "¥2.50",
+        "price": 2.5,
+        "priceOriginal": null,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 1647,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6003853373754",
+        "specId": "4cb17c3e5c87bf766687233accb8eb76",
+        "props": "米奇跳台 > 实木款",
+        "priceText": "¥2.50",
+        "price": 2.5,
+        "priceOriginal": null,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 1542,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-17T05:48:58.418Z",
+    "domNotes": "window.context 可读：SKU 属性 2 组、SKU 明细 6 条、价格档位 2 条；DOM 价格文本「¥ 0 . 50」；DOM 供应商文本「蚌埠九辰宠物用品有限公司」",
+    "source": "window.context",
+    "specHint": "木制平台 鸟笼 鹦鹉实木站台"
+  }
+}
