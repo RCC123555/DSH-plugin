@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:946823024454",
+  "capturedAt": "2026-12-17T05:58:03.765Z",
+  "storedAt": "2026-12-17T05:58:03.767Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/946823024454.html",
+    "skuHint": "鸟笼塑料食盒 个",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/946823024454.html",
+    "title": "牡丹虎皮鹦鹉食盒鸟笼外挂配件杯食槽食杯透明喂鸟器喂食器鸟用品",
+    "company": "惠州市首宠宠物用品有限公司",
+    "unit": "个",
+    "saleNum": "1.2万+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 0.9,
+        "priceText": "¥0.90",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "PP高透外挂鸟食盒"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5853022141905",
+        "specId": "529f86f469d2ddceca30c3eacba7c1da",
+        "props": "PP高透外挂鸟食盒",
+        "priceText": null,
+        "price": null,
+        "priceOriginal": null,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 3150,
+        "saleCount": 0,
+        "selected": true
+      }
+    ],
+    "capturedAt": "2026-12-17T05:58:03.765Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 1 条、价格档位 1 条；DOM 价格文本「¥ 0 . 90」；DOM 供应商文本「惠州市首宠宠物用品有限公司」",
+    "source": "window.context",
+    "specHint": "鸟笼塑料食盒 个"
+  }
+}
