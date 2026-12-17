@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:630340157837",
+  "capturedAt": "2026-12-17T14:35:23.383Z",
+  "storedAt": "2026-12-17T14:35:23.385Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/630340157837.html",
+    "skuHint": "三合一连接件 加厚",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/630340157837.html",
+    "title": "加厚三合一连接件螺丝偏心轮螺母木榫家具连接件定位铁杆合金膨胀",
+    "company": "深圳市宏达家具五金配件有限公司",
+    "unit": "个",
+    "saleNum": "0",
+    "beginNum": 5000,
+    "tiers": [
+      {
+        "price": 0.09,
+        "priceText": "¥0.09",
+        "beginAmount": 1000
+      },
+      {
+        "price": 0.08,
+        "priceText": "¥0.08",
+        "beginAmount": 80000
+      }
+    ],
+    "props": [],
+    "offers": [],
+    "capturedAt": "2026-12-17T14:35:23.383Z",
+    "domNotes": "window.context 可读：SKU 属性 0 组、SKU 明细 0 条、价格档位 2 条；DOM 价格文本「¥ 0 . 07」；DOM 供应商文本「深圳市宏达家具五金配件有限公司」；未找到同时满足「三合一连接件 加厚」的螺纹/长度/头型/非套装 SKU（全部 SKU 均不匹配）",
+    "source": "window.context",
+    "specHint": "三合一连接件 加厚"
+  }
+}
