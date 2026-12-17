@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:1076699222671",
+  "capturedAt": "2026-12-17T05:51:59.501Z",
+  "storedAt": "2026-12-17T05:51:59.504Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/1076699222671.html",
+    "skuHint": "304不锈钢鹦鹉喂食器 带夹子 鸟笼碗",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/1076699222671.html",
+    "title": "304不锈钢鹦鹉喂食器食槽水槽碗防撒防叼带夹子鸟笼配件鸟笼挂钩",
+    "company": "潮州市荣灵科技有限公司",
+    "unit": "个",
+    "saleNum": "5600+",
+    "beginNum": 2,
+    "tiers": [
+      {
+        "price": 1.45,
+        "priceText": "¥1.45",
+        "beginAmount": 2
+      },
+      {
+        "price": 1.6,
+        "priceText": "¥1.60",
+        "beginAmount": 2
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "鸟类食槽",
+          "鸟类食槽（激光款）"
+        ]
+      },
+      {
+        "fid": 3216,
+        "prop": "颜色",
+        "values": [
+          "圆形带挂钩"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "6293495862205",
+        "specId": "5726c89053488ad4b99e57bb39115fcd",
+        "props": "鸟类食槽 > 圆形带挂钩",
+        "priceText": "¥1.45",
+        "price": 1.45,
+        "priceOriginal": 1.45,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 3370,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "6304975362960",
+        "specId": "e47d4611a2700ef7e09766c8f9ac5eb1",
+        "props": "鸟类食槽（激光款） > 圆形带挂钩",
+        "priceText": "¥1.60",
+        "price": 1.6,
+        "priceOriginal": 1.6,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 8535,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-17T05:51:59.501Z",
+    "domNotes": "window.context 可读：SKU 属性 2 组、SKU 明细 2 条、价格档位 2 条；DOM 价格文本「¥ 0 . 95」；DOM 供应商文本「潮州市荣灵科技有限公司」",
+    "source": "window.context",
+    "specHint": "304不锈钢鹦鹉喂食器 带夹子 鸟笼碗"
+  }
+}
