@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "kind": "search",
+  "key": "search:keyword:柜门折叠支撑杆顶盖支撑杆金属",
+  "capturedAt": "2026-12-17T14:27:43.388Z",
+  "storedAt": "2026-12-17T14:27:43.389Z",
+  "source": {
+    "method": "keyword",
+    "keyword": "柜门 折叠支撑杆 顶盖 支撑杆 金属",
+    "imagePath": null,
+    "limit": 4,
+    "sameSpecOnly": false,
+    "backend": "git"
+  },
+  "payload": {
+    "method": "keyword",
+    "keyword": "柜门 折叠支撑杆 顶盖 支撑杆 金属",
+    "imagePath": null,
+    "searchedAt": "2026-12-17T14:27:43.388Z",
+    "candidates": [
+      {
+        "url": "https://detail.1688.com/offer/1082397600526.html",
+        "title": "曲手加厚二折折叠支撑拉杆柜门活动支撑杆家具配件折叠支撑杆",
+        "priceText": "¥0.9",
+        "price": 0.9,
+        "unitText": null,
+        "moqText": null,
+        "company": "佛山市南海区洲百通五金厂",
+        "soldText": null,
+        "snippet": "曲手加厚二折折叠支撑拉杆柜门活动支撑杆家具配件折叠支撑杆 每200减20 ¥ 0 .9 运费5.3元 40+件 退货包运费 先采后付 官方物流 回头率 39% 佛山市南海区洲百通五金厂",
+        "specMatch": {
+          "matched": true,
+          "reason": ""
+        },
+        "specMatched": true,
+        "capturedAt": "2026-12-17T14:27:43.387Z",
+        "evidence": {
+          "kind": "dom",
+          "pageUrl": "https://s.1688.com/selloffer/offer_search.htm?keywords=%B9%F1%C3%C5%20%D5%DB%B5%FE%D6%A7%B3%C5%B8%CB%20%B6%A5%B8%C7%20%D6%A7%B3%C5%B8%CB%20%BD%F0%CA%F4",
+          "snippet": "曲手加厚二折折叠支撑拉杆柜门活动支撑杆家具配件折叠支撑杆 每200减20 ¥ 0 .9 运费5.3元 40+件 退货包运费 先采后付 官方物流 回头率 39% 佛山市南海区洲百通五金厂",
+          "note": "来自页面可见商品卡片"
+        },
+        "matchHint": "匹配关键词 3/5（部分词元命中 3/5）",
+        "keywordMatched": 3,
+        "keywordPartial": 3
+      },
+      {
+        "url": "https://detail.1688.com/offer/627824175022.html",
+        "title": "富量加厚不锈钢二折拉杆上翻门折叠支撑杆展示架拉杆五金批发收纳",
+        "priceText": "¥0.6",
+        "price": 0.6,
+        "unitText": null,
+        "moqText": null,
+        "company": "揭阳市榕城区富量五金制品厂",
+        "soldText": null,
+        "snippet": "富量加厚不锈钢二折拉杆上翻门折叠支撑杆展示架拉杆五金批发收纳 下单返拿样费 ｜ 柜门 ｜ 商机组货：多功能家具五金配件 ¥ 0 .6 新人价 3.7万+件 退货包运费 后天达 先采后付 回头率 49% 揭阳市榕城区富量五金制品厂",
+        "specMatch": {
+          "matched": true,
+          "reason": ""
+        },
+        "specMatched": true,
+        "capturedAt": "2026-12-17T14:27:43.387Z",
+        "evidence": {
+          "kind": "dom",
+          "pageUrl": "https://s.1688.com/selloffer/offer_search.htm?keywords=%B9%F1%C3%C5%20%D5%DB%B5%FE%D6%A7%B3%C5%B8%CB%20%B6%A5%B8%C7%20%D6%A7%B3%C5%B8%CB%20%BD%F0%CA%F4",
+          "snippet": "富量加厚不锈钢二折拉杆上翻门折叠支撑杆展示架拉杆五金批发收纳 下单返拿样费 ｜ 柜门 ｜ 商机组货：多功能家具五金配件 ¥ 0 .6 新人价 3.7万+件 退货包运费 后天达 先采后付 回头率 49% 揭阳市榕城区富量五金制品厂",
+          "note": "来自页面可见商品卡片"
+        },
+        "matchHint": "匹配关键词 3/5（部分词元命中 3/5）",
+        "keywordMatched": 3,
+        "keywordPartial": 3
+      },
+      {
+        "url": "https://detail.1688.com/offer/778979731767.html",
+        "title": "加厚不锈钢二折拉杆柜门上下翻门折叠支撑杆活动展示架连接件支架",
+        "priceText": "¥1.8",
+        "price": 1.8,
+        "unitText": null,
+        "moqText": null,
+        "company": "广州宏盛五金制品有限公司",
+        "soldText": "2.0万+",
+        "snippet": "加厚不锈钢二折拉杆柜门上下翻门折叠支撑杆活动展示架连接件支架 下单返拿样费 ｜ 柜门 ¥ 1 .8 运费3元 全网2.0万+件 退货包运费 后天达 先采后付 回头率 52% 广州宏盛五金制品有限公司",
+        "specMatch": {
+          "matched": true,
+          "reason": ""
+        },
+        "specMatched": true,
+        "capturedAt": "2026-12-17T14:27:43.387Z",
+        "evidence": {
+          "kind": "dom",
+          "pageUrl": "https://s.1688.com/selloffer/offer_search.htm?keywords=%B9%F1%C3%C5%20%D5%DB%B5%FE%D6%A7%B3%C5%B8%CB%20%B6%A5%B8%C7%20%D6%A7%B3%C5%B8%CB%20%BD%F0%CA%F4",
+          "snippet": "加厚不锈钢二折拉杆柜门上下翻门折叠支撑杆活动展示架连接件支架 下单返拿样费 ｜ 柜门 ¥ 1 .8 运费3元 全网2.0万+件 退货包运费 后天达 先采后付 回头率 52% 广州宏盛五金制品有限公司",
+          "note": "来自页面可见商品卡片"
+        },
+        "matchHint": "匹配关键词 3/5（部分词元命中 3/5）",
+        "keywordMatched": 3,
+        "keywordPartial": 3
+      },
+      {
+        "url": "https://detail.1688.com/offer/1102409137430.html",
+        "title": "每200减20",
+        "priceText": "¥0.94",
+        "price": 0.94,
+        "unitText": null,
+        "moqText": null,
+        "company": "广州卡斯睿五金科技有限公司",
+        "soldText": null,
+        "snippet": "不锈钢二折拉杆柜门折叠支撑杆伸缩支撑架拉杆床头折叠收纳五金件 每200减20 ｜ 材质上新 不锈钢材质坚固 ¥ 0 .94 限时价 200+件 包邮 退货包运费 后天达 回头率 46% 广州卡斯睿五金科技有限公司",
+        "specMatch": {
+          "matched": true,
+          "reason": ""
+        },
+        "specMatched": true,
+        "capturedAt": "2026-12-17T14:27:43.388Z",
+        "evidence": {
+          "kind": "dom",
+          "pageUrl": "https://s.1688.com/selloffer/offer_search.htm?keywords=%B9%F1%C3%C5%20%D5%DB%B5%FE%D6%A7%B3%C5%B8%CB%20%B6%A5%B8%C7%20%D6%A7%B3%C5%B8%CB%20%BD%F0%CA%F4",
+          "snippet": "不锈钢二折拉杆柜门折叠支撑杆伸缩支撑架拉杆床头折叠收纳五金件 每200减20 ｜ 材质上新 不锈钢材质坚固 ¥ 0 .94 限时价 200+件 包邮 退货包运费 后天达 回头率 46% 广州卡斯睿五金科技有限公司",
+          "note": "来自页面可见商品卡片"
+        },
+        "matchHint": "匹配关键词 3/5（部分词元命中 3/5）",
+        "keywordMatched": 3,
+        "keywordPartial": 3
+      }
+    ],
+    "nearMisses": [],
+    "rawCount": 45,
+    "note": "未从 HTML 解析出候选（页面可能是 JS 壳或被重定向）；DOM 可见商品卡片 45 个；原始候选 45 个，按 limit=4 返回 4 个；搜索页是 JS 渲染，HTML 解析未命中，使用可见 DOM 文本；单位/MOQ 可能缺失，需在详情页确认",
+    "url": "https://s.1688.com/selloffer/offer_search.htm?keywords=%B9%F1%C3%C5%20%D5%DB%B5%FE%D6%A7%B3%C5%B8%CB%20%B6%A5%B8%C7%20%D6%A7%B3%C5%B8%CB%20%BD%F0%CA%F4",
+    "limit": 4,
+    "sameSpecOnly": false
+  }
+}
