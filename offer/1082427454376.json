@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:1082427454376",
+  "capturedAt": "2026-12-17T05:50:34.351Z",
+  "storedAt": "2026-12-17T05:50:34.353Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/1082427454376.html",
+    "skuHint": "小号宠物笼门锁扣插销",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/1082427454376.html",
+    "title": "不锈钢门扣插销门闩保险栓移门搭扣小号宠物笼门锁扣插销防盗扣",
+    "company": "高要区金利镇金奥鼎金属制品厂",
+    "unit": "只",
+    "saleNum": "40+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 0.4,
+        "priceText": "¥0.40",
+        "beginAmount": 1
+      },
+      {
+        "price": 1.6,
+        "priceText": "¥1.60",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "铁门扣（3寸）",
+          "不锈钢门扣（特小号）",
+          "不锈钢加厚门扣（小号）",
+          "不锈钢小号门扣（拉丝）",
+          "不锈钢大号门扣（拉丝）",
+          "6克免钉胶"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "6301050954742",
+        "specId": "7f80fa6c742edf15d64f5a61b0661b22",
+        "props": "铁门扣（3寸）",
+        "priceText": "¥0.65",
+        "price": 0.65,
+        "priceOriginal": 0.65,
+        "unit": "只",
+        "moqText": "≥1只",
+        "moq": 1,
+        "canBookCount": 500000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6301050954747",
+        "specId": "3a0f08e0bd96eb9a80b0f5646c851df3",
+        "props": "不锈钢小号门扣（拉丝）",
+        "priceText": "¥1.10",
+        "price": 1.1,
+        "priceOriginal": 1.1,
+        "unit": "只",
+        "moqText": "≥1只",
+        "moq": 1,
+        "canBookCount": 500000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6301050954743",
+        "specId": "236fbd34e9d46620db58b8bb76f21f01",
+        "props": "不锈钢加厚门扣（小号）",
+        "priceText": "¥1.10",
+        "price": 1.1,
+        "priceOriginal": 1.1,
+        "unit": "只",
+        "moqText": "≥1只",
+        "moq": 1,
+        "canBookCount": 499999,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6301050954744",
+        "specId": "e113cb37de6fc899af6dadfb9d61dab8",
+        "props": "6克免钉胶",
+        "priceText": "¥0.40",
+        "price": 0.4,
+        "priceOriginal": 0.4,
+        "unit": "只",
+        "moqText": "≥1只",
+        "moq": 1,
+        "canBookCount": 500000,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "6301050954746",
+        "specId": "cfd77fa66b38624a10d2b5e989a7c561",
+        "props": "不锈钢门扣（特小号）",
+        "priceText": "¥0.80",
+        "price": 0.8,
+        "priceOriginal": 0.8,
+        "unit": "只",
+        "moqText": "≥1只",
+        "moq": 1,
+        "canBookCount": 499990,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6301050954745",
+        "specId": "f0fed55d8793d0cf5f76d0243e6bbedf",
+        "props": "不锈钢大号门扣（拉丝）",
+        "priceText": "¥1.60",
+        "price": 1.6,
+        "priceOriginal": 1.6,
+        "unit": "只",
+        "moqText": "≥1只",
+        "moq": 1,
+        "canBookCount": 499995,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-17T05:50:34.351Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 6 条、价格档位 2 条；DOM 价格文本「¥ 0 . 40 ~ ¥ 1 . 60」；DOM 供应商文本「高要区金利镇金奥鼎金属制品厂」",
+    "source": "window.context",
+    "specHint": "小号宠物笼门锁扣插销"
+  }
+}
