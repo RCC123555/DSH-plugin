@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:1086107563550",
+  "capturedAt": "2026-12-17T14:33:37.211Z",
+  "storedAt": "2026-12-17T14:33:37.214Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/1086107563550.html",
+    "skuHint": "35mm 杯 阻尼 全盖",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/1086107563550.html",
+    "title": "35杯液压快装铰链橱柜门合页缓冲可调节可拆卸底座阻尼静音铰链",
+    "company": "揭阳市美真五金有限公司",
+    "unit": "个",
+    "saleNum": "2",
+    "beginNum": 2,
+    "tiers": [
+      {
+        "price": 2.06,
+        "priceText": "¥2.06",
+        "beginAmount": 2
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "4孔底座 半盖-中弯"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "6306899410338",
+        "specId": "2788473917a4fe3792ccd17b6594b890",
+        "props": "4孔底座 半盖-中弯",
+        "priceText": "¥2.06",
+        "price": 2.06,
+        "priceOriginal": 2.57,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 6798,
+        "saleCount": 0,
+        "selected": true
+      }
+    ],
+    "capturedAt": "2026-12-17T14:33:37.211Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 1 条、价格档位 1 条；DOM 价格文本「¥ 1 . 56」；DOM 供应商文本「揭阳市美真五金有限公司」",
+    "source": "window.context",
+    "specHint": "35mm 杯 阻尼 全盖"
+  }
+}
