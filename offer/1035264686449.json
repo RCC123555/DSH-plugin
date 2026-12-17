@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:1035264686449",
+  "capturedAt": "2026-12-17T14:35:37.448Z",
+  "storedAt": "2026-12-17T14:35:37.449Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/1035264686449.html",
+    "skuHint": "4mm 超白 钢化玻璃 定制",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/1035264686449.html",
+    "title": "厂家直供钢化玻璃定制加厚超白钢化透明玻璃面板餐桌门窗加工玻璃",
+    "company": "江山市康辉玻璃有限公司",
+    "unit": "平方米",
+    "saleNum": "7400+",
+    "beginNum": 10,
+    "tiers": [
+      {
+        "price": 5,
+        "priceText": "¥5.00",
+        "beginAmount": 10
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "钢化玻璃定制"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "6052298201508",
+        "specId": "3d93bbe3c9806acb3fe15cc9740f1084",
+        "props": "钢化玻璃定制",
+        "priceText": "¥5.00",
+        "price": 5,
+        "priceOriginal": null,
+        "unit": "平方米",
+        "moqText": "≥10平方米",
+        "moq": 10,
+        "canBookCount": 91246,
+        "saleCount": 0,
+        "selected": true
+      }
+    ],
+    "capturedAt": "2026-12-17T14:35:37.448Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 1 条、价格档位 1 条；DOM 价格文本「¥ 4 . 90」；DOM 供应商文本「江山市康辉玻璃有限公司」",
+    "source": "window.context",
+    "specHint": "4mm 超白 钢化玻璃 定制"
+  }
+}
