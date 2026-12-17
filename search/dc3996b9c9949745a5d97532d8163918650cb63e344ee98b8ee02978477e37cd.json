@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "kind": "search",
+  "key": "search:keyword:镀镍十字盘头螺丝m6x20配螺母",
+  "capturedAt": "2026-12-17T08:22:25.600Z",
+  "storedAt": "2026-12-17T08:22:25.608Z",
+  "source": {
+    "method": "keyword",
+    "keyword": "镀镍十字盘头螺丝 M6*20 配螺母",
+    "imagePath": null,
+    "limit": 5,
+    "sameSpecOnly": false,
+    "backend": "git"
+  },
+  "payload": {
+    "method": "keyword",
+    "keyword": "镀镍十字盘头螺丝 M6*20 配螺母",
+    "imagePath": null,
+    "searchedAt": "2026-12-17T08:22:25.600Z",
+    "candidates": [
+      {
+        "url": "https://detail.1688.com/offer/822972613599.html",
+        "title": "碳钢镀镍十字盘头螺丝家电机箱螺钉PM圆头小螺丝批发M1M2M3M4M5M6",
+        "priceText": "¥3.5",
+        "price": 3.5,
+        "unitText": null,
+        "moqText": null,
+        "company": "深圳市星螺王五金科技有限公司",
+        "soldText": "6.0万+",
+        "snippet": "碳钢镀镍十字盘头螺丝家电机箱螺钉PM圆头小螺丝批发M1M2M3M4M5M6 6mm ｜ 低碳钢 ｜ 电子行业 ¥ 3 .5 新人价 全网6.0万+件 包邮 退货包运费 后天达 回头率 51% 深圳市星螺王五金科技有限公司",
+        "specMatch": {
+          "matched": false,
+          "reason": "螺纹规格不符：要求 M6，候选未标注螺纹；长度规格不符：要求 20，候选未标注长度"
+        },
+        "capturedAt": "2026-12-17T08:22:25.599Z",
+        "evidence": {
+          "kind": "dom",
+          "pageUrl": "https://s.1688.com/selloffer/offer_search.htm?keywords=%B6%C6%C4%F8%CA%AE%D7%D6%C5%CC%CD%B7%C2%DD%CB%BF%20M6*20%20%C5%E4%C2%DD%C4%B8",
+          "snippet": "碳钢镀镍十字盘头螺丝家电机箱螺钉PM圆头小螺丝批发M1M2M3M4M5M6 6mm ｜ 低碳钢 ｜ 电子行业 ¥ 3 .5 新人价 全网6.0万+件 包邮 退货包运费 后天达 回头率 51% 深圳市星螺王五金科技有限公司",
+          "note": "来自页面可见商品卡片"
+        },
+        "matchHint": "匹配关键词 1/3（部分词元命中 1/3）",
+        "keywordMatched": 1,
+        "keywordPartial": 1
+      },
+      {
+        "url": "https://detail.1688.com/offer/876819258986.html",
+        "title": "铁镀镍螺丝螺母套装 十字盘头圆头三组合 M3M4M5M6 螺母套装螺丝",
+        "priceText": "¥0.06",
+        "price": 0.06,
+        "unitText": null,
+        "moqText": null,
+        "company": "深圳市怀瑾五金电子有限公司",
+        "soldText": null,
+        "snippet": "铁镀镍螺丝螺母套装 十字盘头圆头三组合 M3M4M5M6 螺母套装螺丝 首单减2元 ｜ 好评率100%的口碑商品 ¥ 0 .06 运费10元 2000+件 退货包运费 先采后付 回头率 56% 深圳市怀瑾五金电子有限公司",
+        "specMatch": {
+          "matched": false,
+          "reason": "螺纹规格不符：要求 M6，候选未标注螺纹；长度规格不符：要求 20，候选未标注长度"
+        },
+        "capturedAt": "2026-12-17T08:22:25.599Z",
+        "evidence": {
+          "kind": "dom",
+          "pageUrl": "https://s.1688.com/selloffer/offer_search.htm?keywords=%B6%C6%C4%F8%CA%AE%D7%D6%C5%CC%CD%B7%C2%DD%CB%BF%20M6*20%20%C5%E4%C2%DD%C4%B8",
+          "snippet": "铁镀镍螺丝螺母套装 十字盘头圆头三组合 M3M4M5M6 螺母套装螺丝 首单减2元 ｜ 好评率100%的口碑商品 ¥ 0 .06 运费10元 2000+件 退货包运费 先采后付 回头率 56% 深圳市怀瑾五金电子有限公司",
+          "note": "来自页面可见商品卡片"
+        },
+        "matchHint": "匹配关键词 0/3（部分词元命中 2/3）",
+        "keywordMatched": 0,
+        "keywordPartial": 2
+      },
+      {
+        "url": "https://detail.1688.com/offer/998863698267.html",
+        "title": "固万基镀镍十字圆头螺丝螺母套装盘头弹垫螺钉带平垫组合螺栓螺钉",
+        "priceText": "¥2.8",
+        "price": 2.8,
+        "unitText": null,
+        "moqText": null,
+        "company": "深圳固万基五金科技有限公司",
+        "soldText": "20+",
+        "snippet": "固万基镀镍十字圆头螺丝螺母套装盘头弹垫螺钉带平垫组合螺栓螺钉 每200减20|跨店 ¥ 2 .8 运费5元 全网20+件 退货包运费 明天达 先采后付 回头率 57% 深圳固万基五金科技有限公司",
+        "specMatch": {
+          "matched": false,
+          "reason": "螺纹规格不符：要求 M6，候选未标注螺纹；长度规格不符：要求 20，候选未标注长度"
+        },
+        "capturedAt": "2026-12-17T08:22:25.599Z",
+        "evidence": {
+          "kind": "dom",
+          "pageUrl": "https://s.1688.com/selloffer/offer_search.htm?keywords=%B6%C6%C4%F8%CA%AE%D7%D6%C5%CC%CD%B7%C2%DD%CB%BF%20M6*20%20%C5%E4%C2%DD%C4%B8",
+          "snippet": "固万基镀镍十字圆头螺丝螺母套装盘头弹垫螺钉带平垫组合螺栓螺钉 每200减20|跨店 ¥ 2 .8 运费5元 全网20+件 退货包运费 明天达 先采后付 回头率 57% 深圳固万基五金科技有限公司",
+          "note": "来自页面可见商品卡片"
+        },
+        "matchHint": "匹配关键词 0/3（部分词元命中 2/3）",
+        "keywordMatched": 0,
+        "keywordPartial": 2
+      },
+      {
+        "url": "https://detail.1688.com/offer/1000366568884.html",
+        "title": "固万基铁镀镍十字圆头螺丝螺母套装大全组合盘头带螺帽螺栓M2M3M4",
+        "priceText": "¥3.2",
+        "price": 3.2,
+        "unitText": null,
+        "moqText": null,
+        "company": "深圳固万基五金科技有限公司",
+        "soldText": null,
+        "snippet": "固万基铁镀镍十字圆头螺丝螺母套装大全组合盘头带螺帽螺栓M2M3M4 每200减20|跨店 ¥ 3 .2 运费5元 退货包运费 先采后付 代发包邮 回头率 57% 深圳固万基五金科技有限公司",
+        "specMatch": {
+          "matched": false,
+          "reason": "螺纹规格不符：要求 M6，候选未标注螺纹；长度规格不符：要求 20，候选未标注长度"
+        },
+        "capturedAt": "2026-12-17T08:22:25.599Z",
+        "evidence": {
+          "kind": "dom",
+          "pageUrl": "https://s.1688.com/selloffer/offer_search.htm?keywords=%B6%C6%C4%F8%CA%AE%D7%D6%C5%CC%CD%B7%C2%DD%CB%BF%20M6*20%20%C5%E4%C2%DD%C4%B8",
+          "snippet": "固万基铁镀镍十字圆头螺丝螺母套装大全组合盘头带螺帽螺栓M2M3M4 每200减20|跨店 ¥ 3 .2 运费5元 退货包运费 先采后付 代发包邮 回头率 57% 深圳固万基五金科技有限公司",
+          "note": "来自页面可见商品卡片"
+        },
+        "matchHint": "匹配关键词 0/3（部分词元命中 2/3）",
+        "keywordMatched": 0,
+        "keywordPartial": 2
+      },
+      {
+        "url": "https://detail.1688.com/offer/613992064895.html",
+        "title": "镀镍TM十字盘头机丝牙螺丝螺母配套螺丝电子小钉M3M4M5高强防锈",
+        "priceText": "¥60",
+        "price": 60,
+        "unitText": null,
+        "moqText": null,
+        "company": "深圳市钮钛五金实业有限公司",
+        "soldText": "10万+",
+        "snippet": "镀镍TM十字盘头机丝牙螺丝螺母配套螺丝电子小钉M3M4M5高强防锈 6mm ｜ 电子行业 ｜ 1010(碳钢) ¥ 60 新人价 全网10万+件 退货包运费 后天达 先采后付 回头率 55% 深圳市钮钛五金实业有限公司",
+        "specMatch": {
+          "matched": false,
+          "reason": "螺纹规格不符：要求 M6，候选未标注螺纹；长度规格不符：要求 20，候选未标注长度"
+        },
+        "capturedAt": "2026-12-17T08:22:25.599Z",
+        "evidence": {
+          "kind": "dom",
+          "pageUrl": "https://s.1688.com/selloffer/offer_search.htm?keywords=%B6%C6%C4%F8%CA%AE%D7%D6%C5%CC%CD%B7%C2%DD%CB%BF%20M6*20%20%C5%E4%C2%DD%C4%B8",
+          "snippet": "镀镍TM十字盘头机丝牙螺丝螺母配套螺丝电子小钉M3M4M5高强防锈 6mm ｜ 电子行业 ｜ 1010(碳钢) ¥ 60 新人价 全网10万+件 退货包运费 后天达 先采后付 回头率 55% 深圳市钮钛五金实业有限公司",
+          "note": "来自页面可见商品卡片"
+        },
+        "matchHint": "匹配关键词 0/3（部分词元命中 2/3）",
+        "keywordMatched": 0,
+        "keywordPartial": 2
+      }
+    ],
+    "nearMisses": [],
+    "rawCount": 58,
+    "note": "未从 HTML 解析出候选（页面可能是 JS 壳或被重定向）；DOM 可见商品卡片 58 个；原始候选 58 个，按 limit=5 返回 5 个；搜索页是 JS 渲染，HTML 解析未命中，使用可见 DOM 文本；单位/MOQ 可能缺失，需在详情页确认",
+    "url": "https://s.1688.com/selloffer/offer_search.htm?keywords=%B6%C6%C4%F8%CA%AE%D7%D6%C5%CC%CD%B7%C2%DD%CB%BF%20M6*20%20%C5%E4%C2%DD%C4%B8",
+    "limit": 5,
+    "sameSpecOnly": false
+  }
+}
