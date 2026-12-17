@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "kind": "offer",
   "key": "offer:1035264686449",
-  "capturedAt": "2026-12-17T14:35:37.448Z",
-  "storedAt": "2026-12-17T14:35:37.449Z",
+  "capturedAt": "2026-12-17T15:31:41.461Z",
+  "storedAt": "2026-12-17T15:31:41.463Z",
   "source": {
     "method": "offer",
     "url": "https://detail.1688.com/offer/1035264686449.html",
-    "skuHint": "4mm 超白 钢化玻璃 定制",
+    "skuHint": "钢化玻璃定制",
     "backend": "git"
   },
   "payload": {
@@ -49,9 +49,9 @@
         "selected": true
       }
     ],
-    "capturedAt": "2026-12-17T14:35:37.448Z",
+    "capturedAt": "2026-12-17T15:31:41.461Z",
     "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 1 条、价格档位 1 条；DOM 价格文本「¥ 4 . 90」；DOM 供应商文本「江山市康辉玻璃有限公司」",
     "source": "window.context",
-    "specHint": "4mm 超白 钢化玻璃 定制"
+    "specHint": "钢化玻璃定制"
   }
 }
