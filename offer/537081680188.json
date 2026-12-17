@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:537081680188",
+  "capturedAt": "2026-12-17T14:32:31.195Z",
+  "storedAt": "2026-12-17T14:32:31.197Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/537081680188.html",
+    "skuHint": "2寸 万向 黑色",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/537081680188.html",
+    "title": "2寸家具脚轮 黑色塑料轮子 1.5寸电器脚轮 1.2寸尼龙轮",
+    "company": "中山市维奥脚轮有限公司",
+    "unit": "个",
+    "saleNum": "1.0万+",
+    "beginNum": 400,
+    "tiers": [
+      {
+        "price": 0.9,
+        "priceText": "¥0.90",
+        "beginAmount": 400
+      },
+      {
+        "price": 0.8,
+        "priceText": "¥0.80",
+        "beginAmount": 1000
+      },
+      {
+        "price": 0.75,
+        "priceText": "¥0.75",
+        "beginAmount": 5000
+      }
+    ],
+    "props": [
+      {
+        "fid": 1236,
+        "prop": "规格型号",
+        "values": [
+          "1.5寸活动（高档）*黑色、*PP、PA*万向脚轮*33、37、44*无"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5755993162810",
+        "specId": "030fc04c11b8a07bcb2f4bb24629ec85",
+        "props": "1.5寸活动（高档）*黑色、*PP、PA*万向脚轮*33、37、44*无",
+        "priceText": "¥0.90",
+        "price": 0.9,
+        "priceOriginal": null,
+        "unit": "个",
+        "moqText": "≥400个",
+        "moq": 400,
+        "canBookCount": 84664,
+        "saleCount": 0,
+        "selected": true
+      }
+    ],
+    "capturedAt": "2026-12-17T14:32:31.195Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 1 条、价格档位 3 条；DOM 价格文本「¥ 0 . 89」；DOM 供应商文本「中山市维奥脚轮有限公司」",
+    "source": "window.context",
+    "specHint": "2寸 万向 黑色"
+  }
+}
