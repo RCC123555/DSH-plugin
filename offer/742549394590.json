@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:742549394590",
+  "capturedAt": "2026-12-17T05:50:27.553Z",
+  "storedAt": "2026-12-17T05:50:27.556Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/742549394590.html",
+    "skuHint": "迷你90度直角宠物门锁扣",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/742549394590.html",
+    "title": "不锈钢门扣插销家用宠物门锁90度直角迷你锁扣推拉门搭防盗插销",
+    "company": "揭阳市揭东区磐东标固五金制品厂",
+    "unit": "副",
+    "saleNum": "3500+",
+    "beginNum": 2,
+    "tiers": [
+      {
+        "price": 1.1,
+        "priceText": "¥1.10",
+        "beginAmount": 2
+      },
+      {
+        "price": 2.8,
+        "priceText": "¥2.80",
+        "beginAmount": 2
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "迷你银色门扣（配螺丝）",
+          "小号银色门扣（配螺丝）",
+          "小号黑色门扣（配螺丝）",
+          "大号银色门扣（配螺丝）",
+          "大号黑色门扣（配螺丝）",
+          "小号银色90度（配螺丝）",
+          "小号黑色90度（配螺丝）",
+          "大号银色90度（配螺丝）",
+          "大号黑色90度（配螺丝）"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5123397045202",
+        "specId": "6187aa2c0f3d6e92497775bc43e227a0",
+        "props": "迷你银色门扣（配螺丝）",
+        "priceText": "¥1.10",
+        "price": 1.1,
+        "priceOriginal": 1.1,
+        "unit": "副",
+        "moqText": "≥2副",
+        "moq": 2,
+        "canBookCount": 991821,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "5153684680975",
+        "specId": "6c973cb54f0ca8c54e3e73e29740960e",
+        "props": "大号黑色门扣（配螺丝）",
+        "priceText": "¥2.40",
+        "price": 2.4,
+        "priceOriginal": 2.4,
+        "unit": "副",
+        "moqText": "≥2副",
+        "moq": 2,
+        "canBookCount": 993927,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5123397045207",
+        "specId": "251a18f061e39a3694c3fb90b62b9331",
+        "props": "小号黑色90度（配螺丝）",
+        "priceText": "¥2.40",
+        "price": 2.4,
+        "priceOriginal": 2.4,
+        "unit": "副",
+        "moqText": "≥2副",
+        "moq": 2,
+        "canBookCount": 999889,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5123397045204",
+        "specId": "e9b2103857fae8adf3fd954188992b7d",
+        "props": "小号黑色门扣（配螺丝）",
+        "priceText": "¥1.90",
+        "price": 1.9,
+        "priceOriginal": 1.9,
+        "unit": "副",
+        "moqText": "≥2副",
+        "moq": 2,
+        "canBookCount": 993233,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5123397045206",
+        "specId": "c4d6e5583897f85c2f9af7b5981bdea7",
+        "props": "小号银色90度（配螺丝）",
+        "priceText": "¥2.20",
+        "price": 2.2,
+        "priceOriginal": 2.2,
+        "unit": "副",
+        "moqText": "≥2副",
+        "moq": 2,
+        "canBookCount": 999963,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5123397045209",
+        "specId": "fdde822d47bc68b7a52acdc095cbe890",
+        "props": "大号黑色90度（配螺丝）",
+        "priceText": "¥2.80",
+        "price": 2.8,
+        "priceOriginal": 2.8,
+        "unit": "副",
+        "moqText": "≥2副",
+        "moq": 2,
+        "canBookCount": 999754,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5123397045205",
+        "specId": "2a06a7f145fd9e8e0a35f36c0620afc5",
+        "props": "大号银色门扣（配螺丝）",
+        "priceText": "¥2.10",
+        "price": 2.1,
+        "priceOriginal": 2.1,
+        "unit": "副",
+        "moqText": "≥2副",
+        "moq": 2,
+        "canBookCount": 999871,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5123397045208",
+        "specId": "ef092c3d535e4964bb25ff2050212b91",
+        "props": "大号银色90度（配螺丝）",
+        "priceText": "¥2.60",
+        "price": 2.6,
+        "priceOriginal": 2.6,
+        "unit": "副",
+        "moqText": "≥2副",
+        "moq": 2,
+        "canBookCount": 999844,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5123397045203",
+        "specId": "ca9106113b3d0edbd9cfe774b6a2c2c2",
+        "props": "小号银色门扣（配螺丝）",
+        "priceText": "¥1.40",
+        "price": 1.4,
+        "priceOriginal": 1.4,
+        "unit": "副",
+        "moqText": "≥2副",
+        "moq": 2,
+        "canBookCount": 998442,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-17T05:50:27.553Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 9 条、价格档位 2 条；DOM 价格文本「¥ 1 . 10 ~ ¥ 2 . 80」；DOM 供应商文本「揭阳市揭东区磐东标固五金制品厂」",
+    "source": "window.context",
+    "specHint": "迷你90度直角宠物门锁扣"
+  }
+}
