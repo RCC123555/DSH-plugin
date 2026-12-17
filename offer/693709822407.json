@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:693709822407",
+  "capturedAt": "2026-12-17T05:57:56.555Z",
+  "storedAt": "2026-12-17T05:57:56.557Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/693709822407.html",
+    "skuHint": "鸟笼塑料食杯 个",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/693709822407.html",
+    "title": "鸟笼配件防甩鸟食杯文鸟虎皮鹦鹉鸟食盒塑料内外挂防撒鸟用喂食器",
+    "company": "临沂宠饱乐供应链有限公司",
+    "unit": "件",
+    "saleNum": "1100+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 1.75,
+        "priceText": "¥1.75",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "透明铁丝笼外挂盒1个",
+          "白色铁丝笼内挂盒1个",
+          "白色双槽内挂食盒1个"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5098139647517",
+        "specId": "2dee23ade6e1ff3d69d34d0895e1b1f8",
+        "props": "透明铁丝笼外挂盒1个",
+        "priceText": "¥1.03",
+        "price": 1.03,
+        "priceOriginal": 1.03,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 18560,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "5098139647521",
+        "specId": "1d54d5efbb715ff91fd024b6519344ca",
+        "props": "白色铁丝笼内挂盒1个",
+        "priceText": "¥1.75",
+        "price": 1.75,
+        "priceOriginal": 1.75,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 5916,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5098139647525",
+        "specId": "3b6cdf75bffbc723ea338f3c99c61c56",
+        "props": "白色双槽内挂食盒1个",
+        "priceText": "¥1.75",
+        "price": 1.75,
+        "priceOriginal": 1.75,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 5533,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-17T05:57:56.555Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 3 条、价格档位 1 条；DOM 价格文本「¥ 1 . 75」；DOM 供应商文本「临沂宠饱乐供应链有限公司」",
+    "source": "window.context",
+    "specHint": "鸟笼塑料食杯 个"
+  }
+}
