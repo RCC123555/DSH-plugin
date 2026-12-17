@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:44572371610",
+  "capturedAt": "2026-12-17T05:59:49.024Z",
+  "storedAt": "2026-12-17T05:59:49.026Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/44572371610.html",
+    "skuHint": "75×45 接粪盘 鸟笼托盘",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/44572371610.html",
+    "title": "745/595踏板接粪盘注塑料防潮狗笼宠物托盘猫笼鸟笼接尿抗摔垫板",
+    "company": "玉田县鸦鸿桥宏图塑料厂",
+    "unit": "个",
+    "saleNum": "6100+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 11,
+        "priceText": "¥11.00",
+        "beginAmount": 1
+      },
+      {
+        "price": 13,
+        "priceText": "¥13.00",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 3216,
+        "prop": "颜色",
+        "values": [
+          "黑色",
+          "蓝色",
+          "粉色"
+        ]
+      },
+      {
+        "fid": 446,
+        "prop": "尺寸",
+        "values": [
+          "74*59",
+          "81*58",
+          "90*50",
+          "93*45"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5092014942973",
+        "specId": "90f5faac9a5a5a423706555bd18b30c7",
+        "props": "粉色 > 74*59",
+        "priceText": "¥13.00",
+        "price": 13,
+        "priceOriginal": 13,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 0,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5092014942972",
+        "specId": "56faf88f468de544d34fd0e582244179",
+        "props": "黑色 > 93*45",
+        "priceText": "¥11.00",
+        "price": 11,
+        "priceOriginal": 11,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 99340,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "5092014942974",
+        "specId": "29897dd5e49d55482a24af181b0632ee",
+        "props": "蓝色 > 74*59",
+        "priceText": "¥13.00",
+        "price": 13,
+        "priceOriginal": 13,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 3479,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5092014942978",
+        "specId": "0e7ed3ae48585300e764387c5c8b5d59",
+        "props": "黑色 > 81*58",
+        "priceText": "¥11.00",
+        "price": 11,
+        "priceOriginal": 11,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 97370,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5092014942979",
+        "specId": "745194f35e8db0297719437eb451205e",
+        "props": "粉色 > 90*50",
+        "priceText": "¥13.00",
+        "price": 13,
+        "priceOriginal": 13,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 0,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5092014942975",
+        "specId": "d53f8a0490ec77967ded314816f1d15d",
+        "props": "黑色 > 74*59",
+        "priceText": "¥11.00",
+        "price": 11,
+        "priceOriginal": 11,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 69308,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5092014942971",
+        "specId": "4080d21c121ddae64f8e2c273dbd7cf8",
+        "props": "蓝色 > 93*45",
+        "priceText": "¥13.00",
+        "price": 13,
+        "priceOriginal": 13,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 0,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5092014942977",
+        "specId": "bb1417c0318ec9140c75438d78905f50",
+        "props": "蓝色 > 81*58",
+        "priceText": "¥13.00",
+        "price": 13,
+        "priceOriginal": 13,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 8612,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5092014942980",
+        "specId": "f1f39df152b49a551715f11985d9e987",
+        "props": "蓝色 > 90*50",
+        "priceText": "¥13.00",
+        "price": 13,
+        "priceOriginal": 13,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 9955,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5092014942970",
+        "specId": "49771b5ec77c329ae0870475c7b42b1b",
+        "props": "粉色 > 93*45",
+        "priceText": "¥13.00",
+        "price": 13,
+        "priceOriginal": 13,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 0,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5092014942981",
+        "specId": "2f102f4ff01b392bf0f22337d690944c",
+        "props": "黑色 > 90*50",
+        "priceText": "¥11.00",
+        "price": 11,
+        "priceOriginal": 11,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 6614,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5092014942976",
+        "specId": "5221768f55e8355c0ed6154ecfc2a8e3",
+        "props": "粉色 > 81*58",
+        "priceText": "¥13.00",
+        "price": 13,
+        "priceOriginal": 13,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 99999,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-17T05:59:49.024Z",
+    "domNotes": "window.context 可读：SKU 属性 2 组、SKU 明细 12 条、价格档位 2 条；DOM 价格文本「¥ 11 . 00 ~ ¥ 13 . 00」；DOM 供应商文本「玉田县鸦鸿桥宏图塑料厂」",
+    "source": "window.context",
+    "specHint": "75×45 接粪盘 鸟笼托盘"
+  }
+}
