@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:1073648590907",
+  "capturedAt": "2026-12-17T05:49:47.744Z",
+  "storedAt": "2026-12-17T05:49:47.747Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/1073648590907.html",
+    "skuHint": "304不锈钢 悬挂式 鸟碗",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/1073648590907.html",
+    "title": "304不锈钢鹦鹉喂食器中大型防撒防叼带夹子鸟笼配件悬挂式宠物碗",
+    "company": "义乌市回想日用品厂(个体工商户)",
+    "unit": "件",
+    "saleNum": "100+",
+    "beginNum": 500,
+    "tiers": [
+      {
+        "price": 1.8,
+        "priceText": "¥1.80",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "304喂食槽"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "6289339066864",
+        "specId": "18f97555f174c9421222fd4cdf0accc1",
+        "props": "304喂食槽",
+        "priceText": "¥1.80",
+        "price": 1.8,
+        "priceOriginal": 1.8,
+        "unit": "件",
+        "moqText": "≥500件",
+        "moq": 500,
+        "canBookCount": 640,
+        "saleCount": 0,
+        "selected": true
+      }
+    ],
+    "capturedAt": "2026-12-17T05:49:47.744Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 1 条、价格档位 1 条；DOM 价格文本「¥ 1 . 80」；DOM 供应商文本「义乌市回想日用品厂(个体工商户)」",
+    "source": "window.context",
+    "specHint": "304不锈钢 悬挂式 鸟碗"
+  }
+}
