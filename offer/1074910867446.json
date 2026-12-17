@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:1074910867446",
+  "capturedAt": "2026-12-17T05:49:44.061Z",
+  "storedAt": "2026-12-17T05:49:44.063Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/1074910867446.html",
+    "skuHint": "鸟食杯 不锈钢 塑料 多尺寸",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/1074910867446.html",
+    "title": "宠物鸟笼用品多尺寸小宠用品鸟进食槽不锈钢挂钩塑料鸟食器鸟食杯",
+    "company": "宁波好好休闲用品有限公司",
+    "unit": "个",
+    "saleNum": "1.1万+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 1.9,
+        "priceText": "¥1.90",
+        "beginAmount": 1
+      },
+      {
+        "price": 2.25,
+        "priceText": "¥2.25",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "大号",
+          "小号",
+          "大号预售（发货时间15-25天）"
+        ]
+      },
+      {
+        "fid": 3216,
+        "prop": "颜色",
+        "values": [
+          "白色",
+          "黄绿色"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "6292494251480",
+        "specId": "b4769bcefb7fc2cd38b86bbd10b57366",
+        "props": "小号 > 黄绿色",
+        "priceText": "¥1.90",
+        "price": 1.9,
+        "priceOriginal": 1.9,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 400,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "6292494251479",
+        "specId": "4be6fa04c14714ba4fa39e94fd884f53",
+        "props": "小号 > 白色",
+        "priceText": "¥1.90",
+        "price": 1.9,
+        "priceOriginal": 1.9,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 0,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6319624666207",
+        "specId": "5140ccc38e5b8387383d582085a8fcac",
+        "props": "大号预售（发货时间15-25天） > 白色",
+        "priceText": "¥2.25",
+        "price": 2.25,
+        "priceOriginal": 2.25,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 3884,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6292494251477",
+        "specId": "9adc971efc0a6f20e816948e6e02478f",
+        "props": "大号 > 白色",
+        "priceText": "¥2.25",
+        "price": 2.25,
+        "priceOriginal": 2.25,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 286,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-17T05:49:44.061Z",
+    "domNotes": "window.context 可读：SKU 属性 2 组、SKU 明细 4 条、价格档位 2 条；DOM 价格文本「¥ 1 . 90 ~ ¥ 2 . 25」；DOM 供应商文本「宁波好好休闲用品有限公司」",
+    "source": "window.context",
+    "specHint": "鸟食杯 不锈钢 塑料 多尺寸"
+  }
+}
