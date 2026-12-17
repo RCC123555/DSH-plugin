@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:1097454745159",
+  "capturedAt": "2026-12-17T16:54:09.367Z",
+  "storedAt": "2026-12-17T16:54:09.369Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/1097454745159.html",
+    "skuHint": "4mm 透明 1220×2440 整张",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/1097454745159.html",
+    "title": "高透明pmma亚克力板整张1.2*2.4米有机玻璃2*3米ps ms板",
+    "company": "佛山市星屿塑胶制品有限公司",
+    "unit": "件",
+    "saleNum": "0",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 1,
+        "priceText": "¥1.00",
+        "beginAmount": 1
+      }
+    ],
+    "props": [],
+    "offers": [],
+    "capturedAt": "2026-12-17T16:54:09.367Z",
+    "domNotes": "window.context 可读：SKU 属性 0 组、SKU 明细 0 条、价格档位 1 条；DOM 价格文本「¥ 1 . 00」；DOM 供应商文本「佛山市星屿塑胶制品有限公司」；未找到同时满足「4mm 透明 1220×2440 整张」的螺纹/长度/头型/非套装 SKU（全部 SKU 均不匹配）",
+    "source": "window.context",
+    "specHint": "4mm 透明 1220×2440 整张"
+  }
+}
