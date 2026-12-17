@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:799108373803",
+  "capturedAt": "2026-12-17T14:34:28.382Z",
+  "storedAt": "2026-12-17T14:34:28.383Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/799108373803.html",
+    "skuHint": "白色 圆形 单孔 实木拉手",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/799108373803.html",
+    "title": "现货单孔原木色白色柜门柜子藤编木质拉手藤条圆饼木把手实木",
+    "company": "龙门县龙潭镇蔓莎竹木厂",
+    "unit": "个",
+    "saleNum": "0",
+    "beginNum": 2,
+    "tiers": [
+      {
+        "price": 2,
+        "priceText": "¥2.00",
+        "beginAmount": 2
+      },
+      {
+        "price": 2.4,
+        "priceText": "¥2.40",
+        "beginAmount": 2
+      }
+    ],
+    "props": [
+      {
+        "fid": 3216,
+        "prop": "颜色",
+        "values": [
+          "藤条柜门拉手-30mm棕色藤片",
+          "藤条柜门拉手-35mm棕色藤片",
+          "藤条柜门拉手-40mm棕色藤片",
+          "藤条柜门拉手-45mm棕色藤片",
+          "藤条柜门拉手-30mm白色藤片",
+          "藤条柜门拉手-35mm白色藤片",
+          "藤条柜门拉手-40mm白色藤片",
+          "藤条柜门拉手-45mm白色藤片",
+          "拉手来图来样"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5613270078339",
+        "specId": "c9dae3285033c0c7e27bf84c0425a548",
+        "props": "藤条柜门拉手-40mm棕色藤片",
+        "priceText": "¥2.30",
+        "price": 2.3,
+        "priceOriginal": 2.3,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 4511,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5613270078337",
+        "specId": "f765cb8535e8d4d49fecf3c204aa613b",
+        "props": "藤条柜门拉手-30mm棕色藤片",
+        "priceText": "¥2.10",
+        "price": 2.1,
+        "priceOriginal": 2.1,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 12418,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5625193153868",
+        "specId": "d2575e411204183782b31ea8bb4c5d7f",
+        "props": "拉手来图来样",
+        "priceText": "¥2.00",
+        "price": 2,
+        "priceOriginal": 2,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 91241,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5613270078343",
+        "specId": "3e0e7c49849d77be32c376eeb1762671",
+        "props": "藤条柜门拉手-40mm白色藤片",
+        "priceText": "¥2.30",
+        "price": 2.3,
+        "priceOriginal": 2.3,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 12122,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5613270078341",
+        "specId": "0e4a694b531f139ba7dbc86c51abc88f",
+        "props": "藤条柜门拉手-30mm白色藤片",
+        "priceText": "¥2.10",
+        "price": 2.1,
+        "priceOriginal": 2.1,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 12311,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "5613270078338",
+        "specId": "43bcfbed1a2c6bc2e7f1694c4a4ea326",
+        "props": "藤条柜门拉手-35mm棕色藤片",
+        "priceText": "¥2.20",
+        "price": 2.2,
+        "priceOriginal": 2.2,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 12411,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5613270078344",
+        "specId": "3c049863cc9025fb13b07a0f33838f77",
+        "props": "藤条柜门拉手-45mm白色藤片",
+        "priceText": "¥2.40",
+        "price": 2.4,
+        "priceOriginal": 2.4,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 12211,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5613270078342",
+        "specId": "4589b369520af6322caa855e215fb080",
+        "props": "藤条柜门拉手-35mm白色藤片",
+        "priceText": "¥2.20",
+        "price": 2.2,
+        "priceOriginal": 2.2,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 41122,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5613270078340",
+        "specId": "f2cd04804b5d1c33dea6c2e69abbaf58",
+        "props": "藤条柜门拉手-45mm棕色藤片",
+        "priceText": "¥2.40",
+        "price": 2.4,
+        "priceOriginal": 2.4,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 24111,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-17T14:34:28.382Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 9 条、价格档位 2 条；DOM 价格文本「¥ 1 . 50」；DOM 供应商文本「龙门县龙潭镇蔓莎竹木厂」",
+    "source": "window.context",
+    "specHint": "白色 圆形 单孔 实木拉手"
+  }
+}
