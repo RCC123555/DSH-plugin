@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:837653285831",
+  "capturedAt": "2026-12-17T14:34:18.153Z",
+  "storedAt": "2026-12-17T14:34:18.155Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/837653285831.html",
+    "skuHint": "玻璃双门 打孔 移门锁 带钥匙",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/837653285831.html",
+    "title": "玻璃展柜打孔移门锁推拉门柜台锁玻璃双门锁珠宝柜锁钥匙锁",
+    "company": "东莞市聚富金属制品有限公司",
+    "unit": "把",
+    "saleNum": "0",
+    "beginNum": 1000,
+    "tiers": [
+      {
+        "price": 16.8,
+        "priceText": "¥16.80",
+        "beginAmount": 1000
+      },
+      {
+        "price": 15.8,
+        "priceText": "¥15.80",
+        "beginAmount": 2000
+      },
+      {
+        "price": 14.6,
+        "priceText": "¥14.60",
+        "beginAmount": 3000
+      }
+    ],
+    "props": [],
+    "offers": [],
+    "capturedAt": "2026-12-17T14:34:18.153Z",
+    "domNotes": "window.context 可读：SKU 属性 0 组、SKU 明细 0 条、价格档位 3 条；DOM 价格文本「¥ 16 . 80」；DOM 供应商文本「东莞市聚富金属制品有限公司」；未找到同时满足「玻璃双门 打孔 移门锁 带钥匙」的螺纹/长度/头型/非套装 SKU（全部 SKU 均不匹配）",
+    "source": "window.context",
+    "specHint": "玻璃双门 打孔 移门锁 带钥匙"
+  }
+}
