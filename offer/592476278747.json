@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:592476278747",
+  "capturedAt": "2026-12-17T05:50:23.926Z",
+  "storedAt": "2026-12-17T05:50:23.928Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/592476278747.html",
+    "skuHint": "小号纯不锈钢门扣插销 宠物笼门锁扣",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/592476278747.html",
+    "title": "小号纯不锈钢门扣插销门闩 保险栓移门搭扣小号宠物笼门锁扣批发",
+    "company": "深圳市龙岗区新万诚五金商行",
+    "unit": "个",
+    "saleNum": "4",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 1.85,
+        "priceText": "¥1.85",
+        "beginAmount": 1
+      },
+      {
+        "price": 1.75,
+        "priceText": "¥1.75",
+        "beginAmount": 360
+      },
+      {
+        "price": 1.55,
+        "priceText": "¥1.55",
+        "beginAmount": 100000
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "小号门扣"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "4080544737613",
+        "specId": "a3428d5f682a88b9ea63aec544b3e24e",
+        "props": "小号门扣",
+        "priceText": "¥1.85",
+        "price": 1.85,
+        "priceOriginal": null,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 131182,
+        "saleCount": 0,
+        "selected": true
+      }
+    ],
+    "capturedAt": "2026-12-17T05:50:23.926Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 1 条、价格档位 3 条；DOM 价格文本「¥ 0 . 85」；DOM 供应商文本「深圳市龙岗区新万诚五金商行」",
+    "source": "window.context",
+    "specHint": "小号纯不锈钢门扣插销 宠物笼门锁扣"
+  }
+}
