@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:688053781431",
+  "capturedAt": "2026-12-17T05:49:10.135Z",
+  "storedAt": "2026-12-17T05:49:10.138Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/688053781431.html",
+    "skuHint": "木制平台 鹦鹉实木站台 鸟笼用品",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/688053781431.html",
+    "title": "鹦鹉鸟实木站台跳台休息站架玩耍平台木板鸟笼用品装饰虎皮玄凤",
+    "company": "临沂市兰山区宠小悠宠物用品厂",
+    "unit": "个",
+    "saleNum": "1.3万+",
+    "beginNum": 2,
+    "tiers": [
+      {
+        "price": 1.8,
+        "priceText": "¥1.80",
+        "beginAmount": 2
+      },
+      {
+        "price": 5.9,
+        "priceText": "¥5.90",
+        "beginAmount": 2
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "8-10cm站台",
+          "8-15cm站台",
+          "10-19cm站台",
+          "三角站台",
+          "小号半圆站台",
+          "中号半圆站台",
+          "大号半圆站台"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "4901597324848",
+        "specId": "cb7803062c25fcb51a46feb22d0d48cc",
+        "props": "小号半圆站台",
+        "priceText": "¥1.80",
+        "price": 1.8,
+        "priceOriginal": 1.8,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 8479,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "4901597324850",
+        "specId": "1b313fe19395f9b349f2bb62dab95bf8",
+        "props": "大号半圆站台",
+        "priceText": "¥3.20",
+        "price": 3.2,
+        "priceOriginal": 3.2,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 8809,
+        "saleCount": 0
+      },
+      {
+        "skuId": "4901597324849",
+        "specId": "23d5db4cfac73ea4c2e9af31682d4d3c",
+        "props": "中号半圆站台",
+        "priceText": "¥2.40",
+        "price": 2.4,
+        "priceOriginal": 2.4,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 9028,
+        "saleCount": 0
+      },
+      {
+        "skuId": "4901597324845",
+        "specId": "705bdd412e425cd7ad7e96e98fd1c031",
+        "props": "8-15cm站台",
+        "priceText": "¥2.50",
+        "price": 2.5,
+        "priceOriginal": 2.5,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 263,
+        "saleCount": 0
+      },
+      {
+        "skuId": "4901597324844",
+        "specId": "1452bf612dd35f88dc93b648bd258cb2",
+        "props": "8-10cm站台",
+        "priceText": "¥1.80",
+        "price": 1.8,
+        "priceOriginal": 1.8,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 7040,
+        "saleCount": 0
+      },
+      {
+        "skuId": "4901597324847",
+        "specId": "60fedbda666d6a1def336326d26858a9",
+        "props": "三角站台",
+        "priceText": "¥5.90",
+        "price": 5.9,
+        "priceOriginal": 5.9,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 9045,
+        "saleCount": 0
+      },
+      {
+        "skuId": "4901597324846",
+        "specId": "a796cdf9e61aad4f2dd63ce996f8b57b",
+        "props": "10-19cm站台",
+        "priceText": "¥3.00",
+        "price": 3,
+        "priceOriginal": 3,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 1332,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-17T05:49:10.135Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 7 条、价格档位 2 条；DOM 价格文本「¥ 1 . 80 ~ ¥ 5 . 90」；DOM 供应商文本「临沂市兰山区宠小悠宠物用品厂」",
+    "source": "window.context",
+    "specHint": "木制平台 鹦鹉实木站台 鸟笼用品"
+  }
+}
