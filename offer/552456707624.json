@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:552456707624",
+  "capturedAt": "2026-12-17T05:58:43.273Z",
+  "storedAt": "2026-12-17T05:58:43.275Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/552456707624.html",
+    "skuHint": "鸟笼底盘卡勾 塑料",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/552456707624.html",
+    "title": "厂家供应塑料钩子 防止托盘脱落 鸟笼配件底盘卡勾固定底盘",
+    "company": "义乌市笑笑宠物用品有限公司",
+    "unit": "个",
+    "saleNum": "0",
+    "beginNum": 10,
+    "tiers": [
+      {
+        "price": 0.5,
+        "priceText": "¥0.50",
+        "beginAmount": 10
+      },
+      {
+        "price": 0.41,
+        "priceText": "¥0.41",
+        "beginAmount": 100
+      },
+      {
+        "price": 0.39,
+        "priceText": "¥0.39",
+        "beginAmount": 1000
+      }
+    ],
+    "props": [
+      {
+        "fid": 3216,
+        "prop": "颜色",
+        "values": [
+          "图片色"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5349246485495",
+        "specId": "02026e83636d0654d1a93e552138157f",
+        "props": "图片色",
+        "priceText": null,
+        "price": null,
+        "priceOriginal": null,
+        "unit": "个",
+        "moqText": "≥10个",
+        "moq": 10,
+        "canBookCount": 999950,
+        "saleCount": 0,
+        "selected": true
+      }
+    ],
+    "capturedAt": "2026-12-17T05:58:43.273Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 1 条、价格档位 3 条；DOM 价格文本「¥ 0 . 50」；DOM 供应商文本「义乌市笑笑宠物用品有限公司」",
+    "source": "window.context",
+    "specHint": "鸟笼底盘卡勾 塑料"
+  }
+}
