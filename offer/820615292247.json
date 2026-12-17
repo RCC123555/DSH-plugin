@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:820615292247",
+  "capturedAt": "2026-12-17T14:36:07.998Z",
+  "storedAt": "2026-12-17T14:36:08.002Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/820615292247.html",
+    "skuHint": "三合一连接件 加厚",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/820615292247.html",
+    "title": "加厚偏心轮家具三合一连接件锌合金12/15板锁扣组装配件螺丝螺母",
+    "company": "高要区金利镇响震五金加工厂",
+    "unit": "个",
+    "saleNum": "80+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 0.1,
+        "priceText": "¥0.10",
+        "beginAmount": 1
+      },
+      {
+        "price": 0.18,
+        "priceText": "¥0.18",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "11主件",
+          "12主件",
+          "15主件",
+          "1518有盖 主件",
+          "1518主件"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5525861224002",
+        "specId": "3f35ad475a78ce72c083ae9a3590eedf",
+        "props": "1518有盖 主件",
+        "priceText": "¥0.18",
+        "price": 0.18,
+        "priceOriginal": 0.18,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 88851,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5694606102999",
+        "specId": "495d8017b96ccf1f88f78e22c55dbbb7",
+        "props": "11主件",
+        "priceText": "¥0.11",
+        "price": 0.11,
+        "priceOriginal": 0.11,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 88184,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5694606103000",
+        "specId": "98f780e19b339963e12212ec1a97bf7c",
+        "props": "12主件",
+        "priceText": "¥0.10",
+        "price": 0.1,
+        "priceOriginal": 0.1,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 88791,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "5525861224001",
+        "specId": "31b45df649824e92ef003012aa7e31fb",
+        "props": "15主件",
+        "priceText": "¥0.16",
+        "price": 0.16,
+        "priceOriginal": 0.16,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 87838,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5525861224003",
+        "specId": "2754a2cf321cfc5ce743f6f3f1139c29",
+        "props": "1518主件",
+        "priceText": "¥0.18",
+        "price": 0.18,
+        "priceOriginal": 0.18,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 88828,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-17T14:36:07.998Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 5 条、价格档位 2 条；DOM 价格文本「¥ 0 . 10 ~ ¥ 0 . 18」；DOM 供应商文本「高要区金利镇响震五金加工厂」",
+    "source": "window.context",
+    "specHint": "三合一连接件 加厚"
+  }
+}
