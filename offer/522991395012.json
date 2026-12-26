@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:522991395012",
+  "capturedAt": "2026-12-26T03:49:11.130Z",
+  "storedAt": "2026-12-26T03:49:11.134Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/522991395012.html",
+    "skuHint": "透明 4.8cm*100米",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/522991395012.html",
+    "title": "启荣4.8cm*100米透明封箱胶带高粘足厚可印LOGO批发",
+    "company": "苏州强发电子有限公司",
+    "unit": "卷",
+    "saleNum": "20+",
+    "beginNum": 12,
+    "tiers": [
+      {
+        "price": 3.26,
+        "priceText": "¥3.26",
+        "beginAmount": 12
+      },
+      {
+        "price": 8.12,
+        "priceText": "¥8.12",
+        "beginAmount": 12
+      }
+    ],
+    "props": [
+      {
+        "fid": 1236,
+        "prop": "规格型号",
+        "values": [
+          "3.6cm*100;QRTM2148100M",
+          "3.6cm*150;QRTM2148100M",
+          "4.5cm*100;QRTM2148100M",
+          "4.5cm*150;QRTM2148100M",
+          "4.8cm*100;QRTM2148100M",
+          "4.8cm*150;QRTM2148100M",
+          "6cm*100;QRTM2148100M",
+          "6cm*150;QRTM2148100M"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "6048098237850",
+        "specId": "f8a1f09af79867f848e4f0bfabdb3bfc",
+        "props": "3.6cm*150;QRTM2148100M",
+        "priceText": "¥3.40",
+        "price": 3.4,
+        "priceOriginal": 3.4,
+        "unit": "卷",
+        "moqText": "≥12卷",
+        "moq": 12,
+        "canBookCount": 32544,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6048098237853",
+        "specId": "75592ef389c7e67970b689fcf2443770",
+        "props": "4.8cm*100;QRTM2148100M",
+        "priceText": "¥4.50",
+        "price": 4.5,
+        "priceOriginal": 4.5,
+        "unit": "卷",
+        "moqText": "≥12卷",
+        "moq": 12,
+        "canBookCount": 46587,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6048098237854",
+        "specId": "59fe296efac1c14af77ca0ef88dc42f4",
+        "props": "4.8cm*150;QRTM2148100M",
+        "priceText": "¥6.80",
+        "price": 6.8,
+        "priceOriginal": 6.8,
+        "unit": "卷",
+        "moqText": "≥12卷",
+        "moq": 12,
+        "canBookCount": 254225,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6048098237852",
+        "specId": "96a503eaec38220a900885064a3b9c87",
+        "props": "4.5cm*150;QRTM2148100M",
+        "priceText": "¥6.38",
+        "price": 6.38,
+        "priceOriginal": 6.38,
+        "unit": "卷",
+        "moqText": "≥12卷",
+        "moq": 12,
+        "canBookCount": 44782,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6048098237849",
+        "specId": "9873928f70a1ef567629bd89f794ad14",
+        "props": "3.6cm*100;QRTM2148100M",
+        "priceText": "¥3.26",
+        "price": 3.26,
+        "priceOriginal": 3.26,
+        "unit": "卷",
+        "moqText": "≥12卷",
+        "moq": 12,
+        "canBookCount": 80925,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "6048098237855",
+        "specId": "0bb63073b24b9eb67ee21e5273e87e70",
+        "props": "6cm*100;QRTM2148100M",
+        "priceText": "¥5.16",
+        "price": 5.16,
+        "priceOriginal": 5.16,
+        "unit": "卷",
+        "moqText": "≥12卷",
+        "moq": 12,
+        "canBookCount": 43173,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6048098237856",
+        "specId": "bff54e12f33b5bf2386dc672267ed54b",
+        "props": "6cm*150;QRTM2148100M",
+        "priceText": "¥8.12",
+        "price": 8.12,
+        "priceOriginal": 8.12,
+        "unit": "卷",
+        "moqText": "≥12卷",
+        "moq": 12,
+        "canBookCount": 30543,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6048098237851",
+        "specId": "8375fd898ab4d3f285b7eff8b5ddedf3",
+        "props": "4.5cm*100;QRTM2148100M",
+        "priceText": "¥4.20",
+        "price": 4.2,
+        "priceOriginal": 4.2,
+        "unit": "卷",
+        "moqText": "≥12卷",
+        "moq": 12,
+        "canBookCount": 52295,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-26T03:49:11.130Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 8 条、价格档位 2 条；DOM 价格文本「¥ 3 . 18」；DOM 供应商文本「苏州强发电子有限公司」",
+    "source": "window.context",
+    "specHint": "透明 4.8cm*100米"
+  }
+}
