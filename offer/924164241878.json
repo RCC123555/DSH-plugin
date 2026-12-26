@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:924164241878",
+  "capturedAt": "2026-12-26T03:50:00.682Z",
+  "storedAt": "2026-12-26T03:50:00.686Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/924164241878.html",
+    "skuHint": "60×80 气泡袋 100个",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/924164241878.html",
+    "title": "60*80cm新料定制加厚打包防震泡沫汽泡泡包装袋气泡膜袋片批发",
+    "company": "金华市妙恩包装材料有限公司",
+    "unit": "包",
+    "saleNum": "0",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 49.8,
+        "priceText": "¥49.80",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1236,
+        "prop": "规格型号",
+        "values": [
+          "透明;6*6（2500只）"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5969948411186",
+        "specId": "4ce4db937dc5358aa45fde39b5d06a69",
+        "props": "透明;6*6（2500只）",
+        "priceText": "¥49.80",
+        "price": 49.8,
+        "priceOriginal": 49.8,
+        "unit": "包",
+        "moqText": "≥1包",
+        "moq": 1,
+        "canBookCount": 9887,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-26T03:50:00.682Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 1 条、价格档位 1 条；DOM 价格文本「¥ 46 . 80」；DOM 供应商文本「金华市妙恩包装材料有限公司」；未找到同时满足「60×80 气泡袋 100个」的螺纹/长度/头型/非套装 SKU（全部 SKU 均不匹配）",
+    "source": "window.context",
+    "specHint": "60×80 气泡袋 100个"
+  }
+}
