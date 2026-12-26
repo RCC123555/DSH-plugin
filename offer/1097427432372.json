@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:1097427432372",
+  "capturedAt": "2026-12-26T03:38:01.561Z",
+  "storedAt": "2026-12-26T03:38:01.564Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/1097427432372.html",
+    "skuHint": "小号 90度 门扣",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/1097427432372.html",
+    "title": "不锈钢90度直角门扣搭扣防盗门栓插销宠物笼门锁扣迷你小卡扣木门",
+    "company": "揭阳市火乐乐五金有限公司",
+    "unit": "只",
+    "saleNum": "100+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 0.66,
+        "priceText": "¥0.66",
+        "beginAmount": 1
+      },
+      {
+        "price": 1.73,
+        "priceText": "¥1.73",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "迷你款小号拉丝（配螺丝袋装）",
+          "小号拉丝（配螺丝袋装）",
+          "小号90度拉丝（配螺丝袋装）",
+          "小号拉丝黑色（配螺丝袋装）",
+          "小号度90拉丝黑色（配螺丝袋装）",
+          "大号拉丝（配螺丝袋装）",
+          "大号90度拉丝（袋装配螺丝）",
+          "大号拉丝黑色（配螺丝袋装）",
+          "大号度90拉丝黑色（袋装配螺丝）"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "6316856118773",
+        "specId": "479bb27d9dd6f64084c49db8b62b955b",
+        "props": "大号拉丝（配螺丝袋装）",
+        "priceText": "¥1.44",
+        "price": 1.44,
+        "priceOriginal": 1.44,
+        "unit": "只",
+        "moqText": "≥1只",
+        "moq": 1,
+        "canBookCount": 100000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6316856118769",
+        "specId": "287c9e9d512e5cb6f51b6dafabb69687",
+        "props": "小号拉丝（配螺丝袋装）",
+        "priceText": "¥0.87",
+        "price": 0.87,
+        "priceOriginal": 0.87,
+        "unit": "只",
+        "moqText": "≥1只",
+        "moq": 1,
+        "canBookCount": 100000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6316856118770",
+        "specId": "edd58b79168e26d5b3caa93c1670af75",
+        "props": "小号90度拉丝（配螺丝袋装）",
+        "priceText": "¥0.87",
+        "price": 0.87,
+        "priceOriginal": 0.87,
+        "unit": "只",
+        "moqText": "≥1只",
+        "moq": 1,
+        "canBookCount": 100000,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "6316856118768",
+        "specId": "6147ea4797f8e971cf1a989d06c67480",
+        "props": "迷你款小号拉丝（配螺丝袋装）",
+        "priceText": "¥0.66",
+        "price": 0.66,
+        "priceOriginal": 0.66,
+        "unit": "只",
+        "moqText": "≥1只",
+        "moq": 1,
+        "canBookCount": 99900,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6316856118774",
+        "specId": "64c0c7769446e57d8f450d8b1904abcf",
+        "props": "大号90度拉丝（袋装配螺丝）",
+        "priceText": "¥1.44",
+        "price": 1.44,
+        "priceOriginal": 1.44,
+        "unit": "只",
+        "moqText": "≥1只",
+        "moq": 1,
+        "canBookCount": 100000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6316856118775",
+        "specId": "705bb2d61f086ec9be35b3cdddfbe656",
+        "props": "大号拉丝黑色（配螺丝袋装）",
+        "priceText": "¥1.73",
+        "price": 1.73,
+        "priceOriginal": 1.73,
+        "unit": "只",
+        "moqText": "≥1只",
+        "moq": 1,
+        "canBookCount": 100000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6316856118776",
+        "specId": "eefeae60b28c2ff9bd3f793c0e6296d0",
+        "props": "大号度90拉丝黑色（袋装配螺丝）",
+        "priceText": "¥1.73",
+        "price": 1.73,
+        "priceOriginal": 1.73,
+        "unit": "只",
+        "moqText": "≥1只",
+        "moq": 1,
+        "canBookCount": 100000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6316856118772",
+        "specId": "c1bd8d7ac934e2f2087731d431701156",
+        "props": "小号度90拉丝黑色（配螺丝袋装）",
+        "priceText": "¥1.17",
+        "price": 1.17,
+        "priceOriginal": 1.17,
+        "unit": "只",
+        "moqText": "≥1只",
+        "moq": 1,
+        "canBookCount": 100000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6316856118771",
+        "specId": "e5b225535e99943f80a89b934077d5e1",
+        "props": "小号拉丝黑色（配螺丝袋装）",
+        "priceText": "¥1.17",
+        "price": 1.17,
+        "priceOriginal": 1.17,
+        "unit": "只",
+        "moqText": "≥1只",
+        "moq": 1,
+        "canBookCount": 100000,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-26T03:38:01.561Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 9 条、价格档位 2 条；DOM 价格文本「¥ 0 . 66」；DOM 供应商文本「揭阳市火乐乐五金有限公司」",
+    "source": "window.context",
+    "specHint": "小号 90度 门扣"
+  }
+}
