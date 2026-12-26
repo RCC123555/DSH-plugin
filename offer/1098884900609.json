@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:1098884900609",
+  "capturedAt": "2026-12-26T03:47:58.723Z",
+  "storedAt": "2026-12-26T03:47:58.726Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/1098884900609.html",
+    "skuHint": "小号 弹簧卡扣",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/1098884900609.html",
+    "title": "不锈钢弹簧挂钩兔笼笼门卡簧鸟笼鸡笼弹簧卡扣 兔笼挂钩兔笼门扣",
+    "company": "沧州牧睿养殖设备有限公司",
+    "unit": "个",
+    "saleNum": "200+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 0.16,
+        "priceText": "¥0.16",
+        "beginAmount": 1
+      },
+      {
+        "price": 0.4,
+        "priceText": "¥0.40",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 361,
+        "prop": "产品规格",
+        "values": [
+          "不锈钢大号弹簧笼门钩",
+          "镀锌大号弹簧笼门钩",
+          "固定卡扣"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "6154315496439",
+        "specId": "ee98cd173aeeea9670c7dcb6e5006e9b",
+        "props": "固定卡扣",
+        "priceText": "¥0.16",
+        "price": 0.16,
+        "priceOriginal": 0.16,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 78355,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "6154315496435",
+        "specId": "1b1d5bc00c3eb5d460c7281ee9831405",
+        "props": "不锈钢大号弹簧笼门钩",
+        "priceText": "¥0.40",
+        "price": 0.4,
+        "priceOriginal": 0.4,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 78155,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6154315496437",
+        "specId": "515d8b82a91fa73007f8ef5be809621b",
+        "props": "镀锌大号弹簧笼门钩",
+        "priceText": "¥0.22",
+        "price": 0.22,
+        "priceOriginal": 0.22,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 78355,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-26T03:47:58.723Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 3 条、价格档位 2 条；DOM 价格文本「¥ 0 . 16 ~ ¥ 0 . 40」；DOM 供应商文本「沧州牧睿养殖设备有限公司」",
+    "source": "window.context",
+    "specHint": "小号 弹簧卡扣"
+  }
+}
