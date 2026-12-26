@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:613116231825",
+  "capturedAt": "2026-12-26T03:45:41.679Z",
+  "storedAt": "2026-12-26T03:45:41.682Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/613116231825.html",
+    "skuHint": "2.5寸 丝杆 万向 带刹车",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/613116231825.html",
+    "title": "万向轮2.5寸3寸脚轮聚氨酯双轴承金钻丝杆带刹车家具专用轮子耐磨",
+    "company": "义乌市月月五金有限公司",
+    "unit": "件",
+    "saleNum": "700+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 4.9,
+        "priceText": "¥4.90",
+        "beginAmount": 1
+      },
+      {
+        "price": 9.2,
+        "priceText": "¥9.20",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1236,
+        "prop": "规格型号",
+        "values": [
+          "平底2.5寸定向",
+          "平底2.5寸万向",
+          "平底2.5寸万向带刹车",
+          "平底3寸定向",
+          "平底3寸万向",
+          "平底3寸万向带刹车",
+          "2.5寸丝杆万向12*30",
+          "2.5寸丝杆万向带刹车12*30",
+          "3寸丝杆万向12*30",
+          "3寸丝杆万向带刹车12*30"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5512328159719",
+        "specId": "8b0c78339f9eae2fa7e916008d10e365",
+        "props": "2.5寸丝杆万向12*30",
+        "priceText": "¥6.50",
+        "price": 6.5,
+        "priceOriginal": 6.5,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 4674,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5512328159721",
+        "specId": "1b89915e1e78e58337508d4e160195a0",
+        "props": "平底2.5寸万向",
+        "priceText": "¥6.10",
+        "price": 6.1,
+        "priceOriginal": 6.1,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 4501,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5512328159720",
+        "specId": "41f97fea712e8759206a23b0eb7ea387",
+        "props": "平底2.5寸定向",
+        "priceText": "¥4.90",
+        "price": 4.9,
+        "priceOriginal": 4.9,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 3766,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5512328159722",
+        "specId": "4c46fd3441899c86c95ef9b50450b163",
+        "props": "平底3寸定向",
+        "priceText": "¥5.80",
+        "price": 5.8,
+        "priceOriginal": 5.8,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 4859,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5512328159723",
+        "specId": "41fab7e250450d8b2629515a6017e1c3",
+        "props": "平底3寸万向",
+        "priceText": "¥6.80",
+        "price": 6.8,
+        "priceOriginal": 6.8,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 4817,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5512328159724",
+        "specId": "39735cf99f3f0622b4610f1078a77e5b",
+        "props": "3寸丝杆万向带刹车12*30",
+        "priceText": "¥9.20",
+        "price": 9.2,
+        "priceOriginal": 9.2,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 4721,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5512328159725",
+        "specId": "475d7cf03fcbe014266586515ab17954",
+        "props": "3寸丝杆万向12*30",
+        "priceText": "¥7.20",
+        "price": 7.2,
+        "priceOriginal": 7.2,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 4929,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5512328159726",
+        "specId": "63382016046ee9982434b3cf885168ce",
+        "props": "平底3寸万向带刹车",
+        "priceText": "¥8.70",
+        "price": 8.7,
+        "priceOriginal": 8.7,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 4755,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5512328159727",
+        "specId": "39e0591ced67074b93ee6f06605c5908",
+        "props": "2.5寸丝杆万向带刹车12*30",
+        "priceText": "¥8.50",
+        "price": 8.5,
+        "priceOriginal": 8.5,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 4328,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "5512328159728",
+        "specId": "c90273f8db57b6a0f37bf12c6798051b",
+        "props": "平底2.5寸万向带刹车",
+        "priceText": "¥7.60",
+        "price": 7.6,
+        "priceOriginal": 7.6,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 3868,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-26T03:45:41.679Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 10 条、价格档位 2 条；DOM 价格文本「¥ 3 . 90」；DOM 供应商文本「义乌市月月五金有限公司」",
+    "source": "window.context",
+    "specHint": "2.5寸 丝杆 万向 带刹车"
+  }
+}
