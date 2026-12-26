@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:875268017",
+  "capturedAt": "2026-12-26T03:50:03.993Z",
+  "storedAt": "2026-12-26T03:50:03.995Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/875268017.html",
+    "skuHint": "珍珠棉碎粒 1kg",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/875268017.html",
+    "title": "珍珠棉边角料轻质全新料EPE包装碎粒碎料聚乙烯EPE珍珠棉填充料",
+    "company": "南京苏纳塑胶制品有限公司",
+    "unit": "KG",
+    "saleNum": "20+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 22,
+        "priceText": "¥22.00",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1236,
+        "prop": "规格型号",
+        "values": [
+          "白色1KG;10~20",
+          "粉色1KG;10~20",
+          "黑色1KG;10~20"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5881550884415",
+        "specId": "3a896fc182757fa00de8116dbc5cc2fe",
+        "props": "白色1KG;10~20",
+        "priceText": "¥22.00",
+        "price": 22,
+        "priceOriginal": 22,
+        "unit": "KG",
+        "moqText": "≥1KG",
+        "moq": 1,
+        "canBookCount": 99653,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "5881550884417",
+        "specId": "477408185960ab36b56d357042e947f3",
+        "props": "粉色1KG;10~20",
+        "priceText": "¥22.00",
+        "price": 22,
+        "priceOriginal": 22,
+        "unit": "KG",
+        "moqText": "≥1KG",
+        "moq": 1,
+        "canBookCount": 88869,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5881550884416",
+        "specId": "9885f689c249a241134fe8c940112fa6",
+        "props": "黑色1KG;10~20",
+        "priceText": "¥22.00",
+        "price": 22,
+        "priceOriginal": 22,
+        "unit": "KG",
+        "moqText": "≥1KG",
+        "moq": 1,
+        "canBookCount": 66664,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-26T03:50:03.993Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 3 条、价格档位 1 条；DOM 价格文本「¥ 22 . 00」；DOM 供应商文本「南京苏纳塑胶制品有限公司」",
+    "source": "window.context",
+    "specHint": "珍珠棉碎粒 1kg"
+  }
+}
