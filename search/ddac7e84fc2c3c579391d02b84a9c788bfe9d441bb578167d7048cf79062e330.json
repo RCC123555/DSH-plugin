@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "kind": "search",
+  "key": "search:keyword:尼龙扎带4x200白色1000根批发",
+  "capturedAt": "2026-12-26T03:49:33.519Z",
+  "storedAt": "2026-12-26T03:49:33.522Z",
+  "source": {
+    "method": "keyword",
+    "keyword": "尼龙扎带 4*200 白色 1000根 批发",
+    "imagePath": null,
+    "limit": 8,
+    "sameSpecOnly": false,
+    "backend": "git"
+  },
+  "payload": {
+    "method": "keyword",
+    "keyword": "尼龙扎带 4*200 白色 1000根 批发",
+    "imagePath": null,
+    "searchedAt": "2026-12-26T03:49:33.519Z",
+    "candidates": [
+      {
+        "url": "https://detail.1688.com/offer/634848938865.html",
+        "title": "白色扎带现货批发大包装1000条3*100*500条4*200全新尼龙PA66",
+        "priceText": "¥10",
+        "price": 10,
+        "unitText": null,
+        "moqText": null,
+        "company": "乐清市正德塑料制造有限公司",
+        "soldText": null,
+        "snippet": "白色扎带现货批发大包装1000条3*100*500条4*200全新尼龙PA66 尼龙扎带回购榜TOP5 ¥ 10 运费3元 50+件 退货包运费 3天达 先采后付 回头率 53% 乐清市正德塑料制造有限公司",
+        "specMatch": {
+          "matched": false,
+          "reason": "长度规格不符：要求 200，候选未标注长度"
+        },
+        "capturedAt": "2026-12-26T03:49:33.517Z",
+        "evidence": {
+          "kind": "dom",
+          "pageUrl": "https://s.1688.com/selloffer/offer_search.htm?keywords=%C4%E1%C1%FA%D4%FA%B4%F8%204*200%20%B0%D7%C9%AB%201000%B8%F9%20%C5%FA%B7%A2",
+          "snippet": "白色扎带现货批发大包装1000条3*100*500条4*200全新尼龙PA66 尼龙扎带回购榜TOP5 ¥ 10 运费3元 50+件 退货包运费 3天达 先采后付 回头率 53% 乐清市正德塑料制造有限公司",
+          "note": "来自页面可见商品卡片"
+        },
+        "matchHint": "匹配关键词 4/5（部分词元命中 4/5）",
+        "keywordMatched": 4,
+        "keywordPartial": 4
+      },
+      {
+        "url": "https://detail.1688.com/offer/752025184996.html",
+        "title": "黑色尼龙扎带厂家批发黑白色3X100 150200 4*200塑料轧带束线带",
+        "priceText": "¥5.2",
+        "price": 5.2,
+        "unitText": null,
+        "moqText": null,
+        "company": "黑色尼龙扎带厂",
+        "soldText": null,
+        "snippet": "黑色尼龙扎带厂家批发黑白色3X100 150200 4*200塑料轧带束线带 下单返拿样费 ¥ 5 .2 新人价 9000+件 包邮 退货包运费 后天达 回头率 50% 浙江睿诚塑料有限公司",
+        "specMatch": {
+          "matched": false,
+          "reason": "长度规格不符：要求 200，候选未标注长度"
+        },
+        "capturedAt": "2026-12-26T03:49:33.518Z",
+        "evidence": {
+          "kind": "dom",
+          "pageUrl": "https://s.1688.com/selloffer/offer_search.htm?keywords=%C4%E1%C1%FA%D4%FA%B4%F8%204*200%20%B0%D7%C9%AB%201000%B8%F9%20%C5%FA%B7%A2",
+          "snippet": "黑色尼龙扎带厂家批发黑白色3X100 150200 4*200塑料轧带束线带 下单返拿样费 ¥ 5 .2 新人价 9000+件 包邮 退货包运费 后天达 回头率 50% 浙江睿诚塑料有限公司",
+          "note": "来自页面可见商品卡片"
+        },
+        "matchHint": "匹配关键词 4/5（部分词元命中 4/5）",
+        "keywordMatched": 4,
+        "keywordPartial": 4
+      },
+      {
+        "url": "https://detail.1688.com/offer/1109073453539.html",
+        "title": "非标白色塑料扎带批发5*300*4*200束线带黑色3*100非国标尼龙扎带",
+        "priceText": "¥2.9",
+        "price": 2.9,
+        "unitText": null,
+        "moqText": null,
+        "company": "浙江好诚电气有限公司",
+        "soldText": null,
+        "snippet": "非标白色塑料扎带批发5*300*4*200束线带黑色3*100非国标尼龙扎带 首单减3元且免运费 ¥ 2 .9 运费6元 退货包运费 后天达 先采后付 回头率 44% 浙江好诚电气有限公司",
+        "specMatch": {
+          "matched": false,
+          "reason": "长度规格不符：要求 200，候选未标注长度"
+        },
+        "capturedAt": "2026-12-26T03:49:33.518Z",
+        "evidence": {
+          "kind": "dom",
+          "pageUrl": "https://s.1688.com/selloffer/offer_search.htm?keywords=%C4%E1%C1%FA%D4%FA%B4%F8%204*200%20%B0%D7%C9%AB%201000%B8%F9%20%C5%FA%B7%A2",
+          "snippet": "非标白色塑料扎带批发5*300*4*200束线带黑色3*100非国标尼龙扎带 首单减3元且免运费 ¥ 2 .9 运费6元 退货包运费 后天达 先采后付 回头率 44% 浙江好诚电气有限公司",
+          "note": "来自页面可见商品卡片"
+        },
+        "matchHint": "匹配关键词 4/5（部分词元命中 4/5）",
+        "keywordMatched": 4,
+        "keywordPartial": 4
+      },
+      {
+        "url": "https://detail.1688.com/offer/848041381531.html",
+        "title": "批发白色尼龙扎带捆绑带束线自锁式塑料扎带 4x 200电缆扎线带",
+        "priceText": "¥2.2",
+        "price": 2.2,
+        "unitText": null,
+        "moqText": null,
+        "company": "大足区大高五金加工厂",
+        "soldText": null,
+        "snippet": "批发白色尼龙扎带捆绑带束线自锁式塑料扎带 4x 200电缆扎线带 首单减1元 ¥ 2 .2 新人价 2800+件 退货包运费 后天达 先采后付 回头率 52% 大足区大高五金加工厂",
+        "specMatch": {
+          "matched": false,
+          "reason": "长度规格不符：要求 200，候选未标注长度"
+        },
+        "capturedAt": "2026-12-26T03:49:33.518Z",
+        "evidence": {
+          "kind": "dom",
+          "pageUrl": "https://s.1688.com/selloffer/offer_search.htm?keywords=%C4%E1%C1%FA%D4%FA%B4%F8%204*200%20%B0%D7%C9%AB%201000%B8%F9%20%C5%FA%B7%A2",
+          "snippet": "批发白色尼龙扎带捆绑带束线自锁式塑料扎带 4x 200电缆扎线带 首单减1元 ¥ 2 .2 新人价 2800+件 退货包运费 后天达 先采后付 回头率 52% 大足区大高五金加工厂",
+          "note": "来自页面可见商品卡片"
+        },
+        "matchHint": "匹配关键词 4/5（部分词元命中 4/5）",
+        "keywordMatched": 4,
+        "keywordPartial": 4
+      },
+      {
+        "url": "https://detail.1688.com/offer/899482302906.html",
+        "title": "尼龙扎带50条一包厂家直销多规格4*200自锁式白色大量批发工业级",
+        "priceText": "¥3.47",
+        "price": 3.47,
+        "unitText": null,
+        "moqText": null,
+        "company": "尼龙扎带50条一包厂",
+        "soldText": null,
+        "snippet": "尼龙扎带50条一包厂家直销多规格4*200自锁式白色大量批发工业级 元宝可抵2% ¥ 3 .47 新人价 2900+件 包邮 退货包运费 先采后付 回头率 39% 温州友佳配线器材有限公司",
+        "specMatch": {
+          "matched": false,
+          "reason": "长度规格不符：要求 200，候选未标注长度"
+        },
+        "capturedAt": "2026-12-26T03:49:33.518Z",
+        "evidence": {
+          "kind": "dom",
+          "pageUrl": "https://s.1688.com/selloffer/offer_search.htm?keywords=%C4%E1%C1%FA%D4%FA%B4%F8%204*200%20%B0%D7%C9%AB%201000%B8%F9%20%C5%FA%B7%A2",
+          "snippet": "尼龙扎带50条一包厂家直销多规格4*200自锁式白色大量批发工业级 元宝可抵2% ¥ 3 .47 新人价 2900+件 包邮 退货包运费 先采后付 回头率 39% 温州友佳配线器材有限公司",
+          "note": "来自页面可见商品卡片"
+        },
+        "matchHint": "匹配关键词 4/5（部分词元命中 4/5）",
+        "keywordMatched": 4,
+        "keywordPartial": 4
+      },
+      {
+        "url": "https://detail.1688.com/offer/639979482738.html",
+        "title": "自锁式尼龙扎带规格齐全3*200*4*200*5*300自锁式扎带批发黑白色",
+        "priceText": "¥4.55",
+        "price": 4.55,
+        "unitText": null,
+        "moqText": null,
+        "company": "乐清市久泰塑料有限公司",
+        "soldText": "10万+",
+        "snippet": "自锁式尼龙扎带规格齐全3*200*4*200*5*300自锁式扎带批发黑白色 首单减4元且免运费 ｜ 商机组货：電線固定器 ¥ 4 .55 全网10万+件 包邮 退货包运费 后天达 回头率 49% 乐清市久泰塑料有限公司",
+        "specMatch": {
+          "matched": false,
+          "reason": "长度规格不符：要求 200，候选未标注长度"
+        },
+        "capturedAt": "2026-12-26T03:49:33.518Z",
+        "evidence": {
+          "kind": "dom",
+          "pageUrl": "https://s.1688.com/selloffer/offer_search.htm?keywords=%C4%E1%C1%FA%D4%FA%B4%F8%204*200%20%B0%D7%C9%AB%201000%B8%F9%20%C5%FA%B7%A2",
+          "snippet": "自锁式尼龙扎带规格齐全3*200*4*200*5*300自锁式扎带批发黑白色 首单减4元且免运费 ｜ 商机组货：電線固定器 ¥ 4 .55 全网10万+件 包邮 退货包运费 后天达 回头率 49% 乐清市久泰塑料有限公司",
+          "note": "来自页面可见商品卡片"
+        },
+        "matchHint": "匹配关键词 4/5（部分词元命中 4/5）",
+        "keywordMatched": 4,
+        "keywordPartial": 4
+      },
+      {
+        "url": "https://detail.1688.com/offer/616920531319.html",
+        "title": "厂家直销黑白色塑料尼龙扎4*200mm 带自锁式扎线束线带扎口带批发",
+        "priceText": "¥2",
+        "price": 2,
+        "unitText": null,
+        "moqText": null,
+        "company": "义乌市鸿发展示设备有限公司",
+        "soldText": null,
+        "snippet": "厂家直销黑白色塑料尼龙扎4*200mm 带自锁式扎线束线带扎口带批发 首单减1元 ¥ 2 新人价 100+件 退货包运费 先采后付 回头率 59% 义乌市鸿发展示设备有限公司",
+        "specMatch": {
+          "matched": false,
+          "reason": "长度规格不符：要求 200，候选未标注长度"
+        },
+        "capturedAt": "2026-12-26T03:49:33.518Z",
+        "evidence": {
+          "kind": "dom",
+          "pageUrl": "https://s.1688.com/selloffer/offer_search.htm?keywords=%C4%E1%C1%FA%D4%FA%B4%F8%204*200%20%B0%D7%C9%AB%201000%B8%F9%20%C5%FA%B7%A2",
+          "snippet": "厂家直销黑白色塑料尼龙扎4*200mm 带自锁式扎线束线带扎口带批发 首单减1元 ¥ 2 新人价 100+件 退货包运费 先采后付 回头率 59% 义乌市鸿发展示设备有限公司",
+          "note": "来自页面可见商品卡片"
+        },
+        "matchHint": "匹配关键词 3/5（部分词元命中 4/5）",
+        "keywordMatched": 3,
+        "keywordPartial": 4
+      },
+      {
+        "url": "https://detail.1688.com/offer/922741595154.html",
+        "title": "按公斤批发自锁式尼龙扎带捆绑困扎塑料束线带扎线带4X200尼龙66",
+        "priceText": "¥25",
+        "price": 25,
+        "unitText": null,
+        "moqText": null,
+        "company": "浙江迅盈塑料有限公司",
+        "soldText": "5000+",
+        "snippet": "按公斤批发自锁式尼龙扎带捆绑困扎塑料束线带扎线带4X200尼龙66 下单返拿样费 ¥ 25 新人价 全网5000+件 包邮 后天达 先采后付 回头率 46% 浙江迅盈塑料有限公司",
+        "specMatch": {
+          "matched": false,
+          "reason": "长度规格不符：要求 200，候选未标注长度"
+        },
+        "capturedAt": "2026-12-26T03:49:33.517Z",
+        "evidence": {
+          "kind": "dom",
+          "pageUrl": "https://s.1688.com/selloffer/offer_search.htm?keywords=%C4%E1%C1%FA%D4%FA%B4%F8%204*200%20%B0%D7%C9%AB%201000%B8%F9%20%C5%FA%B7%A2",
+          "snippet": "按公斤批发自锁式尼龙扎带捆绑困扎塑料束线带扎线带4X200尼龙66 下单返拿样费 ¥ 25 新人价 全网5000+件 包邮 后天达 先采后付 回头率 46% 浙江迅盈塑料有限公司",
+          "note": "来自页面可见商品卡片"
+        },
+        "matchHint": "匹配关键词 3/5（部分词元命中 3/5）",
+        "keywordMatched": 3,
+        "keywordPartial": 3
+      }
+    ],
+    "nearMisses": [],
+    "rawCount": 58,
+    "note": "未从 HTML 解析出候选（页面可能是 JS 壳或被重定向）；DOM 可见商品卡片 58 个；原始候选 58 个，按 limit=8 返回 8 个；搜索页是 JS 渲染，HTML 解析未命中，使用可见 DOM 文本；单位/MOQ 可能缺失，需在详情页确认",
+    "url": "https://s.1688.com/selloffer/offer_search.htm?keywords=%C4%E1%C1%FA%D4%FA%B4%F8%204*200%20%B0%D7%C9%AB%201000%B8%F9%20%C5%FA%B7%A2",
+    "limit": 8,
+    "sameSpecOnly": false
+  }
+}
