@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:848041381531",
+  "capturedAt": "2026-12-26T03:50:22.371Z",
+  "storedAt": "2026-12-26T03:50:22.373Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/848041381531.html",
+    "skuHint": "4×200 白色 100条",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/848041381531.html",
+    "title": "批发白色尼龙扎带捆绑带束线自锁式塑料扎带 4x 200电缆扎线带",
+    "company": "大足区大高五金加工厂",
+    "unit": "包",
+    "saleNum": "2800+",
+    "beginNum": 2,
+    "tiers": [
+      {
+        "price": 2.7,
+        "priceText": "¥2.70",
+        "beginAmount": 2
+      },
+      {
+        "price": 4.5,
+        "priceText": "¥4.50",
+        "beginAmount": 2
+      }
+    ],
+    "props": [
+      {
+        "fid": 1236,
+        "prop": "规格型号",
+        "values": [
+          "4*150一包约3两;白色",
+          "4*200一包约3两;白色",
+          "4*250一包约3两;白色",
+          "4*300一包约3两;白色",
+          "5*200一包约3两;白色",
+          "5*250一包约3两;白色",
+          "5*300一包约3两;白色",
+          "5*350一包约3两;白色",
+          "5*400一包约3两;白色",
+          "5*500一包约5两;白色"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5634951121486",
+        "specId": "e1f4c7015f998a86ed6d7518abdb64b0",
+        "props": "5*350一包约3两;白色",
+        "priceText": "¥2.70",
+        "price": 2.7,
+        "priceOriginal": 2.7,
+        "unit": "包",
+        "moqText": "≥2包",
+        "moq": 2,
+        "canBookCount": 11491,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5821563321045",
+        "specId": "53f757bec6f800689a23970b306a53d8",
+        "props": "4*200一包约3两;白色",
+        "priceText": "¥2.70",
+        "price": 2.7,
+        "priceOriginal": 2.7,
+        "unit": "包",
+        "moqText": "≥2包",
+        "moq": 2,
+        "canBookCount": 11133,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "5634951121487",
+        "specId": "22dc381767002e0bdfb59eb32acd41a1",
+        "props": "5*400一包约3两;白色",
+        "priceText": "¥2.70",
+        "price": 2.7,
+        "priceOriginal": 2.7,
+        "unit": "包",
+        "moqText": "≥2包",
+        "moq": 2,
+        "canBookCount": 1844,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5634951121484",
+        "specId": "d12ddee97b24a4aeebf69cad2c8a8939",
+        "props": "5*250一包约3两;白色",
+        "priceText": "¥2.70",
+        "price": 2.7,
+        "priceOriginal": 2.7,
+        "unit": "包",
+        "moqText": "≥2包",
+        "moq": 2,
+        "canBookCount": 10684,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5821563321047",
+        "specId": "91610b1de001981bb3a7b0e747960b06",
+        "props": "4*300一包约3两;白色",
+        "priceText": "¥2.70",
+        "price": 2.7,
+        "priceOriginal": 2.7,
+        "unit": "包",
+        "moqText": "≥2包",
+        "moq": 2,
+        "canBookCount": 11767,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5754957625254",
+        "specId": "5ba98fac05aa8f4dec4ec865da7f3e47",
+        "props": "5*200一包约3两;白色",
+        "priceText": "¥2.70",
+        "price": 2.7,
+        "priceOriginal": 2.7,
+        "unit": "包",
+        "moqText": "≥2包",
+        "moq": 2,
+        "canBookCount": 11244,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5634951121485",
+        "specId": "8e26f77c4b015269d395bded98ceda02",
+        "props": "5*300一包约3两;白色",
+        "priceText": "¥2.70",
+        "price": 2.7,
+        "priceOriginal": 2.7,
+        "unit": "包",
+        "moqText": "≥2包",
+        "moq": 2,
+        "canBookCount": 11280,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5821563321046",
+        "specId": "c7738ec25247313c9958993fca2970bd",
+        "props": "4*250一包约3两;白色",
+        "priceText": "¥2.70",
+        "price": 2.7,
+        "priceOriginal": 2.7,
+        "unit": "包",
+        "moqText": "≥2包",
+        "moq": 2,
+        "canBookCount": 11498,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5634951121488",
+        "specId": "5fcabe05a3f910a5b3c2e64a0a25c582",
+        "props": "5*500一包约5两;白色",
+        "priceText": "¥4.50",
+        "price": 4.5,
+        "priceOriginal": 4.5,
+        "unit": "包",
+        "moqText": "≥2包",
+        "moq": 2,
+        "canBookCount": 1790,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5634951121482",
+        "specId": "3f4d3d4972a4c27a05df2e30616d2214",
+        "props": "4*150一包约3两;白色",
+        "priceText": "¥2.70",
+        "price": 2.7,
+        "priceOriginal": 2.7,
+        "unit": "包",
+        "moqText": "≥2包",
+        "moq": 2,
+        "canBookCount": 10990,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-26T03:50:22.371Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 10 条、价格档位 2 条；DOM 价格文本「¥ 2 . 20」；DOM 供应商文本「大足区大高五金加工厂」",
+    "source": "window.context",
+    "specHint": "4×200 白色 100条"
+  }
+}
