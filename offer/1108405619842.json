@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:1108405619842",
+  "capturedAt": "2026-12-28T10:02:06.295Z",
+  "storedAt": "2026-12-28T10:02:06.296Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/1108405619842.html",
+    "skuHint": "短款拉环分度销 不锈钢 弹簧定位销",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/1108405619842.html",
+    "title": "定制短款拉环分度销 旋钮柱塞弹簧定位销不锈钢镀锌伸缩拉拔销",
+    "company": "东莞市虎门麦铭达精密五金厂",
+    "unit": "个",
+    "saleNum": "0",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 2.5,
+        "priceText": "¥2.50",
+        "beginAmount": 1
+      },
+      {
+        "price": 5.5,
+        "priceText": "¥5.50",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "定制款",
+          "按图形定制"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "6336204783868",
+        "specId": "351bfc81ad212ade239d9478617abfa2",
+        "props": "定制款",
+        "priceText": "¥2.50",
+        "price": 2.5,
+        "priceOriginal": 2.5,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 0,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "6336204783869",
+        "specId": "78763fd6bfbb8d9d397fd150afc04170",
+        "props": "按图形定制",
+        "priceText": "¥5.50",
+        "price": 5.5,
+        "priceOriginal": 5.5,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 0,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-28T10:02:06.295Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 2 条、价格档位 2 条；DOM 价格文本「¥ 2 . 50」；DOM 供应商文本「东莞市虎门麦铭达精密五金厂」",
+    "source": "window.context",
+    "specHint": "短款拉环分度销 不锈钢 弹簧定位销"
+  }
+}
