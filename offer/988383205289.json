@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:988383205289",
+  "capturedAt": "2026-12-31T06:22:48.312Z",
+  "storedAt": "2026-12-31T06:22:48.314Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/988383205289.html",
+    "skuHint": "大号含不锈钢盆",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/988383205289.html",
+    "title": "不锈钢狗碗单碗防打翻挂笼子悬挂式猫碗易清洗狗盆喂食器宠物碗",
+    "company": "义乌市梵辰宠物用品有限公司",
+    "unit": "个",
+    "saleNum": "10+",
+    "beginNum": 2,
+    "tiers": [
+      {
+        "price": 3.85,
+        "priceText": "¥3.85",
+        "beginAmount": 2
+      },
+      {
+        "price": 6.03,
+        "priceText": "¥6.03",
+        "beginAmount": 2
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "挂碗"
+        ]
+      },
+      {
+        "fid": 3216,
+        "prop": "颜色",
+        "values": [
+          "11cm",
+          "13cm",
+          "17cm"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5953870317267",
+        "specId": "cd7133b07729dde7e97db00c97ec8b5d",
+        "props": "挂碗 > 17cm",
+        "priceText": "¥6.03",
+        "price": 6.03,
+        "priceOriginal": 7.54,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 436808,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5953870317266",
+        "specId": "eae9016d135040f2e026077ef3a23d4c",
+        "props": "挂碗 > 13cm",
+        "priceText": "¥4.58",
+        "price": 4.58,
+        "priceOriginal": 5.72,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 436830,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5953870317265",
+        "specId": "c77e563a33fae5dd579629feb342ba90",
+        "props": "挂碗 > 11cm",
+        "priceText": "¥3.85",
+        "price": 3.85,
+        "priceOriginal": 4.81,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 436744,
+        "saleCount": 0,
+        "selected": true
+      }
+    ],
+    "capturedAt": "2026-12-31T06:22:48.312Z",
+    "domNotes": "window.context 可读：SKU 属性 2 组、SKU 明细 3 条、价格档位 2 条；DOM 价格文本「¥ 2 . 85」；DOM 供应商文本「义乌市梵辰宠物用品有限公司」",
+    "source": "window.context",
+    "specHint": "大号含不锈钢盆"
+  }
+}
