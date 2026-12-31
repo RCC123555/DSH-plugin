@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:1091300526399",
+  "capturedAt": "2026-12-31T06:04:48.822Z",
+  "storedAt": "2026-12-31T06:04:48.857Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/1091300526399.html",
+    "skuHint": "1.5方管 一组两片",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/1091300526399.html",
+    "title": "宠物笼卡扣1.2/1.3/1.5方管拼接狗笼固定扣加固配件宠物围栏连接",
+    "company": "湖南巴吉度科技有限公司",
+    "unit": "组",
+    "saleNum": "10+",
+    "beginNum": 2500,
+    "tiers": [
+      {
+        "price": 0.32,
+        "priceText": "¥0.32",
+        "beginAmount": 2500
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "黑色1.2管卡扣",
+          "白色1.2管卡扣",
+          "黑色1.3管卡扣",
+          "白色1.3管卡扣",
+          "黑色1.5管卡扣",
+          "白色1.5管卡扣",
+          "一组【两片的价格，不分左右】"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "6148106529028",
+        "specId": "c749a912ee7812c9ba392ffab4f32f8e",
+        "props": "黑色1.5管卡扣",
+        "priceText": null,
+        "price": null,
+        "priceOriginal": null,
+        "unit": "组",
+        "moqText": "≥2500组",
+        "moq": 2500,
+        "canBookCount": 99999,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "6148106529026",
+        "specId": "d78f64ed023fcf256c934f0dc3abc629",
+        "props": "黑色1.3管卡扣",
+        "priceText": null,
+        "price": null,
+        "priceOriginal": null,
+        "unit": "组",
+        "moqText": "≥2500组",
+        "moq": 2500,
+        "canBookCount": 99999,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6148106529024",
+        "specId": "4b27fb28b3195883f52aece33b6fd32f",
+        "props": "黑色1.2管卡扣",
+        "priceText": null,
+        "price": null,
+        "priceOriginal": null,
+        "unit": "组",
+        "moqText": "≥2500组",
+        "moq": 2500,
+        "canBookCount": 99999,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6148106529027",
+        "specId": "70570939b1542beac742d7677d0854d8",
+        "props": "白色1.3管卡扣",
+        "priceText": null,
+        "price": null,
+        "priceOriginal": null,
+        "unit": "组",
+        "moqText": "≥2500组",
+        "moq": 2500,
+        "canBookCount": 99999,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6148106529025",
+        "specId": "70cc60b9604da25d2db311ffc7347553",
+        "props": "白色1.2管卡扣",
+        "priceText": null,
+        "price": null,
+        "priceOriginal": null,
+        "unit": "组",
+        "moqText": "≥2500组",
+        "moq": 2500,
+        "canBookCount": 99999,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6148106529030",
+        "specId": "cbaa02cfa3bceabecf40ac68e3e03e2a",
+        "props": "一组【两片的价格，不分左右】",
+        "priceText": null,
+        "price": null,
+        "priceOriginal": null,
+        "unit": "组",
+        "moqText": "≥2500组",
+        "moq": 2500,
+        "canBookCount": 1,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6148106529029",
+        "specId": "6e15fc056d320e3cada46fd9349ba481",
+        "props": "白色1.5管卡扣",
+        "priceText": null,
+        "price": null,
+        "priceOriginal": null,
+        "unit": "组",
+        "moqText": "≥2500组",
+        "moq": 2500,
+        "canBookCount": 99984,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-31T06:04:48.822Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 7 条、价格档位 1 条；DOM 价格文本「¥ 0 . 32」；DOM 供应商文本「湖南巴吉度科技有限公司」",
+    "source": "window.context",
+    "specHint": "1.5方管 一组两片"
+  }
+}
