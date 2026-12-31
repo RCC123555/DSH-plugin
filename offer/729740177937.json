@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:729740177937",
+  "capturedAt": "2026-12-31T07:02:30.326Z",
+  "storedAt": "2026-12-31T07:02:30.331Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/729740177937.html",
+    "skuHint": "黑色 1.5cm 1.6mm厚",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/729740177937.html",
+    "title": "1.5CM真尼龙空心宠物带黑色1.5厘米纯尼龙狗带1.6mm厚牵引带 现货",
+    "company": "广州市长红织带厂",
+    "unit": "码",
+    "saleNum": "300+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 1.5,
+        "priceText": "¥1.50",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1236,
+        "prop": "规格型号",
+        "values": [
+          "1.5厘米"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5231734015160",
+        "specId": "9ee6a513ada63d83c01dc322d9a9f870",
+        "props": "1.5厘米",
+        "priceText": "¥1.50",
+        "price": 1.5,
+        "priceOriginal": 1.5,
+        "unit": "码",
+        "moqText": "≥1码",
+        "moq": 1,
+        "canBookCount": 49388,
+        "saleCount": 0,
+        "selected": true
+      }
+    ],
+    "capturedAt": "2026-12-31T07:02:30.326Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 1 条、价格档位 1 条；DOM 价格文本「¥ 1 . 50」；DOM 供应商文本「广州市长红织带厂」",
+    "source": "window.context",
+    "specHint": "黑色 1.5cm 1.6mm厚"
+  }
+}
