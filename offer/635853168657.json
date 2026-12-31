@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:635853168657",
+  "capturedAt": "2026-12-31T07:02:12.556Z",
+  "storedAt": "2026-12-31T07:02:12.560Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/635853168657.html",
+    "skuHint": "黑色 1.5cm 厚",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/635853168657.html",
+    "title": "锦纶织带真尼龙织带2公分1寸15/9.5mm黑色加厚密纹宠物牵引绳带",
+    "company": "广州市白云区力满织带厂",
+    "unit": "码",
+    "saleNum": "6.1万+",
+    "beginNum": 50,
+    "tiers": [
+      {
+        "price": 1.2,
+        "priceText": "¥1.20",
+        "beginAmount": 50
+      },
+      {
+        "price": 2.2,
+        "priceText": "¥2.20",
+        "beginAmount": 50
+      }
+    ],
+    "props": [
+      {
+        "fid": 1236,
+        "prop": "规格型号",
+        "values": [
+          "黑色*2.5cm*NC0560",
+          "黑色*2cm*NC0560",
+          "黑色*1.5CM*NC0112",
+          "黑色*9.5mm*NC0112"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5130912290200",
+        "specId": "e71895f41dc2aedaa9758ca95f38557b",
+        "props": "黑色*2.5cm*NC0560",
+        "priceText": "¥2.20",
+        "price": 2.2,
+        "priceOriginal": 2.2,
+        "unit": "码",
+        "moqText": "≥50码",
+        "moq": 50,
+        "canBookCount": 450,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5603403562797",
+        "specId": "71c2e82020ea6b67171db327b68c34f8",
+        "props": "黑色*9.5mm*NC0112",
+        "priceText": "¥1.20",
+        "price": 1.2,
+        "priceOriginal": 1.2,
+        "unit": "码",
+        "moqText": "≥50码",
+        "moq": 50,
+        "canBookCount": 21400,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5130912290201",
+        "specId": "836c73da249482be2d693fc19a337024",
+        "props": "黑色*2cm*NC0560",
+        "priceText": "¥1.96",
+        "price": 1.96,
+        "priceOriginal": 1.96,
+        "unit": "码",
+        "moqText": "≥50码",
+        "moq": 50,
+        "canBookCount": 1300,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5603403562796",
+        "specId": "fa627ce72ed3c8ca84f947c853454845",
+        "props": "黑色*1.5CM*NC0112",
+        "priceText": "¥1.80",
+        "price": 1.8,
+        "priceOriginal": 1.8,
+        "unit": "码",
+        "moqText": "≥50码",
+        "moq": 50,
+        "canBookCount": 6500,
+        "saleCount": 0,
+        "selected": true
+      }
+    ],
+    "capturedAt": "2026-12-31T07:02:12.556Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 4 条、价格档位 2 条；DOM 价格文本「¥ 1 . 00」；DOM 供应商文本「广州市白云区力满织带厂」",
+    "source": "window.context",
+    "specHint": "黑色 1.5cm 厚"
+  }
+}
