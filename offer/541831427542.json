@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:541831427542",
+  "capturedAt": "2026-12-31T06:22:29.543Z",
+  "storedAt": "2026-12-31T06:22:29.546Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/541831427542.html",
+    "skuHint": "大号 含不锈钢盆",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/541831427542.html",
+    "title": "狗碗不锈钢挂碗狗笼悬挂式宠物碗猫狗通用小号中号大号批发现货",
+    "company": "义乌市纳只猫宠物用品有限公司",
+    "unit": "个",
+    "saleNum": "9300+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 4.1,
+        "priceText": "¥4.10",
+        "beginAmount": 1
+      },
+      {
+        "price": 6.8,
+        "priceText": "¥6.80",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "小号",
+          "中号",
+          "大号"
+        ]
+      },
+      {
+        "fid": 3216,
+        "prop": "颜色",
+        "values": [
+          "如图"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "4019873496723",
+        "specId": "0039cac3ba6f7f3a15086490b27a7727",
+        "props": "小号 > 如图",
+        "priceText": "¥4.10",
+        "price": 4.1,
+        "priceOriginal": 4.1,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 3719,
+        "saleCount": 0
+      },
+      {
+        "skuId": "4019873496724",
+        "specId": "8662f1b5353f264620f58e147bfd42db",
+        "props": "中号 > 如图",
+        "priceText": "¥5.30",
+        "price": 5.3,
+        "priceOriginal": 5.3,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 3914,
+        "saleCount": 0
+      },
+      {
+        "skuId": "4019873496725",
+        "specId": "8966bbb6ece0383bc7ccfa46a3786ea6",
+        "props": "大号 > 如图",
+        "priceText": "¥6.80",
+        "price": 6.8,
+        "priceOriginal": 6.8,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 2049,
+        "saleCount": 0,
+        "selected": true
+      }
+    ],
+    "capturedAt": "2026-12-31T06:22:29.543Z",
+    "domNotes": "window.context 可读：SKU 属性 2 组、SKU 明细 3 条、价格档位 2 条；DOM 价格文本「¥ 4 . 10 ~ ¥ 6 . 80」；DOM 供应商文本「义乌市纳只猫宠物用品有限公司」",
+    "source": "window.context",
+    "specHint": "大号 含不锈钢盆"
+  }
+}
