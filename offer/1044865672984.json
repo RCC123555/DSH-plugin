@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:1044865672984",
+  "capturedAt": "2026-12-31T06:21:14.338Z",
+  "storedAt": "2026-12-31T06:21:14.340Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/1044865672984.html",
+    "skuHint": "黑色 2.5cm 缝纫 勾面毛面",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/1044865672984.html",
+    "title": "现货黑色魔术贴勾面毛面白色彩色粘扣带衣服鞋子2.5cm魔术贴辅料",
+    "company": "东莞市昊森纺织品有限公司",
+    "unit": "米",
+    "saleNum": "5600+",
+    "beginNum": 25,
+    "tiers": [
+      {
+        "price": 0.3,
+        "priceText": "¥0.30",
+        "beginAmount": 25
+      },
+      {
+        "price": 0.6,
+        "priceText": "¥0.60",
+        "beginAmount": 25
+      }
+    ],
+    "props": [
+      {
+        "fid": 1236,
+        "prop": "规格型号",
+        "values": [
+          "白色*25勾面",
+          "白色*50勾面",
+          "黑色*25勾面",
+          "黑色*50勾面",
+          "白色*25毛面",
+          "白色*50毛面",
+          "黑色*25毛面",
+          "黑色*50毛面"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "6306975691376",
+        "specId": "e341096b91da24e11c3ce31f630cf4c6",
+        "props": "黑色*50毛面",
+        "priceText": "¥0.60",
+        "price": 0.6,
+        "priceOriginal": 0.6,
+        "unit": "米",
+        "moqText": "≥25米",
+        "moq": 25,
+        "canBookCount": 50000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6306975691373",
+        "specId": "eaf5b9eb655abdc3d63fa84b6e604c0d",
+        "props": "白色*50勾面",
+        "priceText": "¥0.60",
+        "price": 0.6,
+        "priceOriginal": 0.6,
+        "unit": "米",
+        "moqText": "≥25米",
+        "moq": 25,
+        "canBookCount": 50000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6306975691370",
+        "specId": "de127b5b78273f2536fc3adc00fb08b2",
+        "props": "黑色*25勾面",
+        "priceText": "¥0.30",
+        "price": 0.3,
+        "priceOriginal": 0.3,
+        "unit": "米",
+        "moqText": "≥25米",
+        "moq": 25,
+        "canBookCount": 50000,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "6306975691371",
+        "specId": "98df11f12520ea60a360c5c665045a3f",
+        "props": "黑色*25毛面",
+        "priceText": "¥0.30",
+        "price": 0.3,
+        "priceOriginal": 0.3,
+        "unit": "米",
+        "moqText": "≥25米",
+        "moq": 25,
+        "canBookCount": 50000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6306975691375",
+        "specId": "02d5c3391ca922b73495a4d71f87e713",
+        "props": "白色*25毛面",
+        "priceText": "¥0.30",
+        "price": 0.3,
+        "priceOriginal": 0.3,
+        "unit": "米",
+        "moqText": "≥25米",
+        "moq": 25,
+        "canBookCount": 50000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6306975691372",
+        "specId": "8606d54d5e652e71abfed0da35a1ca68",
+        "props": "白色*25勾面",
+        "priceText": "¥0.30",
+        "price": 0.3,
+        "priceOriginal": 0.3,
+        "unit": "米",
+        "moqText": "≥25米",
+        "moq": 25,
+        "canBookCount": 50000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6306975691374",
+        "specId": "f20beb1f144e2ce031b75a28d292d24f",
+        "props": "黑色*50勾面",
+        "priceText": "¥0.60",
+        "price": 0.6,
+        "priceOriginal": 0.6,
+        "unit": "米",
+        "moqText": "≥25米",
+        "moq": 25,
+        "canBookCount": 50000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6306975691377",
+        "specId": "a2e5757394ab35abd5cb8fca99671f25",
+        "props": "白色*50毛面",
+        "priceText": "¥0.60",
+        "price": 0.6,
+        "priceOriginal": 0.6,
+        "unit": "米",
+        "moqText": "≥25米",
+        "moq": 25,
+        "canBookCount": 50000,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-31T06:21:14.338Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 8 条、价格档位 2 条；DOM 价格文本「¥ 0 . 26」；DOM 供应商文本「东莞市昊森纺织品有限公司」",
+    "source": "window.context",
+    "specHint": "黑色 2.5cm 缝纫 勾面毛面"
+  }
+}
