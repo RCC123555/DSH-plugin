@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:1084454125059",
+  "capturedAt": "2026-12-31T06:20:43.044Z",
+  "storedAt": "2026-12-31T06:20:43.045Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/1084454125059.html",
+    "skuHint": "黑色 5mm",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/1084454125059.html",
+    "title": "厂家供应彩色尼龙编织绳耐磨抗UV手工编织绳货车捆绑绳帐篷拉绳子",
+    "company": "江苏耐维特纺织科技有限公司",
+    "unit": "米",
+    "saleNum": "800+",
+    "beginNum": 50,
+    "tiers": [
+      {
+        "price": 0.4,
+        "priceText": "¥0.40",
+        "beginAmount": 50
+      }
+    ],
+    "props": [
+      {
+        "fid": 1236,
+        "prop": "规格型号",
+        "values": [
+          "颜色尺寸可按需定制",
+          "2mm",
+          "3mm",
+          "4mm",
+          "6mm",
+          "8mm",
+          "10mm"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "6302296298482",
+        "specId": "bde7e9cd2233ffccbc3da8c42c3e154b",
+        "props": "2mm",
+        "priceText": "¥0.40",
+        "price": 0.4,
+        "priceOriginal": null,
+        "unit": "米",
+        "moqText": "≥50米",
+        "moq": 50,
+        "canBookCount": 9559,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "6302296298483",
+        "specId": "b3bfe20c3925a0aa2eef836be01c20b0",
+        "props": "3mm",
+        "priceText": "¥0.40",
+        "price": 0.4,
+        "priceOriginal": null,
+        "unit": "米",
+        "moqText": "≥50米",
+        "moq": 50,
+        "canBookCount": 9329,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6302296298484",
+        "specId": "b88c9e471730ddb50a773f0f56110934",
+        "props": "4mm",
+        "priceText": "¥0.40",
+        "price": 0.4,
+        "priceOriginal": null,
+        "unit": "米",
+        "moqText": "≥50米",
+        "moq": 50,
+        "canBookCount": 9899,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6302296298485",
+        "specId": "f894d8cade5970c8fd402d49e3152037",
+        "props": "6mm",
+        "priceText": "¥0.40",
+        "price": 0.4,
+        "priceOriginal": null,
+        "unit": "米",
+        "moqText": "≥50米",
+        "moq": 50,
+        "canBookCount": 9946,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6302296298486",
+        "specId": "57b430a5cd0090b15b7c2c31550bc4f4",
+        "props": "8mm",
+        "priceText": "¥0.40",
+        "price": 0.4,
+        "priceOriginal": null,
+        "unit": "米",
+        "moqText": "≥50米",
+        "moq": 50,
+        "canBookCount": 9949,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6302296298487",
+        "specId": "2dbf15f566b1d1359a003cf2dde5d2f2",
+        "props": "10mm",
+        "priceText": "¥0.40",
+        "price": 0.4,
+        "priceOriginal": null,
+        "unit": "米",
+        "moqText": "≥50米",
+        "moq": 50,
+        "canBookCount": 9919,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6302296298481",
+        "specId": "d643ddd6acd8ef767856314ff465829d",
+        "props": "颜色尺寸可按需定制",
+        "priceText": "¥0.40",
+        "price": 0.4,
+        "priceOriginal": null,
+        "unit": "米",
+        "moqText": "≥50米",
+        "moq": 50,
+        "canBookCount": 8824,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-31T06:20:43.044Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 7 条、价格档位 1 条；DOM 价格文本「¥ 0 . 34」；DOM 供应商文本「江苏耐维特纺织科技有限公司」",
+    "source": "window.context",
+    "specHint": "黑色 5mm"
+  }
+}
