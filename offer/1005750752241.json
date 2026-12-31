@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:1005750752241",
+  "capturedAt": "2026-12-31T06:18:23.565Z",
+  "storedAt": "2026-12-31T06:18:23.568Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/1005750752241.html",
+    "skuHint": "黑银 180克",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/1005750752241.html",
+    "title": "黑银180克加厚pe 聚乙烯篷布防尘隔热防晒布户外防水防雨遮阳篷布",
+    "company": "山东布鹏鹏新材料科技有限公司",
+    "unit": "平方米",
+    "saleNum": "300+",
+    "beginNum": 10,
+    "tiers": [
+      {
+        "price": 3.1,
+        "priceText": "¥3.10",
+        "beginAmount": 10
+      },
+      {
+        "price": 3,
+        "priceText": "¥3.00",
+        "beginAmount": 2000
+      },
+      {
+        "price": 2.8,
+        "priceText": "¥2.80",
+        "beginAmount": 6000
+      }
+    ],
+    "props": [],
+    "offers": [],
+    "capturedAt": "2026-12-31T06:18:23.565Z",
+    "domNotes": "window.context 可读：SKU 属性 0 组、SKU 明细 0 条、价格档位 3 条；DOM 价格文本「¥ 3 . 10」；DOM 供应商文本「山东布鹏鹏新材料科技有限公司」；未找到同时满足「黑银 180克」的螺纹/长度/头型/非套装 SKU（全部 SKU 均不匹配）",
+    "source": "window.context",
+    "specHint": "黑银 180克"
+  }
+}
