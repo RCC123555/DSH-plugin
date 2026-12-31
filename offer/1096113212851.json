@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:1096113212851",
+  "capturedAt": "2026-12-31T07:02:20.393Z",
+  "storedAt": "2026-12-31T07:02:20.397Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/1096113212851.html",
+    "skuHint": "黑色 1.5cm 厚",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/1096113212851.html",
+    "title": "纯尼龙真尼龙黑色加厚斜纹织带锦纶箱包背包带多规格10-50mm现货",
+    "company": "东莞市虎门繁盛服装辅料商行",
+    "unit": "码",
+    "saleNum": "0",
+    "beginNum": 50,
+    "tiers": [
+      {
+        "price": 0.78,
+        "priceText": "¥0.78",
+        "beginAmount": 50
+      },
+      {
+        "price": 2.64,
+        "priceText": "¥2.64",
+        "beginAmount": 50
+      }
+    ],
+    "props": [
+      {
+        "fid": 1236,
+        "prop": "规格型号",
+        "values": [
+          "纯尼龙黑色加厚加捻斜纹1cm宽*1.5mm厚",
+          "纯尼龙黑色加厚加捻斜纹1.5cm宽*1.5mm厚",
+          "纯尼龙黑色加厚加捻斜纹2cm宽*1.5mm厚",
+          "纯尼龙黑色加厚加捻斜纹2.5cm宽*1.5mm厚",
+          "纯尼龙黑色加厚加捻斜纹3.2cm宽*1.5mm厚",
+          "纯尼龙黑色加厚加捻斜纹3.8cm宽*1.5mm厚",
+          "纯尼龙黑色加厚加捻斜纹5cm宽*1.5mm厚"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "6151323629293",
+        "specId": "f46ee30276c758c833f0a26da53195a5",
+        "props": "纯尼龙黑色加厚加捻斜纹2.5cm宽*1.5mm厚",
+        "priceText": "¥1.50",
+        "price": 1.5,
+        "priceOriginal": 1.5,
+        "unit": "码",
+        "moqText": "≥50码",
+        "moq": 50,
+        "canBookCount": 100000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6151323629290",
+        "specId": "baf74ed58e9a024d79b6f854eff5a0de",
+        "props": "纯尼龙黑色加厚加捻斜纹1cm宽*1.5mm厚",
+        "priceText": "¥0.78",
+        "price": 0.78,
+        "priceOriginal": 0.78,
+        "unit": "码",
+        "moqText": "≥50码",
+        "moq": 50,
+        "canBookCount": 100000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6151323629291",
+        "specId": "1284609616a46b2c2b6a2aa1c58d87a9",
+        "props": "纯尼龙黑色加厚加捻斜纹1.5cm宽*1.5mm厚",
+        "priceText": "¥0.88",
+        "price": 0.88,
+        "priceOriginal": 0.88,
+        "unit": "码",
+        "moqText": "≥50码",
+        "moq": 50,
+        "canBookCount": 100000,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "6151323629294",
+        "specId": "15235ed4a3c7bfc7244f8a14aa45c110",
+        "props": "纯尼龙黑色加厚加捻斜纹3.2cm宽*1.5mm厚",
+        "priceText": "¥1.90",
+        "price": 1.9,
+        "priceOriginal": 1.9,
+        "unit": "码",
+        "moqText": "≥50码",
+        "moq": 50,
+        "canBookCount": 100000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6151323629296",
+        "specId": "9393beb6aecce745aad186d4d9bc94a9",
+        "props": "纯尼龙黑色加厚加捻斜纹5cm宽*1.5mm厚",
+        "priceText": "¥2.64",
+        "price": 2.64,
+        "priceOriginal": 2.64,
+        "unit": "码",
+        "moqText": "≥50码",
+        "moq": 50,
+        "canBookCount": 100000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6151323629292",
+        "specId": "972cfc41e11c88bc8670d0c4b16d3448",
+        "props": "纯尼龙黑色加厚加捻斜纹2cm宽*1.5mm厚",
+        "priceText": "¥1.14",
+        "price": 1.14,
+        "priceOriginal": 1.14,
+        "unit": "码",
+        "moqText": "≥50码",
+        "moq": 50,
+        "canBookCount": 100000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6151323629295",
+        "specId": "c30b9dd379c720be6775cf4c6ee9b8ce",
+        "props": "纯尼龙黑色加厚加捻斜纹3.8cm宽*1.5mm厚",
+        "priceText": "¥2.24",
+        "price": 2.24,
+        "priceOriginal": 2.24,
+        "unit": "码",
+        "moqText": "≥50码",
+        "moq": 50,
+        "canBookCount": 100000,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-31T07:02:20.393Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 7 条、价格档位 2 条；DOM 价格文本「¥ 0 . 78 ~ ¥ 2 . 64」；DOM 供应商文本「东莞市虎门繁盛服装辅料商行」",
+    "source": "window.context",
+    "specHint": "黑色 1.5cm 厚"
+  }
+}
