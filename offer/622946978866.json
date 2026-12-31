@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:622946978866",
+  "capturedAt": "2026-12-31T06:20:51.786Z",
+  "storedAt": "2026-12-31T06:20:51.788Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/622946978866.html",
+    "skuHint": "黑色 5mm",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/622946978866.html",
+    "title": "黑色尼龙绳圆包芯编织涤纶抽拉绳子箱包配件厂家批发户外捆绑绳",
+    "company": "东莞市虎门余记服装辅料店",
+    "unit": "米",
+    "saleNum": "10万+",
+    "beginNum": 1000,
+    "tiers": [
+      {
+        "price": 0.06,
+        "priceText": "¥0.06",
+        "beginAmount": 1000
+      },
+      {
+        "price": 1.2,
+        "priceText": "¥1.20",
+        "beginAmount": 1000
+      }
+    ],
+    "props": [
+      {
+        "fid": 1236,
+        "prop": "规格型号",
+        "values": [
+          "黑色*1mm",
+          "黑色*1.5mm",
+          "黑色*2mm",
+          "黑色*2.5mm",
+          "黑色*3mm",
+          "黑色*3.5mm",
+          "黑色*4mm",
+          "黑色*5mm",
+          "黑色*6mm",
+          "黑色8mm",
+          "黑色10mm"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5088037697294",
+        "specId": "b1dc4a66189f3c12e3586c5435a63f67",
+        "props": "黑色10mm",
+        "priceText": "¥1.20",
+        "price": 1.2,
+        "priceOriginal": 1.2,
+        "unit": "米",
+        "moqText": "≥1000米",
+        "moq": 1000,
+        "canBookCount": 5445501,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5088037697290",
+        "specId": "2a9bc8b36620246978a0551ed33e0efd",
+        "props": "黑色*3.5mm",
+        "priceText": "¥0.25",
+        "price": 0.25,
+        "priceOriginal": 0.25,
+        "unit": "米",
+        "moqText": "≥1000米",
+        "moq": 1000,
+        "canBookCount": 9728740,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5088037697292",
+        "specId": "4aae4fa6b80442a85d518c70099b3486",
+        "props": "黑色*2.5mm",
+        "priceText": "¥0.16",
+        "price": 0.16,
+        "priceOriginal": 0.16,
+        "unit": "米",
+        "moqText": "≥1000米",
+        "moq": 1000,
+        "canBookCount": 9626480,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5088037697291",
+        "specId": "d60fbdbf60bf13b6e65988a454dc1257",
+        "props": "黑色*1.5mm",
+        "priceText": "¥0.08",
+        "price": 0.08,
+        "priceOriginal": 0.08,
+        "unit": "米",
+        "moqText": "≥1000米",
+        "moq": 1000,
+        "canBookCount": 8547085,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "5088037697289",
+        "specId": "0e7c67ef07a4dc2562d83f5d2f1f037d",
+        "props": "黑色*1mm",
+        "priceText": "¥0.06",
+        "price": 0.06,
+        "priceOriginal": 0.06,
+        "unit": "米",
+        "moqText": "≥1000米",
+        "moq": 1000,
+        "canBookCount": 6312179,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5088037697288",
+        "specId": "9c5759de9d74f7bbbb85056e944b8b3a",
+        "props": "黑色8mm",
+        "priceText": "¥0.55",
+        "price": 0.55,
+        "priceOriginal": 0.55,
+        "unit": "米",
+        "moqText": "≥1000米",
+        "moq": 1000,
+        "canBookCount": 9990145,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5088037697284",
+        "specId": "51fe487507dd7779b5b925af64acf4f6",
+        "props": "黑色*2mm",
+        "priceText": "¥0.12",
+        "price": 0.12,
+        "priceOriginal": 0.12,
+        "unit": "米",
+        "moqText": "≥1000米",
+        "moq": 1000,
+        "canBookCount": 9202639,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5088037697285",
+        "specId": "8d2a35a3bcf701f2ca7162db3f2d68ac",
+        "props": "黑色*3mm",
+        "priceText": "¥0.22",
+        "price": 0.22,
+        "priceOriginal": 0.22,
+        "unit": "米",
+        "moqText": "≥1000米",
+        "moq": 1000,
+        "canBookCount": 9451212,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5088037697293",
+        "specId": "9b95050f7e67062e39545cc9e8be5576",
+        "props": "黑色*4mm",
+        "priceText": "¥0.25",
+        "price": 0.25,
+        "priceOriginal": 0.25,
+        "unit": "米",
+        "moqText": "≥1000米",
+        "moq": 1000,
+        "canBookCount": 9458540,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5088037697286",
+        "specId": "5c990c32d92828066cca649b02570aaa",
+        "props": "黑色*5mm",
+        "priceText": "¥0.30",
+        "price": 0.3,
+        "priceOriginal": 0.3,
+        "unit": "米",
+        "moqText": "≥1000米",
+        "moq": 1000,
+        "canBookCount": 9709740,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5088037697287",
+        "specId": "eaa9e5ea33eae368b7bd306e10851fea",
+        "props": "黑色*6mm",
+        "priceText": "¥0.40",
+        "price": 0.4,
+        "priceOriginal": 0.4,
+        "unit": "米",
+        "moqText": "≥1000米",
+        "moq": 1000,
+        "canBookCount": 9833458,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-31T06:20:51.786Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 11 条、价格档位 2 条；DOM 价格文本「¥ 0 . 06」；DOM 供应商文本「东莞市虎门余记服装辅料店」",
+    "source": "window.context",
+    "specHint": "黑色 5mm"
+  }
+}
