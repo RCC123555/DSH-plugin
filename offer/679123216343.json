@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:679123216343",
+  "capturedAt": "2026-12-31T06:04:40.136Z",
+  "storedAt": "2026-12-31T06:04:40.149Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/679123216343.html",
+    "skuHint": "大号 含钢盆",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/679123216343.html",
+    "title": "宠物糖果色不锈钢狗碗挂笼宠物猫食盆悬挂式不锈钢挂碗狗笼碗双碗",
+    "company": "诸暨市弗雷工贸有限公司",
+    "unit": "个",
+    "saleNum": "1600+",
+    "beginNum": 2,
+    "tiers": [
+      {
+        "price": 1.7,
+        "priceText": "¥1.70",
+        "beginAmount": 2
+      },
+      {
+        "price": 3.75,
+        "priceText": "¥3.75",
+        "beginAmount": 2
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "蓝色悬挂碗（不含钢盆）",
+          "粉色悬挂碗（不含钢盆）",
+          "绿色悬挂碗（不含钢盆））",
+          "蓝色悬挂碗（含钢盆）",
+          "粉色悬挂碗（含钢盆）",
+          "绿色悬挂碗（含钢盆））"
+        ]
+      },
+      {
+        "fid": 3216,
+        "prop": "颜色",
+        "values": [
+          "大号",
+          "小号"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5048784211773",
+        "specId": "dd948656ff96f0c55f645d62f8c54c6d",
+        "props": "蓝色悬挂碗（含钢盆） > 小号",
+        "priceText": "¥3.00",
+        "price": 3,
+        "priceOriginal": 3,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 999046,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5048784211777",
+        "specId": "3b7b5f80c8fc393e3f7f1f871568a95d",
+        "props": "绿色悬挂碗（含钢盆）） > 小号",
+        "priceText": "¥3.00",
+        "price": 3,
+        "priceOriginal": 3,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 999589,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5048784211770",
+        "specId": "89079fd4aec7a6b14685f1f7321e05d1",
+        "props": "绿色悬挂碗（不含钢盆）） > 大号",
+        "priceText": "¥2.00",
+        "price": 2,
+        "priceOriginal": 2,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 999491,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "5048784211775",
+        "specId": "3450ffeae39dbe25a7792aa76cfbdea6",
+        "props": "粉色悬挂碗（含钢盆） > 小号",
+        "priceText": "¥3.00",
+        "price": 3,
+        "priceOriginal": 3,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 999273,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5048784211768",
+        "specId": "7ec0f68b8d7c1031e337f2174dbacd3a",
+        "props": "粉色悬挂碗（不含钢盆） > 大号",
+        "priceText": "¥2.00",
+        "price": 2,
+        "priceOriginal": 2,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 999581,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5048784211766",
+        "specId": "3b206830b782044980fc6a1a23dc135e",
+        "props": "蓝色悬挂碗（不含钢盆） > 大号",
+        "priceText": "¥2.00",
+        "price": 2,
+        "priceOriginal": 2,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 999280,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5048784211776",
+        "specId": "22377e4d53548ae38797f61e4c58bbfd",
+        "props": "绿色悬挂碗（含钢盆）） > 大号",
+        "priceText": "¥3.75",
+        "price": 3.75,
+        "priceOriginal": 3.75,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 999754,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5048784211772",
+        "specId": "55ab4e4ec9a50f22bdaf577d4c1628d6",
+        "props": "蓝色悬挂碗（含钢盆） > 大号",
+        "priceText": "¥3.50",
+        "price": 3.5,
+        "priceOriginal": 3.5,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 999635,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5048784211771",
+        "specId": "5154d3269bd6abe1fc027101c149b482",
+        "props": "绿色悬挂碗（不含钢盆）） > 小号",
+        "priceText": "¥1.75",
+        "price": 1.75,
+        "priceOriginal": 1.75,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 999446,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5048784211774",
+        "specId": "1720d685a95b81c490e372d8541cc0f2",
+        "props": "粉色悬挂碗（含钢盆） > 大号",
+        "priceText": "¥3.50",
+        "price": 3.5,
+        "priceOriginal": 3.5,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 999521,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5048784211769",
+        "specId": "e3b39f1870c450924854b475ae540ab3",
+        "props": "粉色悬挂碗（不含钢盆） > 小号",
+        "priceText": "¥1.70",
+        "price": 1.7,
+        "priceOriginal": 1.7,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 999491,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5048784211767",
+        "specId": "de67b06d90027d4557b5caf4e21cddc6",
+        "props": "蓝色悬挂碗（不含钢盆） > 小号",
+        "priceText": "¥1.70",
+        "price": 1.7,
+        "priceOriginal": 1.7,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 999410,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-31T06:04:40.136Z",
+    "domNotes": "window.context 可读：SKU 属性 2 组、SKU 明细 12 条、价格档位 2 条",
+    "source": "window.context",
+    "specHint": "大号 含钢盆"
+  }
+}
