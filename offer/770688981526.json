@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:770688981526",
+  "capturedAt": "2026-12-31T06:04:56.079Z",
+  "storedAt": "2026-12-31T06:04:56.081Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/770688981526.html",
+    "skuHint": "11厘芯 不锈钢",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/770688981526.html",
+    "title": "单门卡扣大门插销宠物笼扣11厘插销不锈钢配件鸡兔同笼狗笼锁牌扣",
+    "company": "佛山市潮盛丰创五金有限公司",
+    "unit": "个",
+    "saleNum": "2900+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 1,
+        "priceText": "¥1.00",
+        "beginAmount": 1
+      },
+      {
+        "price": 0.8,
+        "priceText": "¥0.80",
+        "beginAmount": 5
+      },
+      {
+        "price": 0.5,
+        "priceText": "¥0.50",
+        "beginAmount": 10
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "宠物笼扣插11厘芯"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5687922066256",
+        "specId": "29e1a65972218cc5d592a32fb4d855cd",
+        "props": "宠物笼扣插11厘芯",
+        "priceText": null,
+        "price": null,
+        "priceOriginal": null,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 8997,
+        "saleCount": 0,
+        "selected": true
+      }
+    ],
+    "capturedAt": "2026-12-31T06:04:56.079Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 1 条、价格档位 3 条；DOM 价格文本「¥ 1 . 00」；DOM 供应商文本「佛山市潮盛丰创五金有限公司」",
+    "source": "window.context",
+    "specHint": "11厘芯 不锈钢"
+  }
+}
