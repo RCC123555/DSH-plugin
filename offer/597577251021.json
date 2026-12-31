@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:597577251021",
+  "capturedAt": "2026-12-31T07:01:14.323Z",
+  "storedAt": "2026-12-31T07:01:14.329Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/597577251021.html",
+    "skuHint": "黑色 1.5cm 按米",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/597577251021.html",
+    "title": "1.5cm空心织带 红色 橙色 黑色天蓝色 灰色15MM1.5厘米尼龙空心带",
+    "company": "广州市黄埔区华亿织带厂",
+    "unit": "码",
+    "saleNum": "20+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 1.68,
+        "priceText": "¥1.68",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1236,
+        "prop": "规格型号",
+        "values": [
+          "红色*1.5厘米",
+          "天蓝色*1.5厘米",
+          "黄色*1.5厘米",
+          "紫色*1.5厘米",
+          "灰色*1.5厘米",
+          "黑色*1.5厘米",
+          "黄绿色*1.5厘米"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5027778959072",
+        "specId": "06939a76b957ea27d62311e02ed07434",
+        "props": "黄色*1.5厘米",
+        "priceText": "¥1.68",
+        "price": 1.68,
+        "priceOriginal": 1.68,
+        "unit": "码",
+        "moqText": "≥1码",
+        "moq": 1,
+        "canBookCount": 2142,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5027778959073",
+        "specId": "60133817fca56f939151e867cc326e16",
+        "props": "黄绿色*1.5厘米",
+        "priceText": "¥1.68",
+        "price": 1.68,
+        "priceOriginal": 1.68,
+        "unit": "码",
+        "moqText": "≥1码",
+        "moq": 1,
+        "canBookCount": 3679,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5027778959068",
+        "specId": "565adbe2af564235befa5532132fba3b",
+        "props": "红色*1.5厘米",
+        "priceText": "¥1.68",
+        "price": 1.68,
+        "priceOriginal": 1.68,
+        "unit": "码",
+        "moqText": "≥1码",
+        "moq": 1,
+        "canBookCount": 3570,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5027778959071",
+        "specId": "10cee577f9055e497c64d9993421b00e",
+        "props": "紫色*1.5厘米",
+        "priceText": "¥1.68",
+        "price": 1.68,
+        "priceOriginal": 1.68,
+        "unit": "码",
+        "moqText": "≥1码",
+        "moq": 1,
+        "canBookCount": 3238,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5027778959069",
+        "specId": "0cd590bd3c7bcea3a7dba7ed7aa5b1ca",
+        "props": "天蓝色*1.5厘米",
+        "priceText": "¥1.68",
+        "price": 1.68,
+        "priceOriginal": 1.68,
+        "unit": "码",
+        "moqText": "≥1码",
+        "moq": 1,
+        "canBookCount": 5841,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5027778959067",
+        "specId": "96fb3df5e5a5f83c4b76437d597f1eb9",
+        "props": "黑色*1.5厘米",
+        "priceText": "¥1.68",
+        "price": 1.68,
+        "priceOriginal": 1.68,
+        "unit": "码",
+        "moqText": "≥1码",
+        "moq": 1,
+        "canBookCount": 1065,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "5027778959070",
+        "specId": "cbc93cea79c561c7e9f65e1dd9b6bbcd",
+        "props": "灰色*1.5厘米",
+        "priceText": "¥1.68",
+        "price": 1.68,
+        "priceOriginal": 1.68,
+        "unit": "码",
+        "moqText": "≥1码",
+        "moq": 1,
+        "canBookCount": 6973,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-31T07:01:14.323Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 7 条、价格档位 1 条；DOM 价格文本「¥ 1 . 68」；DOM 供应商文本「广州市黄埔区华亿织带厂」",
+    "source": "window.context",
+    "specHint": "黑色 1.5cm 按米"
+  }
+}
