@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:597062027949",
+  "capturedAt": "2026-12-31T07:01:21.731Z",
+  "storedAt": "2026-12-31T07:01:21.734Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/597062027949.html",
+    "skuHint": "黑色 2cm 按米",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/597062027949.html",
+    "title": "1.5mm厚真尼龙织带黑色2厘米2.5公分3.2厘米3.8cm宽密纹尼龙 现货",
+    "company": "广州市黄埔区华亿织带厂",
+    "unit": "码",
+    "saleNum": "200+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 1.7,
+        "priceText": "¥1.70",
+        "beginAmount": 1
+      },
+      {
+        "price": 3,
+        "priceText": "¥3.00",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1236,
+        "prop": "规格型号",
+        "values": [
+          "黑色*2cm",
+          "黑色*2.5cm",
+          "黑色*3.2cm",
+          "黑色*3.8cm",
+          "黑色*5cm"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "4818326733067",
+        "specId": "2d30672a48a4ead71f2dedd2f049779f",
+        "props": "黑色*3.8cm",
+        "priceText": "¥2.50",
+        "price": 2.5,
+        "priceOriginal": 2.5,
+        "unit": "码",
+        "moqText": "≥1码",
+        "moq": 1,
+        "canBookCount": 9935,
+        "saleCount": 0
+      },
+      {
+        "skuId": "4818326733068",
+        "specId": "49a6af014da4bf6dca0ab59debbe4f3b",
+        "props": "黑色*2cm",
+        "priceText": "¥1.70",
+        "price": 1.7,
+        "priceOriginal": 1.7,
+        "unit": "码",
+        "moqText": "≥1码",
+        "moq": 1,
+        "canBookCount": 4868,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "4818326733069",
+        "specId": "92025e41c7ec19d429a34630069dba01",
+        "props": "黑色*2.5cm",
+        "priceText": "¥2.00",
+        "price": 2,
+        "priceOriginal": 2,
+        "unit": "码",
+        "moqText": "≥1码",
+        "moq": 1,
+        "canBookCount": 9770,
+        "saleCount": 0
+      },
+      {
+        "skuId": "4818326733070",
+        "specId": "56530406da803bec97b8f6d8560b228e",
+        "props": "黑色*3.2cm",
+        "priceText": "¥2.30",
+        "price": 2.3,
+        "priceOriginal": 2.3,
+        "unit": "码",
+        "moqText": "≥1码",
+        "moq": 1,
+        "canBookCount": 10000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "4818326733066",
+        "specId": "3fcdb90deb7ea171b2f24b5097bad5d6",
+        "props": "黑色*5cm",
+        "priceText": "¥3.00",
+        "price": 3,
+        "priceOriginal": 3,
+        "unit": "码",
+        "moqText": "≥1码",
+        "moq": 1,
+        "canBookCount": 5000,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-31T07:01:21.731Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 5 条、价格档位 2 条；DOM 价格文本「¥ 1 . 70 ~ ¥ 3 . 00」；DOM 供应商文本「广州市黄埔区华亿织带厂」",
+    "source": "window.context",
+    "specHint": "黑色 2cm 按米"
+  }
+}
