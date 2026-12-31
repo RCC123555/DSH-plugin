@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:1080077584054",
+  "capturedAt": "2026-12-31T06:22:25.635Z",
+  "storedAt": "2026-12-31T06:22:25.638Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/1080077584054.html",
+    "skuHint": "大号 含不锈钢盆",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/1080077584054.html",
+    "title": "特厚不锈钢狗碗猫碗悬挂式宠物碗笼子固定防打翻猫粮喂食水盆食盆",
+    "company": "潮州市潮安区金石镇佰海厨具商行",
+    "unit": "个",
+    "saleNum": "100+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 3.65,
+        "priceText": "¥3.65",
+        "beginAmount": 1
+      },
+      {
+        "price": 5.5,
+        "priceText": "¥5.50",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "14CM盆+架子",
+          "16CM盆+架子",
+          "18CM盆+架子",
+          "20CM盆+架子"
+        ]
+      },
+      {
+        "fid": 3216,
+        "prop": "颜色",
+        "values": [
+          "悬挂式宠物盆"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "6131168565776",
+        "specId": "7e98d28e12c5996211d5055d207c1943",
+        "props": "18CM盆+架子 > 悬挂式宠物盆",
+        "priceText": "¥4.50",
+        "price": 4.5,
+        "priceOriginal": 4.5,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 9994,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6131168565775",
+        "specId": "a82791445775c60d6cb75e5b8c6d4ff8",
+        "props": "16CM盆+架子 > 悬挂式宠物盆",
+        "priceText": "¥3.85",
+        "price": 3.85,
+        "priceOriginal": 3.85,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 9933,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6131168565777",
+        "specId": "6a757465744478f6ec6e4a1528b3f7bf",
+        "props": "20CM盆+架子 > 悬挂式宠物盆",
+        "priceText": "¥5.50",
+        "price": 5.5,
+        "priceOriginal": 5.5,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 9982,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6131168565774",
+        "specId": "eca73dd3b66076d1b69f5341461f7af6",
+        "props": "14CM盆+架子 > 悬挂式宠物盆",
+        "priceText": "¥3.65",
+        "price": 3.65,
+        "priceOriginal": 3.65,
+        "unit": "个",
+        "moqText": "≥1个",
+        "moq": 1,
+        "canBookCount": 9938,
+        "saleCount": 0,
+        "selected": true
+      }
+    ],
+    "capturedAt": "2026-12-31T06:22:25.635Z",
+    "domNotes": "window.context 可读：SKU 属性 2 组、SKU 明细 4 条、价格档位 2 条；DOM 价格文本「¥ 3 . 65 ~ ¥ 5 . 50」；DOM 供应商文本「潮州市潮安区金石镇佰海厨具商行」",
+    "source": "window.context",
+    "specHint": "大号 含不锈钢盆"
+  }
+}
