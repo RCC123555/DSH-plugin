@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:898610296365",
+  "capturedAt": "2026-12-31T06:21:28.662Z",
+  "storedAt": "2026-12-31T06:21:28.664Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/898610296365.html",
+    "skuHint": "黑色 2.5cm 车缝 勾面毛面",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/898610296365.html",
+    "title": "黑色2.5cm魔术贴勾面毛面批发粘连带雌雄扣子母扣粘扣带车缝加工",
+    "company": "深圳市瑞一奇纺织品有限公司",
+    "unit": "米",
+    "saleNum": "200+",
+    "beginNum": 25,
+    "tiers": [
+      {
+        "price": 0.23,
+        "priceText": "¥0.23",
+        "beginAmount": 25
+      }
+    ],
+    "props": [
+      {
+        "fid": 1236,
+        "prop": "规格型号",
+        "values": [
+          "2.5cm魔术贴勾面",
+          "2.5cm魔术贴毛面"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5750956732574",
+        "specId": "60ea3139296497b6b76e27aa8d7787d3",
+        "props": "2.5cm魔术贴勾面",
+        "priceText": "¥0.23",
+        "price": 0.23,
+        "priceOriginal": 0.23,
+        "unit": "米",
+        "moqText": "≥25米",
+        "moq": 25,
+        "canBookCount": 998874,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "5750956732575",
+        "specId": "2165a0a00a62c906c1ed9c4a98e91d69",
+        "props": "2.5cm魔术贴毛面",
+        "priceText": "¥0.23",
+        "price": 0.23,
+        "priceOriginal": 0.23,
+        "unit": "米",
+        "moqText": "≥25米",
+        "moq": 25,
+        "canBookCount": 998574,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-31T06:21:28.662Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 2 条、价格档位 1 条；DOM 价格文本「¥ 0 . 23」；DOM 供应商文本「深圳市瑞一奇纺织品有限公司」",
+    "source": "window.context",
+    "specHint": "黑色 2.5cm 车缝 勾面毛面"
+  }
+}
