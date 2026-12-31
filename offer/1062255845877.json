@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:1062255845877",
+  "capturedAt": "2026-12-31T06:19:31.011Z",
+  "storedAt": "2026-12-31T06:19:31.014Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/1062255845877.html",
+    "skuHint": "0.3mm 透明",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/1062255845877.html",
+    "title": "透明PVC软胶板0.3/0.5/1/1.5/2/3/4/5mm软玻璃水晶板桌布桌垫磨砂",
+    "company": "东莞市思鸿源塑胶制品有限公司",
+    "unit": "件",
+    "saleNum": "3",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 0.5,
+        "priceText": "¥0.50",
+        "beginAmount": 1
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "拿样定制咨询客服"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "6107202864584",
+        "specId": "445dbd851988c9b8c22575e85e696dd9",
+        "props": "拿样定制咨询客服",
+        "priceText": "¥0.50",
+        "price": 0.5,
+        "priceOriginal": 0.5,
+        "unit": "件",
+        "moqText": "≥1件",
+        "moq": 1,
+        "canBookCount": 99998936,
+        "saleCount": 0,
+        "selected": true
+      }
+    ],
+    "capturedAt": "2026-12-31T06:19:31.011Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 1 条、价格档位 1 条；DOM 价格文本「¥ 0 . 50」；DOM 供应商文本「东莞市思鸿源塑胶制品有限公司」",
+    "source": "window.context",
+    "specHint": "0.3mm 透明"
+  }
+}
