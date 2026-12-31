@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:748973486982",
+  "capturedAt": "2026-12-31T06:22:41.255Z",
+  "storedAt": "2026-12-31T06:22:41.257Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/748973486982.html",
+    "skuHint": "大号含不锈钢盆",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/748973486982.html",
+    "title": "猫碗食盆不锈钢狗碗宠物碗狗盆悬挂式防打翻食杯跨境爆款狗碗",
+    "company": "广州市森特宠物用品有限公司",
+    "unit": "个",
+    "saleNum": "2.3万+",
+    "beginNum": 2,
+    "tiers": [
+      {
+        "price": 4.19,
+        "priceText": "¥4.19",
+        "beginAmount": 2
+      },
+      {
+        "price": 9.5,
+        "priceText": "¥9.50",
+        "beginAmount": 2
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "三螺丝10*4.5cm",
+          "三螺丝12*5cm",
+          "三螺丝14*5.5cm",
+          "三螺丝16*6cm",
+          "三螺丝18*6.5cm",
+          "两螺丝10*4.5cm",
+          "两螺丝12*5cm",
+          "两螺丝14*5.5cm",
+          "两螺丝16*6cm",
+          "两螺丝18*6.5cm",
+          "单螺丝10*4.5cm",
+          "单螺丝12*5cm",
+          "单螺丝14*5.5cm",
+          "单螺丝16*6cm",
+          "单螺丝18*6.5cm"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5336522607751",
+        "specId": "c89dc9c7cb7c64016db36272ef3eb9c6",
+        "props": "两螺丝16*6cm",
+        "priceText": "¥8.30",
+        "price": 8.3,
+        "priceOriginal": 8.3,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 999658,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5336522607754",
+        "specId": "82c6df0a445cd602c4c5d7c2a62da2a8",
+        "props": "单螺丝12*5cm",
+        "priceText": "¥5.80",
+        "price": 5.8,
+        "priceOriginal": 5.8,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 997743,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5336522607750",
+        "specId": "2387b70902179ce0c3b6221579432d59",
+        "props": "两螺丝14*5.5cm",
+        "priceText": "¥7.30",
+        "price": 7.3,
+        "priceOriginal": 7.3,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 999281,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5336522607745",
+        "specId": "9d3162db73a1273d249453322dbd5b3a",
+        "props": "三螺丝14*5.5cm",
+        "priceText": "¥7.50",
+        "price": 7.5,
+        "priceOriginal": 7.5,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 993885,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5336522607746",
+        "specId": "0237b817556d0afb08eef7b975f906d2",
+        "props": "三螺丝16*6cm",
+        "priceText": "¥8.50",
+        "price": 8.5,
+        "priceOriginal": 8.5,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 993635,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5336522607752",
+        "specId": "02dcd7377550ed91523aa554c1b15246",
+        "props": "两螺丝18*6.5cm",
+        "priceText": "¥9.30",
+        "price": 9.3,
+        "priceOriginal": 9.3,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 999361,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5336522607753",
+        "specId": "a4ceb47f0ca747e5710790be32e9af7f",
+        "props": "单螺丝10*4.5cm",
+        "priceText": "¥4.19",
+        "price": 4.19,
+        "priceOriginal": 4.19,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 994189,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "5336522607744",
+        "specId": "f2d6ed46c8032cc112d8038a81a31b10",
+        "props": "三螺丝12*5cm",
+        "priceText": "¥6.50",
+        "price": 6.5,
+        "priceOriginal": 6.5,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 993643,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5336522607755",
+        "specId": "6efe198d59394368168eeee88aa9b52f",
+        "props": "单螺丝14*5.5cm",
+        "priceText": "¥6.80",
+        "price": 6.8,
+        "priceOriginal": 6.8,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 996476,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5336522607756",
+        "specId": "190ba481ade49caaaca90e6e76221e80",
+        "props": "单螺丝16*6cm",
+        "priceText": "¥7.80",
+        "price": 7.8,
+        "priceOriginal": 7.8,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 999194,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5336522607749",
+        "specId": "f18466b5025dbcfce9627ff1af3911f1",
+        "props": "两螺丝12*5cm",
+        "priceText": "¥6.30",
+        "price": 6.3,
+        "priceOriginal": 6.3,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 998995,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5336522607757",
+        "specId": "c4232dfefc4828c0c3168ce82018f0bf",
+        "props": "单螺丝18*6.5cm",
+        "priceText": "¥8.80",
+        "price": 8.8,
+        "priceOriginal": 8.8,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 999019,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5336522607747",
+        "specId": "949bd675945aa74ba6b5911eac3986af",
+        "props": "三螺丝18*6.5cm",
+        "priceText": "¥9.50",
+        "price": 9.5,
+        "priceOriginal": 9.5,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 996794,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5336522607748",
+        "specId": "0cc5b6eca63f01ac489588346bb01aed",
+        "props": "两螺丝10*4.5cm",
+        "priceText": "¥5.00",
+        "price": 5,
+        "priceOriginal": 5,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 995528,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5336522607743",
+        "specId": "4c0bbf9093ebc2dcc4b5bf8c6fac1ddc",
+        "props": "三螺丝10*4.5cm",
+        "priceText": "¥5.20",
+        "price": 5.2,
+        "priceOriginal": 5.2,
+        "unit": "个",
+        "moqText": "≥2个",
+        "moq": 2,
+        "canBookCount": 995010,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-31T06:22:41.255Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 15 条、价格档位 2 条；DOM 价格文本「¥ 4 . 19 ~ ¥ 9 . 50」；DOM 供应商文本「广州市森特宠物用品有限公司」",
+    "source": "window.context",
+    "specHint": "大号含不锈钢盆"
+  }
+}
