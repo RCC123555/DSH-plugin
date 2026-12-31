@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:692892012836",
+  "capturedAt": "2026-12-31T06:18:58.976Z",
+  "storedAt": "2026-12-31T06:18:58.978Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/692892012836.html",
+    "skuHint": "0.3mm 高透明",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/692892012836.html",
+    "title": "0.2mmPVC软膜0.3mm0.5mm0.8mm1mm1.5厘2厚3毫米高透明PVC软胶批发",
+    "company": "东莞市华勋塑胶制品有限公司",
+    "unit": "件",
+    "saleNum": "700+",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 1,
+        "priceText": "¥1.00",
+        "beginAmount": 1
+      }
+    ],
+    "props": [],
+    "offers": [],
+    "capturedAt": "2026-12-31T06:18:58.976Z",
+    "domNotes": "window.context 可读：SKU 属性 0 组、SKU 明细 0 条、价格档位 1 条；DOM 价格文本「¥ 1 . 00」；DOM 供应商文本「东莞市华勋塑胶制品有限公司」；未找到同时满足「0.3mm 高透明」的螺纹/长度/头型/非套装 SKU（全部 SKU 均不匹配）",
+    "source": "window.context",
+    "specHint": "0.3mm 高透明"
+  }
+}
