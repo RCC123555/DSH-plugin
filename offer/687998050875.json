@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:687998050875",
+  "capturedAt": "2026-12-31T06:05:07.530Z",
+  "storedAt": "2026-12-31T06:05:07.532Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/687998050875.html",
+    "skuHint": "军绿银180克",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/687998050875.html",
+    "title": "军绿银180克 加厚聚乙烯篷布防尘隔热防晒布户外防水防雨篷布雨布",
+    "company": "临沂金仓塑料制品有限公司",
+    "unit": "平方米",
+    "saleNum": "600+",
+    "beginNum": 4,
+    "tiers": [
+      {
+        "price": 2.55,
+        "priceText": "¥2.55",
+        "beginAmount": 4
+      }
+    ],
+    "props": [],
+    "offers": [],
+    "capturedAt": "2026-12-31T06:05:07.530Z",
+    "domNotes": "window.context 可读：SKU 属性 0 组、SKU 明细 0 条、价格档位 1 条；DOM 价格文本「¥ 2 . 55」；DOM 供应商文本「临沂金仓塑料制品有限公司」；未找到同时满足「军绿银180克」的螺纹/长度/头型/非套装 SKU（全部 SKU 均不匹配）",
+    "source": "window.context",
+    "specHint": "军绿银180克"
+  }
+}
