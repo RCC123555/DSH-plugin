@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:589434797149",
+  "capturedAt": "2026-12-31T06:19:04.724Z",
+  "storedAt": "2026-12-31T06:19:04.726Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/589434797149.html",
+    "skuHint": "0.3mm 透明",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/589434797149.html",
+    "title": "透明软膜 0.6-2.4米宽 0.3 0.5 1.5 2MM厚 透明软薄膜PVC塑料布",
+    "company": "东莞市长安迅加塑胶材料经营部",
+    "unit": "件",
+    "saleNum": "0",
+    "beginNum": 1,
+    "tiers": [
+      {
+        "price": 15,
+        "priceText": "¥15.00",
+        "beginAmount": 1
+      }
+    ],
+    "props": [],
+    "offers": [],
+    "capturedAt": "2026-12-31T06:19:04.724Z",
+    "domNotes": "window.context 可读：SKU 属性 0 组、SKU 明细 0 条、价格档位 1 条；DOM 价格文本「¥ 14 . 00」；DOM 供应商文本「东莞市长安迅加塑胶材料经营部」；未找到同时满足「0.3mm 透明」的螺纹/长度/头型/非套装 SKU（全部 SKU 均不匹配）",
+    "source": "window.context",
+    "specHint": "0.3mm 透明"
+  }
+}
