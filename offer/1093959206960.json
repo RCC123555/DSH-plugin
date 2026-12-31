@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:1093959206960",
+  "capturedAt": "2026-12-31T07:01:25.206Z",
+  "storedAt": "2026-12-31T07:01:25.210Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/1093959206960.html",
+    "skuHint": "黑色 1.5cm 按米",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/1093959206960.html",
+    "title": "黑色真尼龙织带加捻加厚耐磨箱包10-50mm背包捆绑带背包肩带",
+    "company": "东莞市浩盛织带有限公司",
+    "unit": "码",
+    "saleNum": "1100+",
+    "beginNum": 50,
+    "tiers": [
+      {
+        "price": 0.8,
+        "priceText": "¥0.80",
+        "beginAmount": 50
+      },
+      {
+        "price": 2.64,
+        "priceText": "¥2.64",
+        "beginAmount": 50
+      }
+    ],
+    "props": [
+      {
+        "fid": 1236,
+        "prop": "规格型号",
+        "values": [
+          "真尼龙黑色加捻加厚斜纹1cm宽*1.5mm厚",
+          "真尼龙黑色加捻加厚斜纹1.5cm宽*1.5mm厚",
+          "真尼龙黑色加捻加厚斜纹2cm宽*1.5mm厚",
+          "真尼龙黑色加捻加厚斜纹2.5cm宽*1.5mm厚",
+          "真尼龙黑色加捻加厚斜纹3.2cm宽*1.5mm厚",
+          "真尼龙黑色加捻加厚斜纹3.8cm宽*1.5mm厚",
+          "真尼龙黑色加捻加厚斜纹5cm宽*1.5mm厚"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "6315470439223",
+        "specId": "80c1ca26eaf2de4342b6c8905be2a498",
+        "props": "真尼龙黑色加捻加厚斜纹2.5cm宽*1.5mm厚",
+        "priceText": "¥1.44",
+        "price": 1.44,
+        "priceOriginal": 1.44,
+        "unit": "码",
+        "moqText": "≥50码",
+        "moq": 50,
+        "canBookCount": 99000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6315470439225",
+        "specId": "54a6d5418aa4aa1421a7a4a91b77bb0b",
+        "props": "真尼龙黑色加捻加厚斜纹3.8cm宽*1.5mm厚",
+        "priceText": "¥2.14",
+        "price": 2.14,
+        "priceOriginal": 2.14,
+        "unit": "码",
+        "moqText": "≥50码",
+        "moq": 50,
+        "canBookCount": 99895,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6315470439224",
+        "specId": "fb4098ea3c6513508530335175d8359f",
+        "props": "真尼龙黑色加捻加厚斜纹3.2cm宽*1.5mm厚",
+        "priceText": "¥1.80",
+        "price": 1.8,
+        "priceOriginal": 1.8,
+        "unit": "码",
+        "moqText": "≥50码",
+        "moq": 50,
+        "canBookCount": 100000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6315470439222",
+        "specId": "6fbc47fe0dea870a89898d4398eed857",
+        "props": "真尼龙黑色加捻加厚斜纹2cm宽*1.5mm厚",
+        "priceText": "¥1.14",
+        "price": 1.14,
+        "priceOriginal": 1.14,
+        "unit": "码",
+        "moqText": "≥50码",
+        "moq": 50,
+        "canBookCount": 100000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6315470439220",
+        "specId": "9ffddbdd03c19453fa6aeada95afb528",
+        "props": "真尼龙黑色加捻加厚斜纹1cm宽*1.5mm厚",
+        "priceText": "¥0.80",
+        "price": 0.8,
+        "priceOriginal": 0.8,
+        "unit": "码",
+        "moqText": "≥50码",
+        "moq": 50,
+        "canBookCount": 100000,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6315470439226",
+        "specId": "71d05db740df3717f913eff48a811d77",
+        "props": "真尼龙黑色加捻加厚斜纹5cm宽*1.5mm厚",
+        "priceText": "¥2.64",
+        "price": 2.64,
+        "priceOriginal": 2.64,
+        "unit": "码",
+        "moqText": "≥50码",
+        "moq": 50,
+        "canBookCount": 99900,
+        "saleCount": 0
+      },
+      {
+        "skuId": "6315470439221",
+        "specId": "7c7af4aff2ead16fb52dcd64f55cc3fb",
+        "props": "真尼龙黑色加捻加厚斜纹1.5cm宽*1.5mm厚",
+        "priceText": "¥0.90",
+        "price": 0.9,
+        "priceOriginal": 0.9,
+        "unit": "码",
+        "moqText": "≥50码",
+        "moq": 50,
+        "canBookCount": 99900,
+        "saleCount": 0,
+        "selected": true
+      }
+    ],
+    "capturedAt": "2026-12-31T07:01:25.206Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 7 条、价格档位 2 条；DOM 价格文本「¥ 0 . 80 ~ ¥ 2 . 64」；DOM 供应商文本「东莞市浩盛织带有限公司」",
+    "source": "window.context",
+    "specHint": "黑色 1.5cm 按米"
+  }
+}
