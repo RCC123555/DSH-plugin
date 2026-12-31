@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:1097579812332",
+  "capturedAt": "2026-12-31T06:18:35.706Z",
+  "storedAt": "2026-12-31T06:18:35.708Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/1097579812332.html",
+    "skuHint": "银黑 180克",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/1097579812332.html",
+    "title": "跨境银黑双面遮光防晒篷布 PE篷布户外设备堆场防尘遮盖雨布批发",
+    "company": "临沂恒耐斯塑胶科技有限公司",
+    "unit": "平方米",
+    "saleNum": "0",
+    "beginNum": 240,
+    "tiers": [
+      {
+        "price": 2.68,
+        "priceText": "¥2.68",
+        "beginAmount": 240
+      },
+      {
+        "price": 2.28,
+        "priceText": "¥2.28",
+        "beginAmount": 10000
+      }
+    ],
+    "props": [
+      {
+        "fid": 1234,
+        "prop": "规格",
+        "values": [
+          "160克"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "6317213375246",
+        "specId": "c2931128fc7d70f72540418a0eb9db3e",
+        "props": "160克",
+        "priceText": "¥2.68",
+        "price": 2.68,
+        "priceOriginal": null,
+        "unit": "平方米",
+        "moqText": "≥240平方米",
+        "moq": 240,
+        "canBookCount": 478322,
+        "saleCount": 0,
+        "selected": true
+      }
+    ],
+    "capturedAt": "2026-12-31T06:18:35.706Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 1 条、价格档位 2 条；DOM 价格文本「¥ 2 . 68」；DOM 供应商文本「临沂恒耐斯塑胶科技有限公司」",
+    "source": "window.context",
+    "specHint": "银黑 180克"
+  }
+}
