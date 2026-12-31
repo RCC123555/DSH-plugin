@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "kind": "offer",
+  "key": "offer:873654536220",
+  "capturedAt": "2026-12-31T06:21:32.050Z",
+  "storedAt": "2026-12-31T06:21:32.052Z",
+  "source": {
+    "method": "offer",
+    "url": "https://detail.1688.com/offer/873654536220.html",
+    "skuHint": "黑色 2.5cm 尼龙混纺 勾面毛面",
+    "backend": "git"
+  },
+  "payload": {
+    "url": "https://detail.1688.com/offer/873654536220.html",
+    "title": "2.5cm尼龙混纺魔术贴黑白彩色勾面毛面粘扣带服装箱包极固绑带",
+    "company": "浙江方大织带有限公司",
+    "unit": "米",
+    "saleNum": "7.1万+",
+    "beginNum": 25,
+    "tiers": [
+      {
+        "price": 0.18,
+        "priceText": "¥0.18",
+        "beginAmount": 25
+      },
+      {
+        "price": 0.46,
+        "priceText": "¥0.46",
+        "beginAmount": 25
+      }
+    ],
+    "props": [
+      {
+        "fid": 1236,
+        "prop": "规格型号",
+        "values": [
+          "黑色全涤纶勾面*2.5cm宽（此为一米单价，拍25米倍数）",
+          "黑色全涤纶毛面*2.5cm宽（此为一米单价，拍25米倍数）",
+          "白色全涤纶勾面*2.5cm宽（此为一米单价，拍25米倍数）",
+          "白色全涤纶毛面*2.5cm宽（此为一米单价，拍25米倍数）",
+          "黑色30%尼龙混纺勾面*2.5cm宽（此为一米单价，拍25米倍数）",
+          "黑色30%尼龙混纺毛面*2.5cm宽（此为一米单价，拍25米倍数）",
+          "白色30%尼龙混纺勾面*2.5cm宽（此为一米单价，拍25米倍数",
+          "白色30%尼龙混纺毛面*2.5cm宽（此为一米单价，拍25米倍数）",
+          "黑色60%尼龙2.5CM勾面（此为一米单价，拍25米倍数）",
+          "黑色60%尼龙2.5CM毛面（此为一米单价，拍25米倍数）",
+          "白色60%尼龙2.5CM勾面（此为一米单价，拍25米倍数）",
+          "白色60%尼龙2.5CM毛面（此为一米单价，拍25米倍数）",
+          "黑色全尼龙2.5CM勾面（此为一米单价，拍25米倍数）",
+          "黑色全尼龙2.5CM毛面（此为一米单价，拍25米倍数）",
+          "白色全尼龙2.5CM勾面（此为一米单价，拍25米倍数）",
+          "白色全尼龙2.5CM毛面（此为一米单价，拍25米倍数）"
+        ]
+      }
+    ],
+    "offers": [
+      {
+        "skuId": "5708882449613",
+        "specId": "1366c493623b03d6a353bb5783e74fd0",
+        "props": "白色30%尼龙混纺勾面*2.5cm宽（此为一米单价，拍25米倍数",
+        "priceText": "¥0.20",
+        "price": 0.2,
+        "priceOriginal": 0.2,
+        "unit": "米",
+        "moqText": "≥25米",
+        "moq": 25,
+        "canBookCount": 8995258,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5708882449620",
+        "specId": "32abb3537788824ae74dbc1895472d42",
+        "props": "黑色全尼龙2.5CM毛面（此为一米单价，拍25米倍数）",
+        "priceText": "¥0.46",
+        "price": 0.46,
+        "priceOriginal": 0.46,
+        "unit": "米",
+        "moqText": "≥25米",
+        "moq": 25,
+        "canBookCount": 8998775,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5708882449611",
+        "specId": "b709d8847899951a3ed2859d8a9ff00a",
+        "props": "黑色30%尼龙混纺勾面*2.5cm宽（此为一米单价，拍25米倍数）",
+        "priceText": "¥0.20",
+        "price": 0.2,
+        "priceOriginal": 0.2,
+        "unit": "米",
+        "moqText": "≥25米",
+        "moq": 25,
+        "canBookCount": 8998679,
+        "saleCount": 0,
+        "selected": true
+      },
+      {
+        "skuId": "5708882449612",
+        "specId": "8ec2058db6eea35637918fe9a2fef569",
+        "props": "黑色30%尼龙混纺毛面*2.5cm宽（此为一米单价，拍25米倍数）",
+        "priceText": "¥0.20",
+        "price": 0.2,
+        "priceOriginal": 0.2,
+        "unit": "米",
+        "moqText": "≥25米",
+        "moq": 25,
+        "canBookCount": 8998154,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5708882449617",
+        "specId": "2e77d260953151f6d6e465eb016ca66e",
+        "props": "白色60%尼龙2.5CM勾面（此为一米单价，拍25米倍数）",
+        "priceText": "¥0.28",
+        "price": 0.28,
+        "priceOriginal": 0.28,
+        "unit": "米",
+        "moqText": "≥25米",
+        "moq": 25,
+        "canBookCount": 8991125,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5708882449614",
+        "specId": "8b003f66f5b89016f29522bcf442b5ac",
+        "props": "白色30%尼龙混纺毛面*2.5cm宽（此为一米单价，拍25米倍数）",
+        "priceText": "¥0.20",
+        "price": 0.2,
+        "priceOriginal": 0.2,
+        "unit": "米",
+        "moqText": "≥25米",
+        "moq": 25,
+        "canBookCount": 8997468,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5708882449621",
+        "specId": "5ddf43f016269a0d7f32572000650595",
+        "props": "白色全尼龙2.5CM勾面（此为一米单价，拍25米倍数）",
+        "priceText": "¥0.46",
+        "price": 0.46,
+        "priceOriginal": 0.46,
+        "unit": "米",
+        "moqText": "≥25米",
+        "moq": 25,
+        "canBookCount": 8998429,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5708882449608",
+        "specId": "db683826b7ea3c56d37abdac96a7b0d6",
+        "props": "黑色全涤纶毛面*2.5cm宽（此为一米单价，拍25米倍数）",
+        "priceText": "¥0.18",
+        "price": 0.18,
+        "priceOriginal": 0.18,
+        "unit": "米",
+        "moqText": "≥25米",
+        "moq": 25,
+        "canBookCount": 8969981,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5708882449609",
+        "specId": "70b086bdc2d9de1f5669676b9482ac6b",
+        "props": "白色全涤纶勾面*2.5cm宽（此为一米单价，拍25米倍数）",
+        "priceText": "¥0.18",
+        "price": 0.18,
+        "priceOriginal": 0.18,
+        "unit": "米",
+        "moqText": "≥25米",
+        "moq": 25,
+        "canBookCount": 8999587,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5708882449610",
+        "specId": "8be512d0649d3561ee74ecf23d30456f",
+        "props": "白色全涤纶毛面*2.5cm宽（此为一米单价，拍25米倍数）",
+        "priceText": "¥0.18",
+        "price": 0.18,
+        "priceOriginal": 0.18,
+        "unit": "米",
+        "moqText": "≥25米",
+        "moq": 25,
+        "canBookCount": 8998350,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5708882449607",
+        "specId": "e535d29bd588fbbcaa13ade1c611499a",
+        "props": "黑色全涤纶勾面*2.5cm宽（此为一米单价，拍25米倍数）",
+        "priceText": "¥0.18",
+        "price": 0.18,
+        "priceOriginal": 0.18,
+        "unit": "米",
+        "moqText": "≥25米",
+        "moq": 25,
+        "canBookCount": 8962085,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5708882449615",
+        "specId": "3a98a6641245046468391516a8363dd5",
+        "props": "黑色60%尼龙2.5CM勾面（此为一米单价，拍25米倍数）",
+        "priceText": "¥0.28",
+        "price": 0.28,
+        "priceOriginal": 0.28,
+        "unit": "米",
+        "moqText": "≥25米",
+        "moq": 25,
+        "canBookCount": 8995724,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5708882449618",
+        "specId": "5004070c9c26730aa9d1d35957776540",
+        "props": "白色60%尼龙2.5CM毛面（此为一米单价，拍25米倍数）",
+        "priceText": "¥0.28",
+        "price": 0.28,
+        "priceOriginal": 0.28,
+        "unit": "米",
+        "moqText": "≥25米",
+        "moq": 25,
+        "canBookCount": 8998124,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5708882449619",
+        "specId": "b0cbb70d590e6ea214dc9f27b5346cfe",
+        "props": "黑色全尼龙2.5CM勾面（此为一米单价，拍25米倍数）",
+        "priceText": "¥0.46",
+        "price": 0.46,
+        "priceOriginal": 0.46,
+        "unit": "米",
+        "moqText": "≥25米",
+        "moq": 25,
+        "canBookCount": 8999250,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5708882449616",
+        "specId": "acf0eed1a05f192678c198356976de29",
+        "props": "黑色60%尼龙2.5CM毛面（此为一米单价，拍25米倍数）",
+        "priceText": "¥0.28",
+        "price": 0.28,
+        "priceOriginal": 0.28,
+        "unit": "米",
+        "moqText": "≥25米",
+        "moq": 25,
+        "canBookCount": 8996774,
+        "saleCount": 0
+      },
+      {
+        "skuId": "5708882449622",
+        "specId": "05727504329c86c72eb9a14445c7edb7",
+        "props": "白色全尼龙2.5CM毛面（此为一米单价，拍25米倍数）",
+        "priceText": "¥0.46",
+        "price": 0.46,
+        "priceOriginal": 0.46,
+        "unit": "米",
+        "moqText": "≥25米",
+        "moq": 25,
+        "canBookCount": 8997390,
+        "saleCount": 0
+      }
+    ],
+    "capturedAt": "2026-12-31T06:21:32.050Z",
+    "domNotes": "window.context 可读：SKU 属性 1 组、SKU 明细 16 条、价格档位 2 条；DOM 价格文本「¥ 0 . 14」；DOM 供应商文本「浙江方大织带有限公司」",
+    "source": "window.context",
+    "specHint": "黑色 2.5cm 尼龙混纺 勾面毛面"
+  }
+}
